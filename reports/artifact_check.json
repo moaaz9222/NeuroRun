@@ -1,0 +1,12 @@
+{
+  "pdf_rendered_pages": 8,
+  "video_frames": 1711,
+  "video_duration": 85.55,
+  "video_fps": 20.0,
+  "video_size": [
+    1280,
+    720
+  ],
+  "codec": "h264",
+  "source": "Decoded rendered PDF and encoded MP4; not merely generation metadata"
+}

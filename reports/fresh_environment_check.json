@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14",
+  "executable": "E:\\projects\\BCI\\.verify-env\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "packages": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "mne": "1.13.2",
+    "PyWavelets": "1.10.0",
+    "scikit-learn": "1.9.1",
+    "pygame": "2.6.1",
+    "streamlit": "1.65.0",
+    "plotly": "6.9.0",
+    "PyYAML": "6.0.3",
+    "joblib": "1.6.0",
+    "neurorun": "0.0.1"
+  },
+  "errors": [],
+  "headless_game": "passed",
+  "ready": true
+}

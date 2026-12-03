@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "python_executable": "E:\\projects\\BCI\\.verify-env\\Scripts\\python.exe",
+  "bundles_checked": 11,
+  "frozen_source_unchanged": true,
+  "test_labels_used_by_controller": false,
+  "replay_offline_probability_parity": [
+    {
+      "bundle": "personal_001",
+      "source": "S001R12",
+      "decisions": 15,
+      "maximum_probability_difference": 5.551115123125783e-17
+    },
+    {
+      "bundle": "personal_002",
+      "source": "S002R12",
+      "decisions": 15,
+      "maximum_probability_difference": 2.7755575615628914e-16
+    },
+    {
+      "bundle": "personal_003",
+      "source": "S003R12",
+      "decisions": 15,
+      "maximum_probability_difference": 1.1102230246251565e-16
+    },
+    {
+      "bundle": "personal_004",
+      "source": "S004R12",
+      "decisions": 15,
+      "maximum_probability_difference": 2.220446049250313e-16
+    },
+    {
+      "bundle": "personal_005",
+      "source": "S005R12",
+      "decisions": 15,
+      "maximum_probability_difference": 4.218847493575595e-15
+    },
+    {
+      "bundle": "personal_006",
+      "source": "S006R12",
+      "decisions": 15,
+      "maximum_probability_difference": 5.551115123125783e-17
+    },
+    {
+      "bundle": "personal_007",
+      "source": "S007R12",
+      "decisions": 15,
+      "maximum_probability_difference": 3.1086244689504383e-15
+    },
+    {
+      "bundle": "personal_008",
+      "source": "S008R12",
+      "decisions": 15,
+      "maximum_probability_difference": 5.551115123125783e-17
+    },
+    {
+      "bundle": "personal_009",
+      "source": "S009R12",
+      "decisions": 15,
+      "maximum_probability_difference": 6.439293542825908e-15
+    },
+    {
+      "bundle": "personal_010",
+      "source": "S010R12",
+      "decisions": 15,
+      "maximum_probability_difference": 1.3322676295501878e-15
+    },
+    {
+      "bundle": "population",
+      "source": "S025R12",
+      "decisions": 15,
+      "maximum_probability_difference": 2.220446049250313e-16
+    }
+  ],
+  "dataset_manifest_hash": "a3f57cc0af73c5c63e4e510009fdea56b9cb04759049f56904ebbe215f11d41e",
+  "frozen_registry_hash": "ca2c817678cd62f199544024cbc835fb7b2d1fc0538115d0d2e6d6a0e1659e29"
+}

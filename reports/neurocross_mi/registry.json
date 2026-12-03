@@ -1,0 +1,313 @@
+{
+  "source": "bnci_neurocross",
+  "bundles": [
+    {
+      "subject": 1,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 43,
+        "samples": 1000
+      },
+      "epochs": 34,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A01",
+      "weights": "model.weights.h5",
+      "weights_sha256": "b5cc1b2b5aea43ce1b93c2f20339c376692d93da5b1efcee0e0973d0b38858a5",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A01",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.8310185185185186
+      }
+    },
+    {
+      "subject": 2,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 44,
+        "samples": 1000
+      },
+      "epochs": 17,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A02",
+      "weights": "model.weights.h5",
+      "weights_sha256": "a2a48d83f4855c0552af9e932d0d6f0105477dcbd63712a38dac560495523756",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A02",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.6250000000000001
+      }
+    },
+    {
+      "subject": 3,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 45,
+        "samples": 1000
+      },
+      "epochs": 31,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A03",
+      "weights": "model.weights.h5",
+      "weights_sha256": "e3fbee0b578e5072d47a20d33e42ab4bd2031bd7dd0d68d1da527fbfdfcf4656",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A03",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.8842592592592592
+      }
+    },
+    {
+      "subject": 4,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 46,
+        "samples": 1000
+      },
+      "epochs": 16,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A04",
+      "weights": "model.weights.h5",
+      "weights_sha256": "57f16dcfc65a0ff470806a3308079f435ec9569a74a1eee2d5f40e315fef912c",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A04",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.6574074074074074
+      }
+    },
+    {
+      "subject": 5,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 47,
+        "samples": 1000
+      },
+      "epochs": 26,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A05",
+      "weights": "model.weights.h5",
+      "weights_sha256": "064ecd5c4f550edda60848a7813a670b62eadc8595631ecde22929c859131e3b",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A05",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.7777777777777777
+      }
+    },
+    {
+      "subject": 6,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 48,
+        "samples": 1000
+      },
+      "epochs": 24,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A06",
+      "weights": "model.weights.h5",
+      "weights_sha256": "3d69eff5b96ff445916f934f8abcb3ba1796d8575e12d90c2695b1cbb6fbe962",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A06",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.7569444444444443
+      }
+    },
+    {
+      "subject": 7,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 49,
+        "samples": 1000
+      },
+      "epochs": 30,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A07",
+      "weights": "model.weights.h5",
+      "weights_sha256": "8600b60d0992603cc6777b73100378738fc909d89e0554d14e45d0ffa80b2bda",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A07",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.8680555555555555
+      }
+    },
+    {
+      "subject": 8,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 50,
+        "samples": 1000
+      },
+      "epochs": 27,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A08",
+      "weights": "model.weights.h5",
+      "weights_sha256": "1f9f4a5cb094e62c66c26495e4d7caeaafabf77edf67f518f7545d681ebc5a48",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A08",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.8564814814814815
+      }
+    },
+    {
+      "subject": 9,
+      "seed": 42,
+      "candidate": {
+        "kind": "neurorun_mi_temporal",
+        "classifier": "softmax"
+      },
+      "recipe": "pooled",
+      "model_config": {
+        "candidate": "temporal",
+        "seed": 51,
+        "samples": 1000
+      },
+      "epochs": 32,
+      "parameters": 59880,
+      "directory": "artifacts/models/neurocross_mi/run_v1/A09",
+      "weights": "model.weights.h5",
+      "weights_sha256": "3e0d70c69368741afe029134693eb4ccd150c36fbac3e696011faacf09bbd1c6",
+      "normalization_sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae",
+      "training_completed": true,
+      "pretrained_weights": false,
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "name": "NeuroRun-MI A09",
+      "threshold": 0.25,
+      "evaluation_status": "Retrospective E benchmark; T-only selection; all trials retained",
+      "validation": {
+        "balanced_accuracy": 0.8912037037037036
+      }
+    }
+  ],
+  "release": "artifacts/models/neurocross_mi/run_v1",
+  "evaluation_sha256": "8b6dace1db1644170b8c47810144b76cc59b9c8c2602f34e46f0b943d2f37c00"
+}

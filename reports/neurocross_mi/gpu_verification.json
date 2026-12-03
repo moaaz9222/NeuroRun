@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "gpu_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "tensorflow": "2.17.1",
+  "models": [
+    {
+      "candidate": "cnn",
+      "parameters": 50376,
+      "forward_backward_seconds": 7.934893500000001,
+      "finite_gradients": true,
+      "serialization_match": true
+    },
+    {
+      "candidate": "temporal",
+      "parameters": 59880,
+      "forward_backward_seconds": 2.616129700000002,
+      "finite_gradients": true,
+      "serialization_match": true
+    },
+    {
+      "candidate": "spectral",
+      "parameters": 3296,
+      "forward_backward_seconds": 2.391009799999999,
+      "finite_gradients": true,
+      "serialization_match": true
+    },
+    {
+      "candidate": "concat",
+      "parameters": 65540,
+      "forward_backward_seconds": 2.981666500000003,
+      "finite_gradients": true,
+      "serialization_match": true
+    },
+    {
+      "candidate": "cross",
+      "parameters": 70484,
+      "forward_backward_seconds": 3.3134648999999996,
+      "finite_gradients": true,
+      "serialization_match": true
+    },
+    {
+      "candidate": "gated",
+      "parameters": 75140,
+      "forward_backward_seconds": 3.917346207999998,
+      "finite_gradients": true,
+      "serialization_match": true
+    }
+  ],
+  "crop_shapes": "passed",
+  "resume_optimizer_iterations": 2,
+  "auxiliary_contrastive_consistency": "finite gradients; one epoch only",
+  "synthetic_overfit_accuracy": 1.0,
+  "interpretation": "Synthetic training fit only; not validation or E accuracy",
+  "memory_bytes": {
+    "current": 4895488,
+    "peak": 672495872
+  },
+  "artifacts": "/mnt/e/projects/BCI/tmp/neurocross_checks/20261011_191745"
+}

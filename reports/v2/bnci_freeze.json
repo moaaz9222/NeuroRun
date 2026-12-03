@@ -1,0 +1,150 @@
+{
+  "registry_sha256": "c2efe4489c0d82f2ae08c1226b210810a7bfc65944f9c9d124c4c0352f9da770",
+  "protocol_sha256": "ff640b6e2d2cb961fe273737412b3b421895f81bf2a3aaf3ef5e95d8ef0cc0c4",
+  "code_sha256": {
+    "src/neurorun/models/spatial.py": "21eb5f4a8cd8d7cb09dbe03a3a505f095a08dedb1ecb9a111889905c35c54681",
+    "src/neurorun/models/v2.py": "9b9424574bc0dc6c66d3460effb7d579a9cbed5511f05ddd5d71c4cb6ed05eca",
+    "src/neurorun/data/multisource.py": "ea5393297f29619f6d790b5dbb0509ed117ae1b9dad1f1c00f032fb343d15af6",
+    "src/neurorun/signal/processing.py": "72c4366672efc3f4e16dea4eb02eac5311f7e9b58d7c64aacc6f9e0764cccedf"
+  },
+  "frozen_at": "2026-10-10T16:30:22.485160+00:00",
+  "bundles": [
+    {
+      "name": "bnci_personal_001",
+      "source": "bnci",
+      "subject": 1,
+      "metadata_hash": "c97b3ea35d8013a67adebeeee5c502c6559e726083cd0697d76ed72674d29d5b",
+      "model_sha256": "dd718c86c7ff92acad012c7b4a71036b80bde9f5346c0e9f2642ce819c59a87d",
+      "validation_ba": 0.9305555555555556,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "bnci_personal_002",
+      "source": "bnci",
+      "subject": 2,
+      "metadata_hash": "1267b506367e1d52fb71fa4354f5bc1c3f37eec1ffc4e1c5808bd35dee7f4fcb",
+      "model_sha256": "b7ccc59be6fbe1e69b9122b8af4eb1416e78149ad713186cbf990ca268cdd6c1",
+      "validation_ba": 0.6736111111111112,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "bnci_personal_003",
+      "source": "bnci",
+      "subject": 3,
+      "metadata_hash": "43782a36ad0a7247fb8896a0875f18dbc0a68560b42227318e912947f42a0666",
+      "model_sha256": "4c070413dc1f39dc52470fc7d42e7901f7b9247752d21f4685d0972276e8e600",
+      "validation_ba": 0.9444444444444444,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    },
+    {
+      "name": "bnci_personal_004",
+      "source": "bnci",
+      "subject": 4,
+      "metadata_hash": "163669cb975ec2d9abb595670d73c33438ec7e128d1c865f78b27592b74c8a66",
+      "model_sha256": "0fcdf3cbb23ebd22a4e7031f19fee94c5055520a1d67c11083af02ecea4fe4a8",
+      "validation_ba": 0.75,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "bnci_personal_005",
+      "source": "bnci",
+      "subject": 5,
+      "metadata_hash": "8f9b9ca5bb142399acec3d009fda37de0a9d38230db94b20272f8e2b3ceca938",
+      "model_sha256": "c41f9a1e4a2510acbc8c2b88efb9b48e341a848de386c37f16e2cebcd9d8270d",
+      "validation_ba": 0.8888888888888888,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    },
+    {
+      "name": "bnci_personal_006",
+      "source": "bnci",
+      "subject": 6,
+      "metadata_hash": "c8af72611e6ae4a5a053668d00df6b0f6df586c14f5ac614db2fd209ce60c69e",
+      "model_sha256": "4580936c9b7508a3e62034c25d8946080ee20e191cdff9ee0c7af6e6d7741163",
+      "validation_ba": 0.7222222222222222,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "bnci_personal_007",
+      "source": "bnci",
+      "subject": 7,
+      "metadata_hash": "25ee6ca63903d7a7f42fd6751c1348e684bd6a092b8aa9ff8cb4bce1b3fb4a5c",
+      "model_sha256": "e6c735b9992f59b062b88cbc60d70c9b021f791940817beccf9bbddb11c6a9ea",
+      "validation_ba": 0.9097222222222222,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "bnci_personal_008",
+      "source": "bnci",
+      "subject": 8,
+      "metadata_hash": "9942f8c82516779d47a6c918ff5d84bdcb79ed200609be0eb34d833722ae648c",
+      "model_sha256": "7cb8898af25f0b226d50ca584a2347c933b096aefd992d55bdde554657df54fd",
+      "validation_ba": 0.9791666666666667,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "bnci_personal_009",
+      "source": "bnci",
+      "subject": 9,
+      "metadata_hash": "7166e73d4cbec4039721cb4a28f882637a916c650da0c9f9d0404eec547599ba",
+      "model_sha256": "efe110deed8ed56530fca1b50d8fdafe1d311e61d9ac7c1fb4f1d431fb33ff91",
+      "validation_ba": 0.8263888888888888,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.9
+    }
+  ]
+}

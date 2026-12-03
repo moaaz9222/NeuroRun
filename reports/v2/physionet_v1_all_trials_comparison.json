@@ -1,0 +1,46 @@
+{
+  "protocol": "retrospective v1 frozen bundles, all 150 eligible trials, probabilities argmax, no QC exclusion",
+  "per_subject": [
+    {
+      "subject": 1,
+      "BA": 0.48214285714285715
+    },
+    {
+      "subject": 2,
+      "BA": 0.5267857142857143
+    },
+    {
+      "subject": 3,
+      "BA": 0.6071428571428572
+    },
+    {
+      "subject": 4,
+      "BA": 0.3839285714285714
+    },
+    {
+      "subject": 5,
+      "BA": 0.4017857142857143
+    },
+    {
+      "subject": 6,
+      "BA": 0.5
+    },
+    {
+      "subject": 7,
+      "BA": 1.0
+    },
+    {
+      "subject": 8,
+      "BA": 0.35714285714285715
+    },
+    {
+      "subject": 9,
+      "BA": 0.5357142857142857
+    },
+    {
+      "subject": 10,
+      "BA": 0.48214285714285715
+    }
+  ],
+  "mean_balanced_accuracy": 0.5276785714285713
+}

@@ -1,0 +1,118 @@
+{
+  "all_nine_upstream_weight_hashes_match": true,
+  "normalization_session": "T",
+  "normalization_trials_per_subject": 288,
+  "all_trials_in_one_E_recording_per_subject_verified": [
+    {
+      "subject": 1,
+      "weights_sha256": "15a6a6cd7454d4d5b1b59adfe1d9636140fb0bd5a5e0f42adafadb4a36e9b1fd",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 2,
+      "weights_sha256": "e9a26fca0e07a82b1374ffbdeedf3bf8d16ba67a39603d39160613a54590171d",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 3,
+      "weights_sha256": "acec4e58ac81d0df72c89e1910aca444cda11a8c76465780b709c318925c2e9b",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 4,
+      "weights_sha256": "87a3e5973b35d6e81500f6d134669a6dda16eeca41e24a90da7cbc757f457b92",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 5,
+      "weights_sha256": "685da44928c8c0d57dcd9247016b0a48f09af02e041a923596ff5c5077c1aeee",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 6,
+      "weights_sha256": "ddfffffa081e197b4e5117c24a186a056a74a358cc4f81f436864ae34b16be3d",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 7,
+      "weights_sha256": "a9cb9da09f0b52f331fdcdd47899a7eec3affa4d4a3cfd674e2e8c4ac85f0866",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 8,
+      "weights_sha256": "86ba692320a1d057b116b9a88f9b1de966ae7f93487bfc05d097fd87e18363c7",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "subject": 9,
+      "weights_sha256": "46bc137b2b6e34e6ecdc092099918b2c2fd322830786bdbfc93d6f0ea7c97ba8",
+      "replay_trials": 48,
+      "offline_replay_parity": true,
+      "actions_seen": [
+        "duck",
+        "jump",
+        "left",
+        "right"
+      ]
+    }
+  ],
+  "changed_class_annotations_leave_predictions_and_commands_identical": true,
+  "feature_inference_command_p95_ms": 269.63435499974366,
+  "note": "Latency excludes 4.5-second signal acquisition and browser drawing"
+}

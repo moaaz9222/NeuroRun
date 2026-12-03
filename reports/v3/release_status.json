@@ -1,0 +1,41 @@
+{
+  "version": "3.0.0",
+  "backend_catalog_version": "3.0",
+  "evaluation_status": "published pretrained checkpoint reproduction, not a new independent test",
+  "mean_four_class_balanced_accuracy": 0.8109567901234569,
+  "participants": 9,
+  "evaluation_trials": 2592,
+  "original_weight_hashes_verified": true,
+  "offline_replay_parity_trials": 432,
+  "browser_errors": [],
+  "measured_fps": 60.0075009376172,
+  "tests": {
+    "tests": 29,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "dependency_check": "pip check passed",
+  "pdf": {
+    "path": "reports/v3/PRESENTATION_BRIEF_AR.pdf",
+    "pages": 3,
+    "all_pages_rendered_and_visually_reviewed": true
+  },
+  "video": {
+    "path": "reports/v3/DEMO_RECORDING.mp4",
+    "duration_seconds": 64.32,
+    "recording_fps": 25,
+    "codec": "H264",
+    "playback_frame_reviewed": true
+  },
+  "artifacts": {
+    "PRESENTATION_BRIEF_AR.pdf": {
+      "bytes": 243853,
+      "sha256": "1a78edc96c23a6293cf1eddee45c712fa17d08291b3b8d9f249bb6cd1ca11b15"
+    },
+    "DEMO_RECORDING.mp4": {
+      "bytes": 3676420,
+      "sha256": "28c0ad511a6be2d6afd62daa4aed31df5920cc7bed737cf128d1a8d2095cf42f"
+    }
+  }
+}

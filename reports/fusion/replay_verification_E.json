@@ -1,0 +1,71 @@
+{
+  "session": "E",
+  "subjects": [
+    {
+      "subject": 1,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "386e3c96011b94bb0f6a1649d5920764f2b71fbda5d461e286363430b13887ba"
+    },
+    {
+      "subject": 2,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "c4578adbcbb601929727c1e3da0c8aec6e9234c636c7f60297a524faa5b5dab5"
+    },
+    {
+      "subject": 3,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "4d7772d250a25eda4a1ea68ea09ff973e2f74091f46163216199c58c2d138ce0"
+    },
+    {
+      "subject": 4,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "56cda1c8e408471caa53fcf496566fc5238579f93712b1e4862da3d0b9af942c"
+    },
+    {
+      "subject": 5,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "15c4e94f5f5c8b6447def84d04ba5737b4a813d44009b6ac80ecc8d48c5c5355"
+    },
+    {
+      "subject": 6,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "3f361d8955511b7aaf63882ba992dafd2be5c37a8934b7dcfe12b9d71c2fe45a"
+    },
+    {
+      "subject": 7,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "c0242cea3550ec1ecae9915839d48dd3799b33542964a203edf01c83d953ed95"
+    },
+    {
+      "subject": 8,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "534bc57512c3c6b774aecb38786ac112794df70c0756373702ef57a564b68814"
+    },
+    {
+      "subject": 9,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "74af591edcb3d867d21d68b6f20c68ad37afacfa70d2ef6c3664fa24871b8c9e"
+    }
+  ],
+  "changing_labels_did_not_change_commands": true,
+  "p95_feature_inference_command_ms": 104.16205000019545,
+  "signal_acquisition_seconds": 4.5
+}

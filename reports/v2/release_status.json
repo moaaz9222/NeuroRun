@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "dashboard": "http://127.0.0.1:8501",
+  "installed_dependencies": 73,
+  "models": 115,
+  "tests_per_environment": 22,
+  "reported_ba_bnci": 0.808641975308642,
+  "matched_original_physionet_cohort_ba": 0.6294642857142857,
+  "physionet_all_106_ba": 0.620872641509434,
+  "artifacts": {
+    "reports/v2/ACADEMIC_REPORT_AR.pdf": "92ddbcc5a6f3ed08a823a78b0c7406ee389aa3f68f4605eef0fed3804fdd10ac",
+    "reports/v2/browser_check.json": "a59dac849dc391d53cda1f5731fe103d9bf6f722e28edf06517e74dc127622bf",
+    "reports/v2/verification.json": "6173d7604df46d3da592a15e9f33723be94474f5e8d1c7c8aa6e681e9999061c",
+    "reports/v2/tests.xml": "1680d535396abcd3cbf11418a87fdfec0489e2e7d7a7e826bce14d0e3240be6e",
+    "reports/v2/fresh_environment_tests.xml": "7e693edd080a2cbf70a304d1a625b4e62d688da36666b70bddf93a9c229eb603",
+    "requirements-lock.txt": "4957125af243e66987b0df313770455aa5dc4a65ba26d587d1d15cc8580449b8"
+  },
+  "pdf_pages": 5,
+  "final_artifacts_visually_reviewed": true
+}

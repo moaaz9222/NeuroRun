@@ -1,0 +1,336 @@
+{
+  "platform": "Windows-11-10.0.22631-SP0",
+  "frozen_registry_sha256": "5abb2689b1ab5ad62643dec98a6565f5833bb9d5798f61351e363eeed5be46fe",
+  "models": [
+    {
+      "subject": 1,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 3.8743019104003906e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0"
+      ]
+    },
+    {
+      "subject": 1,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 5.960464477539062e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 1,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 5.364418029785156e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 2,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 4.470348358154297e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 2,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 2.384185791015625e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 2,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 4.172325134277344e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 3,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 4.470348358154297e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 3,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 5.066394805908203e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 3,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 4.76837158203125e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 4,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 5.960464477539062e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 4,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 2.980232238769531e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 4,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 2.384185791015625e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 5,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 3.5762786865234375e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 5,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 1.7881393432617188e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 5,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 2.980232238769531e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 6,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 2.682209014892578e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 6,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 8.940696716308594e-08,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 6,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 2.086162567138672e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 7,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 4.76837158203125e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 7,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 4.76837158203125e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 7,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 3.5762786865234375e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 8,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 6.556510925292969e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 8,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 3.5762786865234375e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 8,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 4.470348358154297e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 9,
+      "variant": "fusion",
+      "windows": 288,
+      "maximum_probability_difference": 3.8743019104003906e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 9,
+      "variant": "temporal",
+      "windows": 288,
+      "maximum_probability_difference": 2.980232238769531e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    },
+    {
+      "subject": 9,
+      "variant": "wavelet",
+      "windows": 288,
+      "maximum_probability_difference": 6.854534149169922e-07,
+      "class_predictions_identical": true,
+      "from_scratch_verified": true,
+      "training_device": [
+        "/physical_device:CPU:0",
+        "/physical_device:GPU:0"
+      ]
+    }
+  ],
+  "gpu_trained_models": 26,
+  "cpu_trained_models": 1,
+  "participants": 9,
+  "e_trials_per_variant": 2592,
+  "verified_predictions_across_variants": 7776,
+  "from_scratch_and_T_only_provenance_verified": true,
+  "frozen_evaluation_and_app_predictions_match": true
+}

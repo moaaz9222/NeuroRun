@@ -1,0 +1,23 @@
+{
+  "completed_at": "2026-10-10T20:56:34.997177+00:00",
+  "architecture": "NeuroWaveFusion-v2",
+  "source": "bnci_fusion",
+  "participants": 9,
+  "e_trials": 2592,
+  "from_scratch": true,
+  "branch_scores": {
+    "fusion": 0.5652006172839505,
+    "temporal": 0.5725308641975309,
+    "wavelet": 0.5243055555555556
+  },
+  "gpu_trained_models": 26,
+  "cpu_trained_models": 1,
+  "tests_passed": 32,
+  "all_7776_predictions_verified_in_windows": true,
+  "replay_windows_verified": 432,
+  "p95_feature_inference_command_ms": 104.16205000019545,
+  "measured_browser_fps": 53.142022053939186,
+  "model_source_sha256": "3701157c35ff82b765bc533eb2f5c0fd3cd053dc02d359be576d14627a127ebf",
+  "model_registry_sha256": "5abb2689b1ab5ad62643dec98a6565f5833bb9d5798f61351e363eeed5be46fe",
+  "e_report_sha256": "7212089a8023c8c1f72b3aeb3060b397810f05588303485650c46cfc2dadf9eb"
+}

@@ -1,0 +1,22 @@
+{
+  "restarted_utc": "2026-10-13T14:45:00Z",
+  "reason": "Unexpected worker and WSL session exit; no Python error recorded; user pause marker remained false",
+  "checkpoint_job": "release/seed42/A09",
+  "restored_epoch": 2,
+  "restored_optimizer_iterations": 18,
+  "checkpoint_verified": true,
+  "checkpoint_tensors_read": 178,
+  "checkpoint_evidence": "reports/neurocross_mi/checkpoint.20261013T144458Z.json",
+  "completed_development_jobs": 222,
+  "launcher_pid": 24200,
+  "awake_guard_pid": 14132,
+  "worker_pid": 407,
+  "resume_confirmed": true,
+  "confirmed_epoch": 32,
+  "confirmed_optimizer_iterations": 288,
+  "completed_final_fits": 10,
+  "next_job": "release/seed2026/shared",
+  "frozen_sources_unchanged": true,
+  "E_read": false,
+  "verified_utc": "2026-10-13T14:50:45.032121+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "source": "S001R08 development recording",
+  "sampling_rate": 160,
+  "channels": [
+    "C3",
+    "Cz",
+    "C4"
+  ],
+  "window_samples": 480,
+  "tick_ms_p50": 0.2808999997796491,
+  "tick_ms_p95": 0.3359000002092216,
+  "decision_tick_ms_p50": 3.2973999996102066,
+  "decision_tick_ms_p95": 6.261470000481485,
+  "decision_count": 15,
+  "includes": "causal chunk filtering, feature extraction, model, policy, game step",
+  "excludes": "disk/model loading, UI rendering, real-time signal accumulation",
+  "cue_to_decision_recorded_seconds": 3.5,
+  "target_decision_execution_p95_ms": 250,
+  "passed_execution_target": true
+}

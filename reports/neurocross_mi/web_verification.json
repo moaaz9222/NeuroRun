@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "url": "http://127.0.0.1:8501",
+  "source": "bnci_neurocross",
+  "published_participants": 9,
+  "n_classes": 4,
+  "default_seed": 42,
+  "deployment_E_balanced_accuracy": 0.7083333333333334,
+  "first_E_prediction_parity": true,
+  "signal_window_seconds": 4,
+  "command": "left",
+  "sample_cursor": 1750,
+  "evaluation_sha256": "8b6dace1db1644170b8c47810144b76cc59b9c8c2602f34e46f0b943d2f37c00",
+  "verification_code_sha256": "20f0c9c3382d75f394f40d7752f8c692810f696054d8b0573c85ec898daef0cd",
+  "browser_verification": true,
+  "browser_fps_observed": 60,
+  "displayed_default_seed_accuracy": "70.8%",
+  "displayed_command_threshold": "25.0%",
+  "browser_console_errors": [],
+  "ui_screenshot": "reports/neurocross_mi/ui_verification.jpg"
+}

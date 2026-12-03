@@ -1,0 +1,292 @@
+{
+  "bundles": [
+    {
+      "subject": 1,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "15a6a6cd7454d4d5b1b59adfe1d9636140fb0bd5a5e0f42adafadb4a36e9b1fd",
+      "normalization_sha256": "12146207e675f6543ba3c7cf3b18c98d3c9463fcfbab08acc9804a952422509b",
+      "normalization_session": "T",
+      "normalization_input_sha256": "054f02e70cf9c4ada1517e9b9864f45407939c1062c6793516585c6f511d0325",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 2,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "e9a26fca0e07a82b1374ffbdeedf3bf8d16ba67a39603d39160613a54590171d",
+      "normalization_sha256": "2fe37e52e752a094195b8e565733e60e0c4d3d1fa2da3c7144a435495d548e9d",
+      "normalization_session": "T",
+      "normalization_input_sha256": "5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 3,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "acec4e58ac81d0df72c89e1910aca444cda11a8c76465780b709c318925c2e9b",
+      "normalization_sha256": "37d05f8ce6ceeb0b1f1eaf6f9c8a526d6eceac00e1c3fafa3706563fae9a7c05",
+      "normalization_session": "T",
+      "normalization_input_sha256": "7e731ee8b681d5da6ecb11ae1d4e64b1653c7f15aad5d6b7620b25ce53141e80",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 4,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "87a3e5973b35d6e81500f6d134669a6dda16eeca41e24a90da7cbc757f457b92",
+      "normalization_sha256": "f9f5ff1535ed8fe14d695889948712e8393234b49eb7a8ac7c9b517e2c880eb4",
+      "normalization_session": "T",
+      "normalization_input_sha256": "15850d81b95fc88cc8b9589eb9b713d49fa071e28adaf32d675b3eaa30591d6e",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 5,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "685da44928c8c0d57dcd9247016b0a48f09af02e041a923596ff5c5077c1aeee",
+      "normalization_sha256": "9c5d62ee1cbda6914514b59b6078da6e9f053f3fe8511b195eafc2f63627b815",
+      "normalization_session": "T",
+      "normalization_input_sha256": "77387d3b669f4ed9a7c1dac4dcba4c2c40c8910bae20fb961bb7cf5a94912950",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 6,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "ddfffffa081e197b4e5117c24a186a056a74a358cc4f81f436864ae34b16be3d",
+      "normalization_sha256": "2f6cf872a9d3c9c9d522ddaadac5349bc2bbade10a525ae15cadd023819298ad",
+      "normalization_session": "T",
+      "normalization_input_sha256": "4dc3be1b0d60279134d1220323c73c68cf73799339a7fb224087a3c560a9a7e2",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 7,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "a9cb9da09f0b52f331fdcdd47899a7eec3affa4d4a3cfd674e2e8c4ac85f0866",
+      "normalization_sha256": "99893921fbbddbad829d7b8b7838c23b997ffa8f164487e5d7a911641403744f",
+      "normalization_session": "T",
+      "normalization_input_sha256": "43b6bbef0be78f0ac2b66cb2d9679091f1f5b7f0a5d4ebef73d2c7cc8e11aa96",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 8,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "86ba692320a1d057b116b9a88f9b1de966ae7f93487bfc05d097fd87e18363c7",
+      "normalization_sha256": "48fe493c3d634da2eb023518ba113e8bea28b10582c6803effe7ee476d50dcf1",
+      "normalization_session": "T",
+      "normalization_input_sha256": "7a4b3bd602d5bc307d3f4527fca2cf076659e94aca584dd64f6286fd413a82f2",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    },
+    {
+      "subject": 9,
+      "source": "bnci4",
+      "n_classes": 4,
+      "candidate": {
+        "kind": "ATCNet",
+        "classifier": "pretrained"
+      },
+      "classes": [
+        "Left hand",
+        "Right hand",
+        "Feet",
+        "Tongue"
+      ],
+      "actions": [
+        "left",
+        "right",
+        "jump",
+        "duck"
+      ],
+      "threshold": 0.4,
+      "threshold_origin": "fixed demo operating point; not confidence calibration",
+      "weights_sha256": "46bc137b2b6e34e6ecdc092099918b2c2fd322830786bdbfc93d6f0ea7c97ba8",
+      "normalization_sha256": "3d51e0b2e7008946766a7853a3a8b58f9fbb9a960600f779b329334c94c97621",
+      "normalization_session": "T",
+      "normalization_input_sha256": "b28d8a262c779c8cad9cc80ee6aa9c5691cfa6617c03befe490a090347ebd15c",
+      "normalization_trials": 288,
+      "upstream_commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+      "upstream": "https://github.com/Altaheri/EEG-ATCNet",
+      "input": "Raw 22-channel microvolts; 1125 samples; per-channel/per-time T-only scaling",
+      "evaluation_status": "Published checkpoint reproduction; not a new independent test"
+    }
+  ]
+}

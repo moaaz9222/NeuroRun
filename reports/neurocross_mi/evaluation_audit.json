@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-10-13T16:05:44.608241+00:00",
+  "models": 27,
+  "predictions": 7776,
+  "trials_per_seed": 2592,
+  "mean_participant_ba_across_seeds": 0.7191358024691358,
+  "evaluation_sha256": "8b6dace1db1644170b8c47810144b76cc59b9c8c2602f34e46f0b943d2f37c00",
+  "audit_code_sha256": "b2dd91d00a82ee5ba4f1d39555532dc41b62d42edc2ca2db8387a4e651253728",
+  "checks": [
+    "Complete frozen cohort",
+    "Unchanged original T sources and frozen campaign code",
+    "All shared source refits and inherited normalization",
+    "Fixed refit epochs and optimizer steps",
+    "Every original E trial, label and artifact flag",
+    "Argmax and probabilities",
+    "All scalar and per-class metrics",
+    "Equal participant and seed weighting",
+    "Participant bootstrap interval",
+    "Predeclared target flags"
+  ]
+}

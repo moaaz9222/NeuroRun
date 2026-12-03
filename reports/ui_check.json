@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "pages": [
+    {
+      "page": "Overview",
+      "errors": []
+    },
+    {
+      "page": "Signal Lab",
+      "errors": []
+    },
+    {
+      "page": "Model Evaluation",
+      "errors": []
+    },
+    {
+      "page": "BCI Game",
+      "errors": []
+    },
+    {
+      "page": "Manual Game",
+      "errors": []
+    },
+    {
+      "page": "Experiments",
+      "errors": []
+    }
+  ],
+  "playback_controls": [
+    "start",
+    "pause",
+    "stop",
+    "reset"
+  ],
+  "exploration_wavelet_changed": "sym5"
+}

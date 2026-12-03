@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "device": "CPU",
+  "tensorflow": "2.20.0",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "visible_gpus": [],
+  "subjects": [
+    {
+      "subject": 1,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 7.450580596923828e-07,
+      "offline_replay_max_probability_error": 3.2782554626464844e-07,
+      "batch_288_seconds": 3.3720972999999503,
+      "weights_sha256": "b5cc1b2b5aea43ce1b93c2f20339c376692d93da5b1efcee0e0973d0b38858a5"
+    },
+    {
+      "subject": 2,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 1.0728836059570312e-06,
+      "offline_replay_max_probability_error": 9.238719940185547e-07,
+      "batch_288_seconds": 3.195622100000037,
+      "weights_sha256": "a2a48d83f4855c0552af9e932d0d6f0105477dcbd63712a38dac560495523756"
+    },
+    {
+      "subject": 3,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 6.556510925292969e-07,
+      "offline_replay_max_probability_error": 4.470348358154297e-07,
+      "batch_288_seconds": 3.911945599998944,
+      "weights_sha256": "e3fbee0b578e5072d47a20d33e42ab4bd2031bd7dd0d68d1da527fbfdfcf4656"
+    },
+    {
+      "subject": 4,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 7.748603820800781e-07,
+      "offline_replay_max_probability_error": 5.364418029785156e-07,
+      "batch_288_seconds": 3.815658600000461,
+      "weights_sha256": "57f16dcfc65a0ff470806a3308079f435ec9569a74a1eee2d5f40e315fef912c"
+    },
+    {
+      "subject": 5,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 6.556510925292969e-07,
+      "offline_replay_max_probability_error": 5.960464477539062e-07,
+      "batch_288_seconds": 3.826269900000625,
+      "weights_sha256": "064ecd5c4f550edda60848a7813a670b62eadc8595631ecde22929c859131e3b"
+    },
+    {
+      "subject": 6,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 1.1920928955078125e-06,
+      "offline_replay_max_probability_error": 6.556510925292969e-07,
+      "batch_288_seconds": 3.741659899998922,
+      "weights_sha256": "3d69eff5b96ff445916f934f8abcb3ba1796d8575e12d90c2695b1cbb6fbe962"
+    },
+    {
+      "subject": 7,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 7.748603820800781e-07,
+      "offline_replay_max_probability_error": 3.5762786865234375e-07,
+      "batch_288_seconds": 3.386484999999084,
+      "weights_sha256": "8600b60d0992603cc6777b73100378738fc909d89e0554d14e45d0ffa80b2bda"
+    },
+    {
+      "subject": 8,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 1.0728836059570312e-06,
+      "offline_replay_max_probability_error": 5.364418029785156e-07,
+      "batch_288_seconds": 3.4939832000000024,
+      "weights_sha256": "1f9f4a5cb094e62c66c26495e4d7caeaafabf77edf67f518f7545d681ebc5a48"
+    },
+    {
+      "subject": 9,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 9.238719940185547e-07,
+      "offline_replay_max_probability_error": 6.258487701416016e-07,
+      "batch_288_seconds": 3.8142827000010584,
+      "weights_sha256": "3e0d70c69368741afe029134693eb4ccd150c36fbac3e696011faacf09bbd1c6"
+    }
+  ],
+  "E_trials_verified": 2592,
+  "replay_windows_verified": 432,
+  "annotation_label_independence": true,
+  "four_action_mapping": true,
+  "invalid_raw_input_rejection": true,
+  "participant_model_recording_binding": true,
+  "feature_inference_command_ms_p50": 74.33659999969677,
+  "feature_inference_command_ms_p95": 99.08598500032895,
+  "decision_tick_ms_p50": 75.59814999967784,
+  "decision_tick_ms_p95": 100.77321999960986,
+  "signal_acquisition_seconds": 4.0,
+  "latency_includes": "Full decision tick includes consumed-sample filtering, buffers, quality checks, adapter normalization/filter bank, inference, policy and game step.",
+  "latency_excludes": "Signal acquisition, loading, UI rendering and network transit.",
+  "benchmark_condition": "Sequential replay; game time held fixed to retain every trial.",
+  "evaluation_sha256": "8b6dace1db1644170b8c47810144b76cc59b9c8c2602f34e46f0b943d2f37c00",
+  "verification_code_sha256": "d64aa7e10c166d626fd7882df9b6cdb990cbec9bb86f857b178eb786f86b0797"
+}

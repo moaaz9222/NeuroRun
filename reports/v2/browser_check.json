@@ -1,0 +1,52 @@
+{
+  "errors": [],
+  "performance": {
+    "frames": 240,
+    "meanFrameMs": 16.664166666666667,
+    "p95FrameMs": 16.800000000000182,
+    "gameElapsed": 4.82708333333322,
+    "gameLane": 1,
+    "recordedSeconds": 38.616,
+    "state": "running",
+    "source": "bnci",
+    "latest": {
+      "session_id": "3d3c97bc66b2",
+      "trial_id": "S001R101T004",
+      "prediction_id": "3d3c97bc66b2:S001R101T004:prediction",
+      "command_id": "3d3c97bc66b2:S001R101T004:command",
+      "window_start_sample": 8756,
+      "window_end_sample": 9506,
+      "sample_cursor": 9506,
+      "recorded_seconds": 38.024,
+      "subject_id": 1,
+      "run_id": 101,
+      "source_sha256": "53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62",
+      "bundle": "bnci_personal_001",
+      "model_sha256": "dd718c86c7ff92acad012c7b4a71036b80bde9f5346c0e9f2642ce819c59a87d",
+      "threshold": 0.85,
+      "quality": "valid",
+      "reason": null,
+      "probabilities": [
+        0.03831686753655328,
+        0.9616831324634467
+      ],
+      "predicted_class": 1,
+      "status": "accepted",
+      "target_lane": 1,
+      "command_applied": true,
+      "lane": 1,
+      "lane_before": 0,
+      "score": 0,
+      "collisions": 0,
+      "feature_inference_command_ms": 3.5296000005473616,
+      "signal_window_seconds": 3,
+      "cue_to_decision_seconds": 3.5
+    },
+    "session": "3d3c97bc66b2"
+  },
+  "pausedClockStable": true,
+  "bothSourcesReplayed": true,
+  "manualKeyboardTested": true,
+  "horizontalOverflow": false,
+  "measured_fps": 60.00900135020253
+}

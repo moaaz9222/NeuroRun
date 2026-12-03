@@ -1,0 +1,189 @@
+{
+  "state": "complete",
+  "subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    1
+  ],
+  "variants": [
+    "fusion",
+    "temporal",
+    "wavelet"
+  ],
+  "epochs_max": 200,
+  "completed": [
+    {
+      "subject": 2,
+      "variant": "fusion",
+      "selected_epochs": 35,
+      "validation_ba": 0.625
+    },
+    {
+      "subject": 2,
+      "variant": "temporal",
+      "selected_epochs": 39,
+      "validation_ba": 0.5
+    },
+    {
+      "subject": 2,
+      "variant": "wavelet",
+      "selected_epochs": 35,
+      "validation_ba": 0.5208333333333333
+    },
+    {
+      "subject": 3,
+      "variant": "fusion",
+      "selected_epochs": 40,
+      "validation_ba": 0.6875
+    },
+    {
+      "subject": 3,
+      "variant": "temporal",
+      "selected_epochs": 56,
+      "validation_ba": 0.75
+    },
+    {
+      "subject": 3,
+      "variant": "wavelet",
+      "selected_epochs": 41,
+      "validation_ba": 0.6875
+    },
+    {
+      "subject": 4,
+      "variant": "fusion",
+      "selected_epochs": 60,
+      "validation_ba": 0.6458333333333334
+    },
+    {
+      "subject": 4,
+      "variant": "temporal",
+      "selected_epochs": 40,
+      "validation_ba": 0.5625
+    },
+    {
+      "subject": 4,
+      "variant": "wavelet",
+      "selected_epochs": 18,
+      "validation_ba": 0.5416666666666667
+    },
+    {
+      "subject": 5,
+      "variant": "fusion",
+      "selected_epochs": 36,
+      "validation_ba": 0.47916666666666663
+    },
+    {
+      "subject": 5,
+      "variant": "temporal",
+      "selected_epochs": 29,
+      "validation_ba": 0.47916666666666674
+    },
+    {
+      "subject": 5,
+      "variant": "wavelet",
+      "selected_epochs": 14,
+      "validation_ba": 0.375
+    },
+    {
+      "subject": 6,
+      "variant": "fusion",
+      "selected_epochs": 17,
+      "validation_ba": 0.4375
+    },
+    {
+      "subject": 6,
+      "variant": "temporal",
+      "selected_epochs": 5,
+      "validation_ba": 0.3333333333333333
+    },
+    {
+      "subject": 6,
+      "variant": "wavelet",
+      "selected_epochs": 14,
+      "validation_ba": 0.5
+    },
+    {
+      "subject": 7,
+      "variant": "fusion",
+      "selected_epochs": 32,
+      "validation_ba": 0.625
+    },
+    {
+      "subject": 7,
+      "variant": "temporal",
+      "selected_epochs": 79,
+      "validation_ba": 0.8125000000000001
+    },
+    {
+      "subject": 7,
+      "variant": "wavelet",
+      "selected_epochs": 11,
+      "validation_ba": 0.5625
+    },
+    {
+      "subject": 8,
+      "variant": "fusion",
+      "selected_epochs": 38,
+      "validation_ba": 0.6666666666666666
+    },
+    {
+      "subject": 8,
+      "variant": "temporal",
+      "selected_epochs": 50,
+      "validation_ba": 0.625
+    },
+    {
+      "subject": 8,
+      "variant": "wavelet",
+      "selected_epochs": 38,
+      "validation_ba": 0.75
+    },
+    {
+      "subject": 9,
+      "variant": "fusion",
+      "selected_epochs": 29,
+      "validation_ba": 0.7916666666666666
+    },
+    {
+      "subject": 9,
+      "variant": "temporal",
+      "selected_epochs": 78,
+      "validation_ba": 0.6875
+    },
+    {
+      "subject": 9,
+      "variant": "wavelet",
+      "selected_epochs": 70,
+      "validation_ba": 0.7916666666666666
+    },
+    {
+      "subject": 1,
+      "variant": "fusion",
+      "selected_epochs": 28,
+      "validation_ba": 0.6458333333333333
+    },
+    {
+      "subject": 1,
+      "variant": "temporal",
+      "selected_epochs": 83,
+      "validation_ba": 0.7083333333333334
+    },
+    {
+      "subject": 1,
+      "variant": "wavelet",
+      "selected_epochs": 34,
+      "validation_ba": 0.6458333333333334
+    }
+  ],
+  "device": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]",
+  "current_subject": 1,
+  "current_variant": "wavelet",
+  "evaluation_ba": 0.5652006172839505,
+  "seconds": 2666.6463575420003
+}

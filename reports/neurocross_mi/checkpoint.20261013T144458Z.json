@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-10-13T14:44:37.906765+00:00",
+  "job": "release/seed42/A09",
+  "epoch": 2,
+  "optimizer_iterations": 18,
+  "checkpoint": "resume/ckpt-2",
+  "checkpoint_tensors_read": 178,
+  "selected_weight_datasets_read": 70,
+  "E_read": false,
+  "files": [
+    {
+      "path": "resume/ckpt-2.index",
+      "sha256": "b643065bc301e4c41be0f3200fbcf8e9bb1821d70ef7f7437d3c49d2811f4d6c"
+    },
+    {
+      "path": "resume/ckpt-2.data-00000-of-00001",
+      "sha256": "0c14c59b99ef5afb04a1cd0bc6672ca99309033ba5b40bec4f5b1216f24f2fb2"
+    },
+    {
+      "path": "best-0002.weights.h5",
+      "sha256": "f3f4dead0a4ce53cf8853b1271f0e81559fdf208930d8cc572e018696dbd9344"
+    },
+    {
+      "path": "normalization.npz",
+      "sha256": "2fb33f415f1a60fae5e2e7586485aa9285697934c948e7899f6eaa8552d6aaae"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "page": "Overview",
+      "screenshot": "reports/screenshots/overview.png",
+      "exceptions": []
+    },
+    {
+      "page": "Signal Lab",
+      "screenshot": "reports/screenshots/signal_lab.png",
+      "exceptions": []
+    },
+    {
+      "page": "Model Evaluation",
+      "screenshot": "reports/screenshots/model_evaluation.png",
+      "exceptions": []
+    },
+    {
+      "page": "BCI Game",
+      "screenshot": "reports/screenshots/bci_game.png",
+      "exceptions": []
+    },
+    {
+      "page": "Manual Game",
+      "screenshot": "reports/screenshots/manual_game.png",
+      "exceptions": []
+    },
+    {
+      "page": "Experiments",
+      "screenshot": "reports/screenshots/experiments.png",
+      "exceptions": []
+    }
+  ]
+}

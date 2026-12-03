@@ -1,0 +1,33 @@
+{
+  "paused": false,
+  "reason": "User requested a laptop break; resume only after explicit user instruction.",
+  "paused_utc": "2026-10-13T02:34:26.0743506Z",
+  "completed_development_jobs": 213,
+  "current_job": "jobs/temporal/personal/seed2027/run6/A01",
+  "saved_epoch": 28,
+  "optimizer_iterations": 224,
+  "checkpoint": "resume/ckpt-28",
+  "automation_id": "neurorun-mi",
+  "automation_status": "ACTIVE",
+  "stop_pending": false,
+  "checkpoint_files": [
+    {
+      "path": "E:\\projects\\BCI\\artifacts\\experiments\\neurocross_mi\\run_v1\\jobs\\temporal\\personal\\seed2027\\run6\\A01\\resume\\ckpt-28.index",
+      "sha256": "e37636d966d5c82f8dc1b5b494813621d193f3976d15ee56971c4e445dd96d71"
+    },
+    {
+      "path": "E:\\projects\\BCI\\artifacts\\experiments\\neurocross_mi\\run_v1\\jobs\\temporal\\personal\\seed2027\\run6\\A01\\resume\\ckpt-28.data-00000-of-00001",
+      "sha256": "55a7967060bf9d542d4dbd76eb257e3d462dea507d32234681293239783a8cd5"
+    },
+    {
+      "path": "E:\\projects\\BCI\\artifacts\\experiments\\neurocross_mi\\run_v1\\jobs\\temporal\\personal\\seed2027\\run6\\A01\\best-0021.weights.h5",
+      "sha256": "b39848e8338cb8b5917c69c08c5b1fabf29229fbf0f5592c3454393316c6898b"
+    }
+  ],
+  "worker_stopped": false,
+  "resumed_utc": "2026-10-13T13:32:04.4542756Z",
+  "resume_authorization": "User explicitly requested continuation and a progress summary in this chat.",
+  "resume_confirmed": true,
+  "confirmed_epoch": 72,
+  "confirmed_optimizer_iterations": 576
+}

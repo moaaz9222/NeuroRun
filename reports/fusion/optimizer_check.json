@@ -1,0 +1,13 @@
+{
+  "optimizer_changed_parameters": true,
+  "serialized_prediction_parity": true,
+  "resume_preserved_completed_epochs": true,
+  "session_E_accessed": false,
+  "parameters": 15812,
+  "gpu": "[]",
+  "epoch_seconds": [
+    3.4795733999999356,
+    0.5999415999976918,
+    3.4009560999984387
+  ]
+}

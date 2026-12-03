@@ -1,0 +1,2 @@
+WARNING:tensorflow:From E:\projects\BCI\.venv\Lib\site-packages\keras\src\backend\tensorflow\core.py:233: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+

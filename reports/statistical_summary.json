@@ -1,0 +1,29 @@
+{
+  "personal": {
+    "mean": 0.53125,
+    "median": 0.4910714285714286,
+    "min": 0.35714285714285715,
+    "max": 1.0,
+    "subject_bootstrap_95_percentile_interval": [
+      0.44375,
+      0.6535714285714285
+    ],
+    "resampling_unit": "subject",
+    "draws": 10000,
+    "seed": 20261010
+  },
+  "population": {
+    "mean": 0.561709762956566,
+    "median": 0.5744047619047619,
+    "min": 0.38095238095238093,
+    "max": 0.8893280632411067,
+    "subject_bootstrap_95_percentile_interval": [
+      0.5128032586552408,
+      0.6170075169395821
+    ],
+    "resampling_unit": "subject",
+    "draws": 10000,
+    "seed": 20261010
+  },
+  "interval_interpretation": "Descriptive subject resampling of this fixed cohort; not proof of population generalization or a training-size confidence guarantee."
+}

@@ -1,0 +1,30 @@
+{
+  "tensorflow": "2.17.1",
+  "gpu": [
+    {
+      "compute_capability": [
+        6,
+        1
+      ],
+      "device_name": "Quadro P3200"
+    }
+  ],
+  "matrix_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "matrix_sum": -5488.3466796875,
+  "check_seconds": 0.6912018999999994,
+  "build_info": {
+    "cpu_compiler": "/usr/lib/llvm-17/bin/clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.3",
+    "cudnn_version": "8",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": true
+  }
+}

@@ -1,0 +1,1637 @@
+{
+  "source": "physionet",
+  "bundles": [
+    {
+      "name": "physionet_personal_001",
+      "source": "physionet",
+      "subject": 1,
+      "metadata_hash": "884b0cb0ce903e721e88667c1ab6514ef168608a6509ad173231ccf6b50289b8",
+      "model_sha256": "d15bd84df313904cadee65570b54f588b157cdb196affaffe8bc5dfc71e4a2de",
+      "validation_ba": 0.7991071428571428,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_002",
+      "source": "physionet",
+      "subject": 2,
+      "metadata_hash": "fb7e779ca6c2643a2a4526bbee35275218a3ebc638903835c41e879cfc02e7ba",
+      "model_sha256": "3aa4d5c817c0365fddd4ffe46ae09dafc5fd37868b3b55670dccf0739bfd9c28",
+      "validation_ba": 0.9666666666666667,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_003",
+      "source": "physionet",
+      "subject": 3,
+      "metadata_hash": "1e28284d1daaab0aea95cd71dac536cbd9f9ca803060f6acce3bc41f2ec789f3",
+      "model_sha256": "ed8787f2a70e526f9886b955940177c36b0f8b1dacbc02fcdb1c473845abb33f",
+      "validation_ba": 0.6000000000000001,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_004",
+      "source": "physionet",
+      "subject": 4,
+      "metadata_hash": "45e8ec7ea7334ace815544f2486f54097c1ca4b5b95dc3915a6a18acc137cfa1",
+      "model_sha256": "bc99663b4f0d17fae7333b1e55d212951e4207b2adc9bbe55d9208386394df73",
+      "validation_ba": 0.6666666666666667,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_005",
+      "source": "physionet",
+      "subject": 5,
+      "metadata_hash": "436a9f31e67eb2d7dc89ee613da5fbc5eb5bd6dd803a746a7565854edbd9ffd3",
+      "model_sha256": "ebc48a2c1c1ebad701ebfac90586b47f89095d81a2c76263fae9b4ef54351550",
+      "validation_ba": 0.7366071428571428,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_006",
+      "source": "physionet",
+      "subject": 6,
+      "metadata_hash": "2db57d74134da7902b8358e2081a2d0325a369b6ca338508afe4d80b8f29bb9c",
+      "model_sha256": "ed99912a1987378850662edd3ade2be838d4c7dc84fd7dc85594d781dd63d67d",
+      "validation_ba": 0.6116071428571428,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_007",
+      "source": "physionet",
+      "subject": 7,
+      "metadata_hash": "faed9f8aad59af25311b959067f77244588fe06ed1141ef4c1255fac4d165879",
+      "model_sha256": "7e10973f2949b79b3dec10ffd4d002e938b2c773d9d3506a41c47048b23bb584",
+      "validation_ba": 0.8571428571428572,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_008",
+      "source": "physionet",
+      "subject": 8,
+      "metadata_hash": "418cef347baad73793d938c618e97c3b12bf2d8861624c9d843b1bbbe8ce813a",
+      "model_sha256": "e3b87c234f3e84a7f914ce088e438c63a1d7baeb5ae5cf9339046a0c062abdc4",
+      "validation_ba": 0.6473214285714286,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_009",
+      "source": "physionet",
+      "subject": 9,
+      "metadata_hash": "ab57bb0993ce78a6f78bc8abeb996eb9679b7b2efea1374da554156ae330d872",
+      "model_sha256": "1f4ef5800850e1e4a1f03a5c31b26804d27ac412e6e1d43d647af2013463e937",
+      "validation_ba": 0.5267857142857143,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_010",
+      "source": "physionet",
+      "subject": 10,
+      "metadata_hash": "7e102079139323211d23344ec64b2056b40da7287320a09692a6a0b356e36eec",
+      "model_sha256": "78993327dc4cb9b46e0c62fa9c3dff5f0a924888fd76ca2c79a9501ddc92be92",
+      "validation_ba": 0.8214285714285714,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_011",
+      "source": "physionet",
+      "subject": 11,
+      "metadata_hash": "24c1125798269a519d7c3568bcc62e7c8aec4e2f9ef4a721ce86de65a492324c",
+      "model_sha256": "7b1b4fb21e827e9d74c99edfa90bb0610c234acfe5af4333169cf09d08e461ca",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_012",
+      "source": "physionet",
+      "subject": 12,
+      "metadata_hash": "9e37138ba73f7b2e04433fde7b46b9b3fc744beb4f6a2216d596bf64d2979664",
+      "model_sha256": "d075887ee76b973e9662d03be2ade96e866dd4244ffeb187c3dc78c4f86f0a80",
+      "validation_ba": 0.5446428571428572,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_013",
+      "source": "physionet",
+      "subject": 13,
+      "metadata_hash": "805ed338a7e2fd18258dda246af90d28d75413993821b0d2822ad6b765b1c955",
+      "model_sha256": "1e267f545de1d38a66490a5ec096bde5c2c0dfa3f912e68bc43d53fa02b5622d",
+      "validation_ba": 0.7142857142857143,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_014",
+      "source": "physionet",
+      "subject": 14,
+      "metadata_hash": "c472ebf19706e9f1c86173132688b153499b6833c5d33c40358fb30eff80c2c1",
+      "model_sha256": "2ed7693820a7a93d2a5e6cce0f9c589637ee76f63baeb564821ae50b191dc5e6",
+      "validation_ba": 0.5982142857142857,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_015",
+      "source": "physionet",
+      "subject": 15,
+      "metadata_hash": "8e5033a9e7be4707831ec4c534843fcc4b3ade81ffec767490c3f85e60bba1ba",
+      "model_sha256": "77c8b74b4457ac03d8ffc49f92ab12d6057aacfbb022058217569ef26bb811d9",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_016",
+      "source": "physionet",
+      "subject": 16,
+      "metadata_hash": "70c0f55588fd1da899c6fa04f7e748eb1d40b6da203a490c648f7899019a4112",
+      "model_sha256": "5361d112309a3d84616449d25781d04cb076b93d21a5e6177128c378530aa81d",
+      "validation_ba": 0.7,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_017",
+      "source": "physionet",
+      "subject": 17,
+      "metadata_hash": "94dc4a53f8f9240f79c744fa4d4ec49b75541745381280e7ba99ab5b31d21ef3",
+      "model_sha256": "a7940aeacd4f15933e529c909efeb0e98637dfa6c5e1d1f24fe93206cec465f2",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_018",
+      "source": "physionet",
+      "subject": 18,
+      "metadata_hash": "769f34f4bee07547975d33702a3aef9265f6cd9fdcf58cf91f4fcd0a807cc08d",
+      "model_sha256": "bb2e192f6608e8289644f7aefe94852d12cd0eac43caf8c8701ce69e7827bff0",
+      "validation_ba": 0.6666666666666667,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_019",
+      "source": "physionet",
+      "subject": 19,
+      "metadata_hash": "8ee6ae1b68fb047983bad8f9b6f55e015eb54ea1a593de095a01e51c6ee1f7c9",
+      "model_sha256": "997abc206d8e1b87d1db72c7dd31d10e0070431d0ef2eadbba68fc4268effca1",
+      "validation_ba": 0.7901785714285714,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_020",
+      "source": "physionet",
+      "subject": 20,
+      "metadata_hash": "396ea7bb672db06d81ce2a7f232bbef3fa9043aed07941b816c87d7f67825882",
+      "model_sha256": "9b0610b79e0df1284ff782c5804f1bde6fceafca37b2107a13d2b1ba92ee45bb",
+      "validation_ba": 0.8,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_021",
+      "source": "physionet",
+      "subject": 21,
+      "metadata_hash": "88417f6c5a339a4b5c5960706d9ffc48bcc5720fc5ac17c1f3fe85c36d91b042",
+      "model_sha256": "230ee6b1d271747081a77634eb83f05b89f39b30e83933193c1014f6b0b69735",
+      "validation_ba": 0.6116071428571428,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_022",
+      "source": "physionet",
+      "subject": 22,
+      "metadata_hash": "d0517e2d13a9aebb365512f38e11e67ee8933caf1ab2247de47d6e270cb602b2",
+      "model_sha256": "1e7090ebc2e311e5dfb42abbe3d93ab0f22466c631f1301565e710bebcb7d2af",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_023",
+      "source": "physionet",
+      "subject": 23,
+      "metadata_hash": "59ed6932d6e1c86340b2a564c6cfbb3e1a278957e834c26868cb5316ba60499c",
+      "model_sha256": "39b7e57fbf91a94176194b3a67388a633b310d341ea69b37fb4431072d448139",
+      "validation_ba": 0.8,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_024",
+      "source": "physionet",
+      "subject": 24,
+      "metadata_hash": "77fc79125a871a5cbbf3d75ba815a0cb56d5f943a2961da2bffc56026fa6d563",
+      "model_sha256": "4813c51a5c9ff35141cc2fcfb40066a543660b4b20a2c73559de2ca77ad09892",
+      "validation_ba": 0.7098214285714286,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_025",
+      "source": "physionet",
+      "subject": 25,
+      "metadata_hash": "2df773d49c981a4531792f51cb36c9b18f4d99cefc1af36e04ac91d53379e957",
+      "model_sha256": "efe7b551807218dc359cc9c376a6a7e5551a21194be285c295bf5b9b09056d1a",
+      "validation_ba": 0.7544642857142857,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_026",
+      "source": "physionet",
+      "subject": 26,
+      "metadata_hash": "792749bdf9a579c90d2e11115894949e79fedcc65d7b05478e532e2039c94f5d",
+      "model_sha256": "26a01d34e1ee532afea67b2c8b332466f536ace0ffff420d5da1765cecb55169",
+      "validation_ba": 0.7544642857142857,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_027",
+      "source": "physionet",
+      "subject": 27,
+      "metadata_hash": "fdd4860a8feaf8b0c8abf38589e1317b2138637fc880422b03561c0628fc035b",
+      "model_sha256": "9750a242d8ef7a7a1c3b12255ee75423f08dc80d2b7a10a3772b53f54a257b8b",
+      "validation_ba": 0.5666666666666667,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_028",
+      "source": "physionet",
+      "subject": 28,
+      "metadata_hash": "c6976257a107e0232963a20e7f0d713106ab5457a1f68dc63de5248ad5ae8f32",
+      "model_sha256": "553c0f3119bfe3a7d1971d9880e5dcb70850d5df6a502e0fcbef694a6f75a680",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_029",
+      "source": "physionet",
+      "subject": 29,
+      "metadata_hash": "bf5e844d9a06dc6f00b69ba7ae8318080cc01ec4f768c5b262fb4b3c368713f6",
+      "model_sha256": "b2d231deae6c4e4527e6a1a8b3f09d5ceb8a1fe1c225728fa990070fc7d91382",
+      "validation_ba": 0.96875,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_030",
+      "source": "physionet",
+      "subject": 30,
+      "metadata_hash": "53d77becdf4fee08c1b9c71e6f97456d7de14692235e7436d255d179cc3d6a90",
+      "model_sha256": "683d7cf72bed3f614078596db94482c6da63a065411143766f9264378ff5dfac",
+      "validation_ba": 0.625,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_031",
+      "source": "physionet",
+      "subject": 31,
+      "metadata_hash": "c26237d81503f2e94a5a8d7a7738785e2141639acfedbec7eb3c6df69bbd5938",
+      "model_sha256": "72c74e87db8ff50473a4a2de4a607d56fdee2476a9e8d0149bb7ffb679444c67",
+      "validation_ba": 0.8333333333333333,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_032",
+      "source": "physionet",
+      "subject": 32,
+      "metadata_hash": "87e904b3f6772d1cd919afbbdb87f60abb0b66605498b5885503aa884e4777c8",
+      "model_sha256": "996f9a28b1512910a3776e2571028fb3ea2d7079861df92ee4945a5bd1fdf5cb",
+      "validation_ba": 0.8080357142857143,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_033",
+      "source": "physionet",
+      "subject": 33,
+      "metadata_hash": "5a8643b9759579335020563c72b0712d574158722b0febf76f3c7b17f14aff5a",
+      "model_sha256": "f71e2b22943415ef1529fa9c0aa2616f9ea8eaf5f0e86615fc4a7c16baa9cb91",
+      "validation_ba": 0.6651785714285714,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_034",
+      "source": "physionet",
+      "subject": 34,
+      "metadata_hash": "ca8d18c846d11d988e198353b7613889aa11faffe27fcc87808a2c508f56fd3c",
+      "model_sha256": "6c49a88a3a2c2510f5a6a1a0d719043d8dff6230d49914707a68e61390206fa7",
+      "validation_ba": 0.9330357142857143,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_035",
+      "source": "physionet",
+      "subject": 35,
+      "metadata_hash": "40c6bdc872c859e1f299cc806b65ea9f94e0a3a79b6b31113bd894c598c79ee4",
+      "model_sha256": "3b6d611cbb8a31a2929ead4a90a7a18e9e4db0985af3a7f94e2dff65a374c3bb",
+      "validation_ba": 0.7666666666666666,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_036",
+      "source": "physionet",
+      "subject": 36,
+      "metadata_hash": "0e96f0e15d092473999f7170f25d2bfc4a3787ed5e66746763f0a04f5ade32f9",
+      "model_sha256": "90232803eba27efee2adacf451435e0615d30799a787633d9f2b33c7883b4875",
+      "validation_ba": 0.5333333333333333,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_037",
+      "source": "physionet",
+      "subject": 37,
+      "metadata_hash": "52a6ebdcd889ff857666772b31872823f448dd7f8a00fdc1e7b8e9009e93f03a",
+      "model_sha256": "b5f221d7446862df8c9b2e87e46c487b2f243e82c191c8a50f29412ddef0c52a",
+      "validation_ba": 0.5,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_038",
+      "source": "physionet",
+      "subject": 38,
+      "metadata_hash": "f7d4b9e8b3a257ccd219331cd1c168804f43543c81a5d6faa6e0153c9e23f172",
+      "model_sha256": "4a02e45e8f113fe7abefe3461ae944b3aeebca6ccc42e5a66630a6f66f682bfd",
+      "validation_ba": 0.6607142857142857,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_039",
+      "source": "physionet",
+      "subject": 39,
+      "metadata_hash": "8ef0933c8d000414a0ed93fa73dcebc1720cf839f00de614ac69876e123f84e0",
+      "model_sha256": "c2704a9497dacdf540c24e9902fb6f52cd7176698cfce253095f4a86f566afc4",
+      "validation_ba": 0.6651785714285714,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_040",
+      "source": "physionet",
+      "subject": 40,
+      "metadata_hash": "a5b214b252259b55c558e65511c8d01cc61034596b72678be15cffdbefe2e22d",
+      "model_sha256": "ab76c8b50534957b4be0f7e37418e1be54d207f2a305dd21770dda59f500d18b",
+      "validation_ba": 0.6696428571428572,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_041",
+      "source": "physionet",
+      "subject": 41,
+      "metadata_hash": "6ae787fac9808345b5a5dbb335999b744399eea0f31eb366d9b34909230331fc",
+      "model_sha256": "29468eafdfcfb501c4537c47f296dd9b66030b438ae7bb098db19c49ea8bd1e6",
+      "validation_ba": 0.7276785714285714,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_042",
+      "source": "physionet",
+      "subject": 42,
+      "metadata_hash": "492e987275d54fee55c8f4bded567870e958993cce87ae0bf8d7b25a9bec438d",
+      "model_sha256": "7ff6bc9696003268985029889c23d32d49ac71d78da281553237efdd86f60bb6",
+      "validation_ba": 0.9,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_043",
+      "source": "physionet",
+      "subject": 43,
+      "metadata_hash": "4a9682671765adad949441534f5508b98987718a4ecf6c798374401e0df48ebc",
+      "model_sha256": "5686586da2db8a908845952825514b4de7a8c417889be03dcd94bc5d1c2496fe",
+      "validation_ba": 0.7666666666666666,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_044",
+      "source": "physionet",
+      "subject": 44,
+      "metadata_hash": "8766433d1db1fc2ccfcede18361c6746ab9cc35fef88478584792c0af0c57af5",
+      "model_sha256": "6870da9743d315e2e2858feebfb6822bff02285050039ed9178d9bb0f30b5873",
+      "validation_ba": 0.6741071428571428,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_045",
+      "source": "physionet",
+      "subject": 45,
+      "metadata_hash": "ce12e1d6915baee26af0e0aecba271c93b708814cd236e9364f5556618fc975d",
+      "model_sha256": "85ff4933504b98cfa37dc1a2f996cb4f631a2047b881374411b9ac47b93ad807",
+      "validation_ba": 0.625,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_046",
+      "source": "physionet",
+      "subject": 46,
+      "metadata_hash": "187f681c3489c5325180c926882f7c1eb1108a3d04d8312db201abe53f05f157",
+      "model_sha256": "3f7afc6369847707a4bb7ac6bc0b96e9a494dcd0e37e06f7a043b70d10646ebb",
+      "validation_ba": 0.5333333333333333,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_047",
+      "source": "physionet",
+      "subject": 47,
+      "metadata_hash": "93b60c0edc776d4b4b07664c34b0a304a7a35c8d38eeffca7c7f40d8a9489c4c",
+      "model_sha256": "f8c7785d91498268623d947ce80d0aa12f8ba1c64d368f77874dedeb1c3fcc6d",
+      "validation_ba": 0.5401785714285714,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_048",
+      "source": "physionet",
+      "subject": 48,
+      "metadata_hash": "b5bb1c2043d04b93ef11905df473b98619a22d0bcc919693f7c5805632c8fa85",
+      "model_sha256": "ba7ba03d3da7cdaf40d92c0532a24e8642866e0d5a791b7c6a7e47514851f613",
+      "validation_ba": 0.7666666666666666,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    },
+    {
+      "name": "physionet_personal_049",
+      "source": "physionet",
+      "subject": 49,
+      "metadata_hash": "c6eb71d02522c9b244e36be0961dd32b5fb6d5c1afc097afcbe80747f43ac0a6",
+      "model_sha256": "ec50aad5f22b4829371ea84c786c44fc1bdf2c2d5d63e487e8d43f118b2ac6a7",
+      "validation_ba": 0.7,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_050",
+      "source": "physionet",
+      "subject": 50,
+      "metadata_hash": "cc28d14fdd8e39d5efcef54355128c49e1c6dfc59520a1f9a6fdc3e54db5c4f8",
+      "model_sha256": "1d8f489ebeaef55b6354d026b9073675faab19a21a813a21b108c23acfc0323b",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_051",
+      "source": "physionet",
+      "subject": 51,
+      "metadata_hash": "20dac995422a0e77781f8afccaa48d75dfb07f202025aed2b6ecf153dc7482f0",
+      "model_sha256": "671378041133fa9991fbccb18132c6ee50b35e6d1ed61f560dc068731b484f56",
+      "validation_ba": 0.6205357142857143,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_052",
+      "source": "physionet",
+      "subject": 52,
+      "metadata_hash": "48b86877c15bc93d04d520e21c0c517f9ac3c95a0bbe11e78b4ef36cb0f04001",
+      "model_sha256": "13711c1e72b433a76699a8f28129d691b20ca50c2fef6f98d34064e545213cc4",
+      "validation_ba": 0.7589285714285714,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_053",
+      "source": "physionet",
+      "subject": 53,
+      "metadata_hash": "09442ecf79cef08aaf5f76ce47ede6353af1d979b500f567eee9d8893b823c6b",
+      "model_sha256": "ca463176781a9f5ef8112b39adff05c52f7b7b9462e15d4cd416ce431285df0b",
+      "validation_ba": 0.6964285714285714,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_054",
+      "source": "physionet",
+      "subject": 54,
+      "metadata_hash": "fd79c92a17ea4de67c4794fa6df9ea11aad1f5bdb221e6f3a5261f56eafa9aab",
+      "model_sha256": "abd0ff145b178ad1619fbde8993f4bc3f0a9e651beae4d8ad0d43fb8e8cfe2f6",
+      "validation_ba": 0.9,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_055",
+      "source": "physionet",
+      "subject": 55,
+      "metadata_hash": "a9d403fa0e7dbf519990d131e0a14c55b9d7e5c45918916a7f0f6c1f94826635",
+      "model_sha256": "da77bddb69343014ac51ec94fc7041be05e62ba65416f3dae95442ea64dbdda9",
+      "validation_ba": 0.8928571428571428,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_056",
+      "source": "physionet",
+      "subject": 56,
+      "metadata_hash": "01a97695e66884c8423563f112e7eadd8af506e58bf532f1f2c99a9c7e3aedd9",
+      "model_sha256": "a3e150616841bfa775dfb961554873283add0f147647cc2c2657971136fb4962",
+      "validation_ba": 0.8392857142857143,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_057",
+      "source": "physionet",
+      "subject": 57,
+      "metadata_hash": "875ca73658b07feb74a67e4ccfcd3a2c4b4bb36176d4411f189f574f6c4a5039",
+      "model_sha256": "59243841db71d43ceabc4670fc0bc719ab40df4f68dfe2e04d8f7cf9be45e8b5",
+      "validation_ba": 0.5178571428571428,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_058",
+      "source": "physionet",
+      "subject": 58,
+      "metadata_hash": "32fbcbf4bc894e3369d03d19aa1ebf43e97ede5c2e2775f3aa3226df04725319",
+      "model_sha256": "d0e1ba2600d6ab4caede009358e76514594316d8d0494ae59ae6c2bee7499c0a",
+      "validation_ba": 0.6205357142857143,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_059",
+      "source": "physionet",
+      "subject": 59,
+      "metadata_hash": "543d7edfe41b665024d4332bce9586973b73fc1cf406f0ed34c7247b72ffb7b6",
+      "model_sha256": "e000738e5c53f3cd5c8131d9a334f7cc0ba78ef74574c78c16e0e1cc2285a806",
+      "validation_ba": 0.6741071428571428,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_060",
+      "source": "physionet",
+      "subject": 60,
+      "metadata_hash": "33a98ada75b91fb17bdff98b8f5085aaa7364e517274530e54283d33b7109150",
+      "model_sha256": "8ffb29038fb40699ec91a25fdbd5f5b885175d74087cb43c1a6f20960a51aad5",
+      "validation_ba": 0.8,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    },
+    {
+      "name": "physionet_personal_061",
+      "source": "physionet",
+      "subject": 61,
+      "metadata_hash": "8e7d1e909e3f5df97ba6b21bf99bb1ae0d1798d72d0da1e51b954aafe379703f",
+      "model_sha256": "3ba7611d929345a6bf6768fbfd86843628daf3ecbeb5deb06ab1be06cb6cb075",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_062",
+      "source": "physionet",
+      "subject": 62,
+      "metadata_hash": "b178c95771d1e586162d849a7899be9ff0c58f79464cb490e0d99eb4725cea50",
+      "model_sha256": "2f82d629f7e5454cfcb0a6852226b1a2f25ef6479981bd94cc47df9b07d339d4",
+      "validation_ba": 1.0,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_063",
+      "source": "physionet",
+      "subject": 63,
+      "metadata_hash": "d1777f466cd21edc546997f7d895a3486fdd9e2ef594d62ae0429481c1934e6a",
+      "model_sha256": "c6dde1595b6e45dc3ba84bd1821a2026e3bd6b31bcfcdc55f1c8a955460a3b5a",
+      "validation_ba": 0.59375,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_064",
+      "source": "physionet",
+      "subject": 64,
+      "metadata_hash": "6fb0984dd90656c43eb5fd69c383549d572a2a93672e63f903b3aa38679c884a",
+      "model_sha256": "22b9daeb75bc502c937e3662f8c94c46c1a7b83e43a7cc978841e1cbe30b484c",
+      "validation_ba": 0.6071428571428572,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_065",
+      "source": "physionet",
+      "subject": 65,
+      "metadata_hash": "4a7868420d56786f5b7e778a4520cea7274ee1e46d59335bec2f52ff1311b9fb",
+      "model_sha256": "1669133cb3b025e93527cd1c111dda7b9f0b00834af9d566f451661df5cc709b",
+      "validation_ba": 0.7633928571428572,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_066",
+      "source": "physionet",
+      "subject": 66,
+      "metadata_hash": "89bead71b51e120c939a7295d2d9fe72ff979501960783746b69657c20a92591",
+      "model_sha256": "b770e24b2c8d9e7471a8f48d0aedd07ecb244565f38b076709df23493288c308",
+      "validation_ba": 0.7,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_067",
+      "source": "physionet",
+      "subject": 67,
+      "metadata_hash": "e8be9b59aa8557083ae1a90815d4458f62d7ad59ccb25b1977ac92b93135cbea",
+      "model_sha256": "5d89bbb91ed929fa4c88a0f72f442c2feaefbd0e79bc9e9e8ed858d4ef161128",
+      "validation_ba": 0.6000000000000001,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_068",
+      "source": "physionet",
+      "subject": 68,
+      "metadata_hash": "4ebe03213f6986b73480af0defe301ef73cf7e0919bd1a872daa0c94d5887cb7",
+      "model_sha256": "e5ab4061256df4230313872c85ca6ce1757069acc3db15db1c71d24102bbcc15",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_069",
+      "source": "physionet",
+      "subject": 69,
+      "metadata_hash": "706b57ca096aa9c9cfd5f416ce82b1290dde7e80b3c0873a34694bd0ccb1e26c",
+      "model_sha256": "090221972bf4d23e7134f34e0b030257689781985a59f3f112fc9c2a21d1c6a9",
+      "validation_ba": 0.5446428571428572,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_070",
+      "source": "physionet",
+      "subject": 70,
+      "metadata_hash": "7f7cb063f876dc480c007900f8c123a4ffac5484ae608fabe27b0d416a0833b3",
+      "model_sha256": "73e1777065bc1ddffcb649e7fd0397aa3cb602fb32d9720640a5215add8cac4c",
+      "validation_ba": 0.8333333333333333,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_071",
+      "source": "physionet",
+      "subject": 71,
+      "metadata_hash": "3add0b52736ba1e539229d951fd7f4dc0c674808c0fd422bf1e767b6b61899c8",
+      "model_sha256": "58f4eb49a857462a568060e89112e46f5e8604a93c57fd39304facf5f9fc3f29",
+      "validation_ba": 0.9333333333333333,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_072",
+      "source": "physionet",
+      "subject": 72,
+      "metadata_hash": "1e996fd52bf5922b8bd7e7251c7ff86de3ca1ee43348f7b9d103f3c9ed2dc5f0",
+      "model_sha256": "1b0e4a2798c69dfb04b2c0c8c151cca0c36861e5cdf012c62c8cbf6925b74be1",
+      "validation_ba": 0.9375,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_073",
+      "source": "physionet",
+      "subject": 73,
+      "metadata_hash": "c3adf9c71ac2011befa03cf8f4bb172e31cb2ec15509d72b106304d4121123bb",
+      "model_sha256": "14c55c00c4e007033f1bc8f4a5e3323cbe87110fe7bdfcca6da3f09666643857",
+      "validation_ba": 0.5133928571428571,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_074",
+      "source": "physionet",
+      "subject": 74,
+      "metadata_hash": "e0cce16c8c180ec4e6c9edf4f59cf262d377b85c7edc63bdeef94e7a3ed82368",
+      "model_sha256": "bea3a07aa6484198598d9c67921eb606ec16fa2044f11ce1256b080f7c4192e1",
+      "validation_ba": 0.5892857142857143,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_075",
+      "source": "physionet",
+      "subject": 75,
+      "metadata_hash": "0546ccaecbfd1ce864972a5b9d8f6571808c0912661ff03dd062e16d9d98f0f2",
+      "model_sha256": "73069b3e0463119526ea3e4e2ef41896bafaa58a0a1fc19a9797a72da2e0295d",
+      "validation_ba": 0.8035714285714286,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_076",
+      "source": "physionet",
+      "subject": 76,
+      "metadata_hash": "59c8b3e3aa09242acef6d60721f984498205e6904904a23b75f3540d7f4308ac",
+      "model_sha256": "57c2dbe45dada2dfe0a05bc2b1da6663e0a706202c48ca6b8dc84b65344559c9",
+      "validation_ba": 0.59375,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_077",
+      "source": "physionet",
+      "subject": 77,
+      "metadata_hash": "16928756d43b1103c82a8cb5bcf445356df5f340b70ffe138118918bd6accebd",
+      "model_sha256": "0772fe4745aee3496bc02e8ae18d4ac96ecef789e6d4242fd9bf288f7b5ecdbb",
+      "validation_ba": 0.5758928571428571,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_078",
+      "source": "physionet",
+      "subject": 78,
+      "metadata_hash": "882e1ba4873c9166699754e85bc9746d36c3ad5eab0174da182f8de228e919e5",
+      "model_sha256": "568b4b88491e1dbb786acd97102b0e2b0066dd4e99425f0a6150b0dd79a60b1b",
+      "validation_ba": 0.5666666666666667,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_079",
+      "source": "physionet",
+      "subject": 79,
+      "metadata_hash": "b31ff3ab674ad21ae5669343e33c2c7ee42ed05294d16b990c83be5f13c90844",
+      "model_sha256": "4d09229eb5f2b455d7c0dcfcd4b125011c74f71cdf64f176b6ba407bb9c5bd90",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_080",
+      "source": "physionet",
+      "subject": 80,
+      "metadata_hash": "d01a46143625535b1c71cfc002d4b2f6f7c619ab5d5f021cd7bbc1e11895b98c",
+      "model_sha256": "2edcf6c41c2f382ea0790828bc7ad39c42bb92275b65d237f822c8f2a18eaa7f",
+      "validation_ba": 0.7333333333333334,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_081",
+      "source": "physionet",
+      "subject": 81,
+      "metadata_hash": "e398be997ee16dd76c4efe11fd869b2b2ca6671cc7f1638f9d25b754534c6ad9",
+      "model_sha256": "ad2435c308852ca9af911ca5a3d75ab37c2fd4ba64f24f9bc4d2b1d3f83933a0",
+      "validation_ba": 0.6875,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_082",
+      "source": "physionet",
+      "subject": 82,
+      "metadata_hash": "4c9fc16a0e51bff69f67c809b016745753dc4135c12e38faec575678d34a1d50",
+      "model_sha256": "80e1fe45fd267a18ef71bbdf1f851b5083f1bc2ca339cd71ad9626eeb368e0a4",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_083",
+      "source": "physionet",
+      "subject": 83,
+      "metadata_hash": "7d46619cfb18936ed58078d75cb4a973f8501117e6320c650e4e9e3817bdda5d",
+      "model_sha256": "7f2d2b794429ae4aa4329a7c0cd2f40bd865f2ed2de2f3c76c526647e1549ed2",
+      "validation_ba": 0.8,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.7
+    },
+    {
+      "name": "physionet_personal_084",
+      "source": "physionet",
+      "subject": 84,
+      "metadata_hash": "d817525187568a681c1d830a8521fd5981c7d6db51feacc353fac255fbee6d7f",
+      "model_sha256": "9701db3d7890f951d3c35718baeefb8bd63377b2fd4f093004c39eb4d052c996",
+      "validation_ba": 0.7276785714285714,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_085",
+      "source": "physionet",
+      "subject": 85,
+      "metadata_hash": "1f8e82dad35acded7e7836236e19ca37034cbbb7935d13bfde452989f16a11f1",
+      "model_sha256": "fba7a0abd9d781c0bbc06491aca3555a71733938c62c60d0de97aae114f3257b",
+      "validation_ba": 0.8660714285714286,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    },
+    {
+      "name": "physionet_personal_086",
+      "source": "physionet",
+      "subject": 86,
+      "metadata_hash": "e89a84f4945393f6a5e4dc49ffb41ca4bb93384e1ae203340648784d134bd033",
+      "model_sha256": "e112bbdda719937585068575f9bfdf7d3871c5e6249cceb36e547e1efe4411b9",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_087",
+      "source": "physionet",
+      "subject": 87,
+      "metadata_hash": "e92bd75a68f184aac981c5daf7d2f6c93779d5867aa9a5c47c2d10520da219fd",
+      "model_sha256": "2524dc4ed149395fd84068b336e3a0ab089161cb39636e3675a7831651fe41fc",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_089",
+      "source": "physionet",
+      "subject": 89,
+      "metadata_hash": "a41035b8e8241ff24ae4a2c15ddd105846ff3706e0caefcba1bbc45dcca4076c",
+      "model_sha256": "866a7617b60f45426b76e1b2eee9d4b24c779223f095c4555384301f67729790",
+      "validation_ba": 0.6383928571428572,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_090",
+      "source": "physionet",
+      "subject": 90,
+      "metadata_hash": "59e2076683de60cb54f528eb13c5a7de883d65ca6eae236c7aa0643a02dac56d",
+      "model_sha256": "2e61119b23a30e83ff918b268fe30ac636427f1df9b51d58e99e6717013e7d15",
+      "validation_ba": 0.7276785714285714,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_091",
+      "source": "physionet",
+      "subject": 91,
+      "metadata_hash": "4e6cf5c3a0b3af183b0b42bb3a00167a36a2e0f79716d61263c115dedb473b4f",
+      "model_sha256": "c1f837b93c172e15e77e343f2c8744a0e790f719423338318f7cade88063ec15",
+      "validation_ba": 0.6,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_093",
+      "source": "physionet",
+      "subject": 93,
+      "metadata_hash": "8a610e553dff5f180a3c929d0d6c0460ff336fb099e1b9628f4a065b05e84f68",
+      "model_sha256": "8b634b5cfb2559ebe6215d6d78ccbccf588d84ab9ea10e63c4385b7d5837a8ab",
+      "validation_ba": 0.8660714285714286,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_094",
+      "source": "physionet",
+      "subject": 94,
+      "metadata_hash": "c4253ad90a3ba8d9616bead62055980b92565eab3d19b0dbbd0414f3c01d9472",
+      "model_sha256": "98e402ca8825a33befec676b508d2f0a105eff37a6a9b19c0e995b1ab44850c0",
+      "validation_ba": 1.0,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_095",
+      "source": "physionet",
+      "subject": 95,
+      "metadata_hash": "af210c8d2934549ba01debb588740d7fdb18975b8198a6a698a37427702880a2",
+      "model_sha256": "db4ce77d45b6545b79b2ce7b8d7372797a2b35dd7b224467e6c0fe8d44365933",
+      "validation_ba": 0.5333333333333333,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_096",
+      "source": "physionet",
+      "subject": 96,
+      "metadata_hash": "4080098afb7f64d91ba9e25da0af990f8a42d1f1a07bf3117f52830fd75f5ea5",
+      "model_sha256": "38b416c2d82d320bf6275e6f53cef706d3f2b9e4b244de40d78b28a160771c5f",
+      "validation_ba": 0.6666666666666666,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.85
+    },
+    {
+      "name": "physionet_personal_097",
+      "source": "physionet",
+      "subject": 97,
+      "metadata_hash": "5a07d2030f362a1a6a4d16f2630b761ea5d7f7ecce642e4dd3dba8542a90e238",
+      "model_sha256": "dd81b6b6f976a8addc9631ab4ab2e299ad06e951302ea2fb44bab80b3940bae2",
+      "validation_ba": 0.6666666666666666,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 1.0
+      },
+      "threshold": 0.65
+    },
+    {
+      "name": "physionet_personal_098",
+      "source": "physionet",
+      "subject": 98,
+      "metadata_hash": "9f990d5418a96f6325427794e1e7d90c3619b789a139f0974dd26e9a75cae7b9",
+      "model_sha256": "6138cd0e0ea6800415eb3dcc8e5a8aaf2bd325cc0bd04c41b620061640d5de15",
+      "validation_ba": 0.6875,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.6
+    },
+    {
+      "name": "physionet_personal_099",
+      "source": "physionet",
+      "subject": 99,
+      "metadata_hash": "999c0106fb65aaac3464da3436d576a4537f57be6f345281f54cf3b668168153",
+      "model_sha256": "bb8535f78911b028af2a466dc836350c866ff3f3677ec53784ff2a5d75ebe1e1",
+      "validation_ba": 0.6000000000000001,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_101",
+      "source": "physionet",
+      "subject": 101,
+      "metadata_hash": "6e66ddf6f13fb9ed123860e6d9e5f67f74cc446451944637550a7d144b9f79c6",
+      "model_sha256": "013d6188c2cd9dd1824c9430610a156d9cf0336881d4b556963ad10c9f5497f0",
+      "validation_ba": 0.5333333333333333,
+      "candidate": {
+        "kind": "tangent",
+        "components": 0,
+        "shrinkage": 0.1,
+        "classifier": "lr",
+        "C": 0.1
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_102",
+      "source": "physionet",
+      "subject": 102,
+      "metadata_hash": "53affc87ac1972171fd441bb7a95e68c2a792350913e42bbfaa18fbf5727bc18",
+      "model_sha256": "18a98fb8b0caa212f7a8154bb387e7120a987379b3289e134a6b66b7117d9e90",
+      "validation_ba": 0.7723214285714286,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_103",
+      "source": "physionet",
+      "subject": 103,
+      "metadata_hash": "3ec73027d0f489844be7bb7db6ddf161d351b595ec37fdb693231721381768a8",
+      "model_sha256": "a45aae70f744c8ae3c663b88f308518f7e0e6755c7ebb05f129ada97ad174598",
+      "validation_ba": 0.6666666666666666,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.75
+    },
+    {
+      "name": "physionet_personal_104",
+      "source": "physionet",
+      "subject": 104,
+      "metadata_hash": "6fbb3efc7fbe2c92b2db138f50ee6c0dcb7f14e026a3f8caa439d96053d288af",
+      "model_sha256": "077c1a5ff887f885c7bab3566b44704ee0bf7f0b5513aa5df689cb149e66fa7d",
+      "validation_ba": 0.5961538461538461,
+      "candidate": {
+        "kind": "csp",
+        "components": 6,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_105",
+      "source": "physionet",
+      "subject": 105,
+      "metadata_hash": "b760af79fec9b60d3b465a8bec96311f1c67de7b6780195d83e4553d1605b661",
+      "model_sha256": "242866652d8f0a2360d1c8548a9063eaca1cc111c5f910a932e9e3c1b5218a77",
+      "validation_ba": 0.7333333333333334,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    },
+    {
+      "name": "physionet_personal_106",
+      "source": "physionet",
+      "subject": 106,
+      "metadata_hash": "edf8f48f9171497d2cf9e0430211755016a1d4e265c767034eeb7eb309420aa4",
+      "model_sha256": "d8340207246ff6a1f4867a422018bcaa243264b96e9d4447c5ebee40967c75b9",
+      "validation_ba": 0.7276785714285714,
+      "candidate": {
+        "kind": "wavelet_csp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.5
+    },
+    {
+      "name": "physionet_personal_107",
+      "source": "physionet",
+      "subject": 107,
+      "metadata_hash": "23e7c4c379211e53e437936956d6d6b0eae6a9987f26f3bfdc5e103d8bbf45f7",
+      "model_sha256": "1c1b612a8bbc5584e9353ad9aea6ff80215bd01c66343e4885432338d5685b97",
+      "validation_ba": 0.53125,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.8
+    },
+    {
+      "name": "physionet_personal_108",
+      "source": "physionet",
+      "subject": 108,
+      "metadata_hash": "10fe77785b142434b793541d432192c38d7355ee008c3024f06b0ee24362d1e6",
+      "model_sha256": "6323d9700ff154a89d9281ab455c52a6492d0ad494b8131ecffbab4ecc672405",
+      "validation_ba": 0.8928571428571428,
+      "candidate": {
+        "kind": "csp",
+        "components": 4,
+        "shrinkage": 0.01,
+        "classifier": "lda"
+      },
+      "threshold": 0.55
+    },
+    {
+      "name": "physionet_personal_109",
+      "source": "physionet",
+      "subject": 109,
+      "metadata_hash": "f393ac5e955be5bb55970447c9f9fbfad0c33d2c416b3092cecd6ec7584a8fef",
+      "model_sha256": "eb88a3f743da2f5f32e67d7d8eb86b58f977681c273252fbfdf4daa4b8529021",
+      "validation_ba": 0.6333333333333333,
+      "candidate": {
+        "kind": "fbcsp",
+        "components": 4,
+        "shrinkage": 0.1,
+        "classifier": "lda"
+      },
+      "threshold": 0.9
+    }
+  ],
+  "errors": [],
+  "protocol_sha256": "ff640b6e2d2cb961fe273737412b3b421895f81bf2a3aaf3ef5e95d8ef0cc0c4"
+}

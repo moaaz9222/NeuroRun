@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile Python modules in src/neurorun and tests/
+        run: |
+          python - << 'EOF'
+          import ast, pathlib, py_compile
+          files = sorted(list(pathlib.Path("src/neurorun").rglob("*.py")) + list(pathlib.Path("tests").rglob("*.py")))
+          assert files, "No Python files found"
+          for f in files:
+              ast.parse(f.read_text(encoding="utf-8"), filename=str(f))
+              py_compile.compile(str(f), doraise=True)
+          print(f"Compiled {len(files)} Python modules successfully.")
+          EOF
+      - name: Validate benchmark JSON reports
+        run: |
+          python - << 'EOF'
+          import json, pathlib
+          reports = sorted(pathlib.Path("reports").glob("*.json"))
+          assert reports, "No reports/*.json found"
+          for r in reports:
+              json.loads(r.read_text(encoding="utf-8"))
+          for extra in [
+              "artifacts/models/fusion_v2/bnci_fusion_evaluation.json",
+              "artifacts/models/fusion_v2/job_status.json",
+              "reports/v3/bnci4_evaluation.json",
+              "configs/v2_protocol.json",
+          ]:
+              p = pathlib.Path(extra)
+              assert p.exists(), f"Missing {extra}"
+              json.loads(p.read_text(encoding="utf-8"))
+          print(f"Validated {len(reports)} reports/*.json and evaluation manifests.")
+          EOF

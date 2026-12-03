@@ -1,0 +1,10 @@
+{
+  "configuration_preflight": "passed",
+  "environment": "passed",
+  "dependency_compatibility": "passed",
+  "source_snapshots": 2,
+  "source_files_sha256_verified": 27,
+  "data_downloaded": false,
+  "model_trained": false,
+  "final_test_evaluated": false
+}

@@ -1,0 +1,1272 @@
+{
+  "fits": 252,
+  "development_fits": 222,
+  "final_fits": 30,
+  "committed_epochs": 17303,
+  "recorded_epoch_hours": 15.902027175765538,
+  "definition": "Sum of committed epoch timers; excludes pauses, initialization/preparation and any uncommitted work lost during interruptions.",
+  "training_peak_gpu_memory": "Not continuously recorded; do not infer a campaign peak from sampled nvidia-smi snapshots.",
+  "separate_gpu_verification_peak_bytes": 672495872,
+  "jobs": [
+    {
+      "job": "jobs/cnn/personal/seed42/run6/A01",
+      "committed_epochs": 87,
+      "recorded_epoch_seconds": 212.992214948
+    },
+    {
+      "job": "jobs/cnn/personal/seed42/run6/A02",
+      "committed_epochs": 86,
+      "recorded_epoch_seconds": 225.49365375300016
+    },
+    {
+      "job": "jobs/cnn/personal/seed42/run6/A03",
+      "committed_epochs": 119,
+      "recorded_epoch_seconds": 281.4054927159999
+    },
+    {
+      "job": "jobs/concat/personal/seed42/run6/A01",
+      "committed_epochs": 58,
+      "recorded_epoch_seconds": 190.11243721399978
+    },
+    {
+      "job": "jobs/concat/personal/seed42/run6/A02",
+      "committed_epochs": 39,
+      "recorded_epoch_seconds": 121.46446097900025
+    },
+    {
+      "job": "jobs/concat/personal/seed42/run6/A03",
+      "committed_epochs": 75,
+      "recorded_epoch_seconds": 219.90195920399947
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A01",
+      "committed_epochs": 50,
+      "recorded_epoch_seconds": 137.99021139799697
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A02",
+      "committed_epochs": 97,
+      "recorded_epoch_seconds": 253.81106496800112
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A03",
+      "committed_epochs": 63,
+      "recorded_epoch_seconds": 170.58078617700266
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A04",
+      "committed_epochs": 50,
+      "recorded_epoch_seconds": 135.9870606720051
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A05",
+      "committed_epochs": 80,
+      "recorded_epoch_seconds": 216.8188008390025
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A06",
+      "committed_epochs": 128,
+      "recorded_epoch_seconds": 337.98566078099884
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A07",
+      "committed_epochs": 64,
+      "recorded_epoch_seconds": 172.4576936959993
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A08",
+      "committed_epochs": 58,
+      "recorded_epoch_seconds": 160.11620933900303
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run4/A09",
+      "committed_epochs": 62,
+      "recorded_epoch_seconds": 164.44332289300837
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A01",
+      "committed_epochs": 51,
+      "recorded_epoch_seconds": 138.11514075399828
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A02",
+      "committed_epochs": 93,
+      "recorded_epoch_seconds": 246.88653960800912
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A03",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 188.05483708999418
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A04",
+      "committed_epochs": 50,
+      "recorded_epoch_seconds": 139.2913048479968
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A05",
+      "committed_epochs": 60,
+      "recorded_epoch_seconds": 163.36829314999704
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A06",
+      "committed_epochs": 81,
+      "recorded_epoch_seconds": 218.85472904400194
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A07",
+      "committed_epochs": 49,
+      "recorded_epoch_seconds": 135.21822963800878
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A08",
+      "committed_epochs": 100,
+      "recorded_epoch_seconds": 270.49835051000264
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run5/A09",
+      "committed_epochs": 69,
+      "recorded_epoch_seconds": 182.5435311880119
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A01",
+      "committed_epochs": 82,
+      "recorded_epoch_seconds": 261.998662348999
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A02",
+      "committed_epochs": 82,
+      "recorded_epoch_seconds": 263.7334378469973
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A03",
+      "committed_epochs": 64,
+      "recorded_epoch_seconds": 212.08918123899866
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A04",
+      "committed_epochs": 51,
+      "recorded_epoch_seconds": 138.74803844700182
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A05",
+      "committed_epochs": 79,
+      "recorded_epoch_seconds": 211.06018905399833
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A06",
+      "committed_epochs": 59,
+      "recorded_epoch_seconds": 162.70028817100683
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A07",
+      "committed_epochs": 63,
+      "recorded_epoch_seconds": 178.566746116996
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A08",
+      "committed_epochs": 129,
+      "recorded_epoch_seconds": 341.2811068980063
+    },
+    {
+      "job": "jobs/cross/personal/seed42/run6/A09",
+      "committed_epochs": 67,
+      "recorded_epoch_seconds": 184.27713003299868
+    },
+    {
+      "job": "jobs/gated/personal/seed42/run6/A01",
+      "committed_epochs": 116,
+      "recorded_epoch_seconds": 376.6500893839998
+    },
+    {
+      "job": "jobs/gated/personal/seed42/run6/A02",
+      "committed_epochs": 39,
+      "recorded_epoch_seconds": 137.9511189750001
+    },
+    {
+      "job": "jobs/gated/personal/seed42/run6/A03",
+      "committed_epochs": 74,
+      "recorded_epoch_seconds": 218.251048138
+    },
+    {
+      "job": "jobs/spectral/personal/seed42/run6/A01",
+      "committed_epochs": 200,
+      "recorded_epoch_seconds": 173.66141124100182
+    },
+    {
+      "job": "jobs/spectral/personal/seed42/run6/A02",
+      "committed_epochs": 114,
+      "recorded_epoch_seconds": 94.06539767400136
+    },
+    {
+      "job": "jobs/spectral/personal/seed42/run6/A03",
+      "committed_epochs": 153,
+      "recorded_epoch_seconds": 128.29530705100092
+    },
+    {
+      "job": "jobs/temporal/augmented/seed42/run6/A01",
+      "committed_epochs": 69,
+      "recorded_epoch_seconds": 154.96442959698652
+    },
+    {
+      "job": "jobs/temporal/augmented/seed42/run6/A02",
+      "committed_epochs": 44,
+      "recorded_epoch_seconds": 101.31926285800182
+    },
+    {
+      "job": "jobs/temporal/augmented/seed42/run6/A03",
+      "committed_epochs": 95,
+      "recorded_epoch_seconds": 210.57960336799442
+    },
+    {
+      "job": "jobs/temporal/consistent/seed42/run6/A01",
+      "committed_epochs": 67,
+      "recorded_epoch_seconds": 228.41579564999483
+    },
+    {
+      "job": "jobs/temporal/consistent/seed42/run6/A02",
+      "committed_epochs": 94,
+      "recorded_epoch_seconds": 311.2448652290059
+    },
+    {
+      "job": "jobs/temporal/consistent/seed42/run6/A03",
+      "committed_epochs": 59,
+      "recorded_epoch_seconds": 199.64881077000246
+    },
+    {
+      "job": "jobs/temporal/contrastive/seed42/run6/A01",
+      "committed_epochs": 75,
+      "recorded_epoch_seconds": 253.15049102699777
+    },
+    {
+      "job": "jobs/temporal/contrastive/seed42/run6/A02",
+      "committed_epochs": 104,
+      "recorded_epoch_seconds": 343.9755926379985
+    },
+    {
+      "job": "jobs/temporal/contrastive/seed42/run6/A03",
+      "committed_epochs": 66,
+      "recorded_epoch_seconds": 224.01179053099986
+    },
+    {
+      "job": "jobs/temporal/crops/seed42/run6/A01",
+      "committed_epochs": 103,
+      "recorded_epoch_seconds": 217.08981213399602
+    },
+    {
+      "job": "jobs/temporal/crops/seed42/run6/A02",
+      "committed_epochs": 159,
+      "recorded_epoch_seconds": 328.2704364169949
+    },
+    {
+      "job": "jobs/temporal/crops/seed42/run6/A03",
+      "committed_epochs": 52,
+      "recorded_epoch_seconds": 111.52164606700171
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A01",
+      "committed_epochs": 72,
+      "recorded_epoch_seconds": 153.98417903900076
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A02",
+      "committed_epochs": 118,
+      "recorded_epoch_seconds": 246.5130407369993
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A03",
+      "committed_epochs": 102,
+      "recorded_epoch_seconds": 209.877420067
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A04",
+      "committed_epochs": 80,
+      "recorded_epoch_seconds": 167.82880292400046
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A05",
+      "committed_epochs": 68,
+      "recorded_epoch_seconds": 147.3516704960016
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A06",
+      "committed_epochs": 111,
+      "recorded_epoch_seconds": 248.6739674870014
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A07",
+      "committed_epochs": 200,
+      "recorded_epoch_seconds": 472.30007716200635
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A08",
+      "committed_epochs": 63,
+      "recorded_epoch_seconds": 176.74957062899966
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run4/A09",
+      "committed_epochs": 83,
+      "recorded_epoch_seconds": 208.6891498409991
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A01",
+      "committed_epochs": 74,
+      "recorded_epoch_seconds": 189.4157522140058
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A02",
+      "committed_epochs": 75,
+      "recorded_epoch_seconds": 185.43367063500136
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A03",
+      "committed_epochs": 75,
+      "recorded_epoch_seconds": 167.21929878000446
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A04",
+      "committed_epochs": 91,
+      "recorded_epoch_seconds": 202.14438006100136
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A05",
+      "committed_epochs": 99,
+      "recorded_epoch_seconds": 213.43314109899347
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A06",
+      "committed_epochs": 125,
+      "recorded_epoch_seconds": 269.3032501279913
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A07",
+      "committed_epochs": 152,
+      "recorded_epoch_seconds": 355.09174869899925
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A08",
+      "committed_epochs": 60,
+      "recorded_epoch_seconds": 138.9710589149945
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run5/A09",
+      "committed_epochs": 77,
+      "recorded_epoch_seconds": 168.40728655499333
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A01",
+      "committed_epochs": 80,
+      "recorded_epoch_seconds": 172.0247599639988
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A02",
+      "committed_epochs": 56,
+      "recorded_epoch_seconds": 119.62217020098979
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A03",
+      "committed_epochs": 79,
+      "recorded_epoch_seconds": 166.359917021
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A04",
+      "committed_epochs": 89,
+      "recorded_epoch_seconds": 187.17544258999806
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A05",
+      "committed_epochs": 82,
+      "recorded_epoch_seconds": 168.35340622599324
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A06",
+      "committed_epochs": 56,
+      "recorded_epoch_seconds": 119.8804177249931
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A07",
+      "committed_epochs": 135,
+      "recorded_epoch_seconds": 279.551909865997
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A08",
+      "committed_epochs": 109,
+      "recorded_epoch_seconds": 221.52667889701843
+    },
+    {
+      "job": "jobs/temporal/personal/seed2026/run6/A09",
+      "committed_epochs": 119,
+      "recorded_epoch_seconds": 240.55219937000766
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A01",
+      "committed_epochs": 56,
+      "recorded_epoch_seconds": 121.18928828199205
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A02",
+      "committed_epochs": 81,
+      "recorded_epoch_seconds": 166.8013915360043
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A03",
+      "committed_epochs": 80,
+      "recorded_epoch_seconds": 165.23783465199085
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A04",
+      "committed_epochs": 75,
+      "recorded_epoch_seconds": 156.31653183702292
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A05",
+      "committed_epochs": 78,
+      "recorded_epoch_seconds": 161.97641447299247
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A06",
+      "committed_epochs": 90,
+      "recorded_epoch_seconds": 186.1478092720099
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A07",
+      "committed_epochs": 83,
+      "recorded_epoch_seconds": 173.79588502800834
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A08",
+      "committed_epochs": 127,
+      "recorded_epoch_seconds": 261.2726293240157
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run4/A09",
+      "committed_epochs": 49,
+      "recorded_epoch_seconds": 111.46089172601569
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A01",
+      "committed_epochs": 82,
+      "recorded_epoch_seconds": 172.27178540601017
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A02",
+      "committed_epochs": 101,
+      "recorded_epoch_seconds": 210.01784879501065
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A03",
+      "committed_epochs": 77,
+      "recorded_epoch_seconds": 163.28864309398705
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A04",
+      "committed_epochs": 105,
+      "recorded_epoch_seconds": 218.87767944598454
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A05",
+      "committed_epochs": 72,
+      "recorded_epoch_seconds": 149.53337403500336
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A06",
+      "committed_epochs": 90,
+      "recorded_epoch_seconds": 188.32325695699183
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A07",
+      "committed_epochs": 84,
+      "recorded_epoch_seconds": 176.06279689698204
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A08",
+      "committed_epochs": 90,
+      "recorded_epoch_seconds": 187.72402276699358
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run5/A09",
+      "committed_epochs": 73,
+      "recorded_epoch_seconds": 154.2473645900027
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A01",
+      "committed_epochs": 75,
+      "recorded_epoch_seconds": 181.73256188800053
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A02",
+      "committed_epochs": 78,
+      "recorded_epoch_seconds": 164.22306561199957
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A03",
+      "committed_epochs": 60,
+      "recorded_epoch_seconds": 145.85675531899994
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A04",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 166.72804970299956
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A05",
+      "committed_epochs": 55,
+      "recorded_epoch_seconds": 159.84052063000024
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A06",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 175.50555064000025
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A07",
+      "committed_epochs": 65,
+      "recorded_epoch_seconds": 156.60401910099972
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A08",
+      "committed_epochs": 62,
+      "recorded_epoch_seconds": 141.9529959679992
+    },
+    {
+      "job": "jobs/temporal/personal/seed2027/run6/A09",
+      "committed_epochs": 73,
+      "recorded_epoch_seconds": 174.23699941099994
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A01",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 150.41348990599954
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A02",
+      "committed_epochs": 49,
+      "recorded_epoch_seconds": 125.7796695979905
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A03",
+      "committed_epochs": 95,
+      "recorded_epoch_seconds": 243.77257636099148
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A04",
+      "committed_epochs": 107,
+      "recorded_epoch_seconds": 246.89164961699498
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A05",
+      "committed_epochs": 109,
+      "recorded_epoch_seconds": 227.97586234600294
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A06",
+      "committed_epochs": 95,
+      "recorded_epoch_seconds": 196.50509786499606
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A07",
+      "committed_epochs": 140,
+      "recorded_epoch_seconds": 286.0922032700046
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A08",
+      "committed_epochs": 103,
+      "recorded_epoch_seconds": 214.584401228999
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run4/A09",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 152.07159816000603
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A01",
+      "committed_epochs": 103,
+      "recorded_epoch_seconds": 215.71195389400782
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A02",
+      "committed_epochs": 108,
+      "recorded_epoch_seconds": 226.92494745400018
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A03",
+      "committed_epochs": 82,
+      "recorded_epoch_seconds": 174.98694976499974
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A04",
+      "committed_epochs": 125,
+      "recorded_epoch_seconds": 257.7082331570127
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A05",
+      "committed_epochs": 62,
+      "recorded_epoch_seconds": 130.15072622398657
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A06",
+      "committed_epochs": 102,
+      "recorded_epoch_seconds": 210.94860823399904
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A07",
+      "committed_epochs": 117,
+      "recorded_epoch_seconds": 245.32873915899836
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A08",
+      "committed_epochs": 76,
+      "recorded_epoch_seconds": 161.6418904229995
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run5/A09",
+      "committed_epochs": 55,
+      "recorded_epoch_seconds": 118.6727589829934
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A01",
+      "committed_epochs": 87,
+      "recorded_epoch_seconds": 245.7090445809995
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A02",
+      "committed_epochs": 96,
+      "recorded_epoch_seconds": 246.96501181100052
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A03",
+      "committed_epochs": 50,
+      "recorded_epoch_seconds": 139.75916295100092
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A04",
+      "committed_epochs": 131,
+      "recorded_epoch_seconds": 270.64436346199363
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A05",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 153.53046439900027
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A06",
+      "committed_epochs": 87,
+      "recorded_epoch_seconds": 185.4559845050153
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A07",
+      "committed_epochs": 100,
+      "recorded_epoch_seconds": 209.6115394099852
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A08",
+      "committed_epochs": 67,
+      "recorded_epoch_seconds": 145.0055905460049
+    },
+    {
+      "job": "jobs/temporal/personal/seed42/run6/A09",
+      "committed_epochs": 128,
+      "recorded_epoch_seconds": 269.22221552500014
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A01",
+      "committed_epochs": 56,
+      "recorded_epoch_seconds": 120.80717380899978
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A02",
+      "committed_epochs": 27,
+      "recorded_epoch_seconds": 79.58412203300026
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A03",
+      "committed_epochs": 43,
+      "recorded_epoch_seconds": 103.14431288200001
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A04",
+      "committed_epochs": 43,
+      "recorded_epoch_seconds": 95.7195511369996
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A05",
+      "committed_epochs": 71,
+      "recorded_epoch_seconds": 171.37613893399998
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A06",
+      "committed_epochs": 44,
+      "recorded_epoch_seconds": 97.10236006800028
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A07",
+      "committed_epochs": 50,
+      "recorded_epoch_seconds": 109.93144282200001
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A08",
+      "committed_epochs": 61,
+      "recorded_epoch_seconds": 143.02000802699877
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/A09",
+      "committed_epochs": 30,
+      "recorded_epoch_seconds": 72.09064956400084
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run4/shared",
+      "committed_epochs": 136,
+      "recorded_epoch_seconds": 2245.755791985002
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A01",
+      "committed_epochs": 48,
+      "recorded_epoch_seconds": 125.74187013899973
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A02",
+      "committed_epochs": 55,
+      "recorded_epoch_seconds": 144.59567508600048
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A03",
+      "committed_epochs": 72,
+      "recorded_epoch_seconds": 173.63270184700013
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A04",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 53.19972791700093
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A05",
+      "committed_epochs": 25,
+      "recorded_epoch_seconds": 63.11631136699998
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A06",
+      "committed_epochs": 45,
+      "recorded_epoch_seconds": 103.41790910500276
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A07",
+      "committed_epochs": 56,
+      "recorded_epoch_seconds": 132.862639261999
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A08",
+      "committed_epochs": 77,
+      "recorded_epoch_seconds": 184.04526845200144
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/A09",
+      "committed_epochs": 55,
+      "recorded_epoch_seconds": 131.95473222900273
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run5/shared",
+      "committed_epochs": 131,
+      "recorded_epoch_seconds": 1932.9563472940044
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A01",
+      "committed_epochs": 46,
+      "recorded_epoch_seconds": 106.30561165700055
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A02",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 58.06508784499965
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A03",
+      "committed_epochs": 32,
+      "recorded_epoch_seconds": 88.22924839100051
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A04",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 52.19914898100069
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A05",
+      "committed_epochs": 28,
+      "recorded_epoch_seconds": 61.74295416399764
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A06",
+      "committed_epochs": 55,
+      "recorded_epoch_seconds": 114.58001711799807
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A07",
+      "committed_epochs": 57,
+      "recorded_epoch_seconds": 126.09801462099313
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A08",
+      "committed_epochs": 35,
+      "recorded_epoch_seconds": 80.0353165710003
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/A09",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 46.43189852499927
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2026/run6/shared",
+      "committed_epochs": 132,
+      "recorded_epoch_seconds": 1834.1084035570057
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A01",
+      "committed_epochs": 54,
+      "recorded_epoch_seconds": 114.09279704000801
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A02",
+      "committed_epochs": 38,
+      "recorded_epoch_seconds": 84.27511273599339
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A03",
+      "committed_epochs": 51,
+      "recorded_epoch_seconds": 110.27559750300134
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A04",
+      "committed_epochs": 58,
+      "recorded_epoch_seconds": 119.49378362801326
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A05",
+      "committed_epochs": 48,
+      "recorded_epoch_seconds": 104.16325898000105
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A06",
+      "committed_epochs": 70,
+      "recorded_epoch_seconds": 149.34142028898532
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A07",
+      "committed_epochs": 23,
+      "recorded_epoch_seconds": 51.9955535299996
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A08",
+      "committed_epochs": 100,
+      "recorded_epoch_seconds": 208.76369586898
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/A09",
+      "committed_epochs": 80,
+      "recorded_epoch_seconds": 169.98191356097777
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run4/shared",
+      "committed_epochs": 126,
+      "recorded_epoch_seconds": 1639.4216934570086
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A01",
+      "committed_epochs": 43,
+      "recorded_epoch_seconds": 94.9801758899921
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A02",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 49.071285437999904
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A03",
+      "committed_epochs": 100,
+      "recorded_epoch_seconds": 208.99141779800993
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A04",
+      "committed_epochs": 22,
+      "recorded_epoch_seconds": 50.88048610899932
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A05",
+      "committed_epochs": 99,
+      "recorded_epoch_seconds": 215.5419736349977
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A06",
+      "committed_epochs": 36,
+      "recorded_epoch_seconds": 80.04460601000756
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A07",
+      "committed_epochs": 59,
+      "recorded_epoch_seconds": 128.80880527899717
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A08",
+      "committed_epochs": 45,
+      "recorded_epoch_seconds": 99.79851754499396
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/A09",
+      "committed_epochs": 57,
+      "recorded_epoch_seconds": 124.30064883298473
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run5/shared",
+      "committed_epochs": 180,
+      "recorded_epoch_seconds": 2445.4450262200044
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A01",
+      "committed_epochs": 67,
+      "recorded_epoch_seconds": 139.89798253300614
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A02",
+      "committed_epochs": 100,
+      "recorded_epoch_seconds": 217.69310922499062
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A03",
+      "committed_epochs": 35,
+      "recorded_epoch_seconds": 76.86673858300128
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A04",
+      "committed_epochs": 59,
+      "recorded_epoch_seconds": 122.8300722749882
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A05",
+      "committed_epochs": 58,
+      "recorded_epoch_seconds": 124.94927237299635
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A06",
+      "committed_epochs": 47,
+      "recorded_epoch_seconds": 99.3853818009884
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A07",
+      "committed_epochs": 43,
+      "recorded_epoch_seconds": 96.33104845199705
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A08",
+      "committed_epochs": 37,
+      "recorded_epoch_seconds": 96.59817533099704
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/A09",
+      "committed_epochs": 44,
+      "recorded_epoch_seconds": 100.23008824299177
+    },
+    {
+      "job": "jobs/temporal/pooled/seed2027/run6/shared",
+      "committed_epochs": 81,
+      "recorded_epoch_seconds": 1076.8159490420003
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A01",
+      "committed_epochs": 65,
+      "recorded_epoch_seconds": 139.41938170301
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A02",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 46.876923469004396
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A03",
+      "committed_epochs": 43,
+      "recorded_epoch_seconds": 94.2781761009901
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A04",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 48.67858129600427
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A05",
+      "committed_epochs": 46,
+      "recorded_epoch_seconds": 102.65893678999055
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A06",
+      "committed_epochs": 33,
+      "recorded_epoch_seconds": 71.58954794499732
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A07",
+      "committed_epochs": 100,
+      "recorded_epoch_seconds": 212.8963382370166
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A08",
+      "committed_epochs": 58,
+      "recorded_epoch_seconds": 128.57695302897991
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/A09",
+      "committed_epochs": 52,
+      "recorded_epoch_seconds": 113.36248982500183
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run4/shared",
+      "committed_epochs": 105,
+      "recorded_epoch_seconds": 1401.4132585660009
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A01",
+      "committed_epochs": 76,
+      "recorded_epoch_seconds": 165.19766036200235
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A02",
+      "committed_epochs": 37,
+      "recorded_epoch_seconds": 81.71678030999828
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A03",
+      "committed_epochs": 74,
+      "recorded_epoch_seconds": 160.2795688539918
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A04",
+      "committed_epochs": 36,
+      "recorded_epoch_seconds": 79.90095466599087
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A05",
+      "committed_epochs": 46,
+      "recorded_epoch_seconds": 101.3310568559973
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A06",
+      "committed_epochs": 24,
+      "recorded_epoch_seconds": 55.615833299008955
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A07",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 46.03882410300503
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A08",
+      "committed_epochs": 47,
+      "recorded_epoch_seconds": 102.65142652400027
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/A09",
+      "committed_epochs": 21,
+      "recorded_epoch_seconds": 48.419770163993235
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run5/shared",
+      "committed_epochs": 127,
+      "recorded_epoch_seconds": 1671.6874677330052
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A01",
+      "committed_epochs": 54,
+      "recorded_epoch_seconds": 222.50121074301106
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A02",
+      "committed_epochs": 56,
+      "recorded_epoch_seconds": 213.42881360299992
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A03",
+      "committed_epochs": 57,
+      "recorded_epoch_seconds": 230.00208177799982
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A04",
+      "committed_epochs": 89,
+      "recorded_epoch_seconds": 335.0933416759997
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A05",
+      "committed_epochs": 46,
+      "recorded_epoch_seconds": 175.27743657700034
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A06",
+      "committed_epochs": 27,
+      "recorded_epoch_seconds": 115.96756288200072
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A07",
+      "committed_epochs": 38,
+      "recorded_epoch_seconds": 135.71579688600036
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A08",
+      "committed_epochs": 42,
+      "recorded_epoch_seconds": 145.95831536400033
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/A09",
+      "committed_epochs": 59,
+      "recorded_epoch_seconds": 225.1271894869999
+    },
+    {
+      "job": "jobs/temporal/pooled/seed42/run6/shared",
+      "committed_epochs": 86,
+      "recorded_epoch_seconds": 1193.8142526529991
+    },
+    {
+      "job": "release/seed2026/A01",
+      "committed_epochs": 34,
+      "recorded_epoch_seconds": 78.63953979899975
+    },
+    {
+      "job": "release/seed2026/A02",
+      "committed_epochs": 17,
+      "recorded_epoch_seconds": 41.31932581800015
+    },
+    {
+      "job": "release/seed2026/A03",
+      "committed_epochs": 31,
+      "recorded_epoch_seconds": 74.37799562800069
+    },
+    {
+      "job": "release/seed2026/A04",
+      "committed_epochs": 16,
+      "recorded_epoch_seconds": 39.30925019200049
+    },
+    {
+      "job": "release/seed2026/A05",
+      "committed_epochs": 26,
+      "recorded_epoch_seconds": 65.2276866930008
+    },
+    {
+      "job": "release/seed2026/A06",
+      "committed_epochs": 24,
+      "recorded_epoch_seconds": 60.529541249000204
+    },
+    {
+      "job": "release/seed2026/A07",
+      "committed_epochs": 30,
+      "recorded_epoch_seconds": 72.85766603500088
+    },
+    {
+      "job": "release/seed2026/A08",
+      "committed_epochs": 27,
+      "recorded_epoch_seconds": 63.84635432600089
+    },
+    {
+      "job": "release/seed2026/A09",
+      "committed_epochs": 32,
+      "recorded_epoch_seconds": 74.48418958699904
+    },
+    {
+      "job": "release/seed2026/shared",
+      "committed_epochs": 97,
+      "recorded_epoch_seconds": 1418.524284988
+    },
+    {
+      "job": "release/seed2027/A01",
+      "committed_epochs": 34,
+      "recorded_epoch_seconds": 83.6038870550019
+    },
+    {
+      "job": "release/seed2027/A02",
+      "committed_epochs": 17,
+      "recorded_epoch_seconds": 43.11477156800038
+    },
+    {
+      "job": "release/seed2027/A03",
+      "committed_epochs": 31,
+      "recorded_epoch_seconds": 71.82514729799868
+    },
+    {
+      "job": "release/seed2027/A04",
+      "committed_epochs": 16,
+      "recorded_epoch_seconds": 39.53586469000038
+    },
+    {
+      "job": "release/seed2027/A05",
+      "committed_epochs": 26,
+      "recorded_epoch_seconds": 61.527250232999904
+    },
+    {
+      "job": "release/seed2027/A06",
+      "committed_epochs": 24,
+      "recorded_epoch_seconds": 67.86743848400147
+    },
+    {
+      "job": "release/seed2027/A07",
+      "committed_epochs": 30,
+      "recorded_epoch_seconds": 73.69818858099825
+    },
+    {
+      "job": "release/seed2027/A08",
+      "committed_epochs": 27,
+      "recorded_epoch_seconds": 66.38169676000052
+    },
+    {
+      "job": "release/seed2027/A09",
+      "committed_epochs": 32,
+      "recorded_epoch_seconds": 78.3407071010015
+    },
+    {
+      "job": "release/seed2027/shared",
+      "committed_epochs": 97,
+      "recorded_epoch_seconds": 1413.3660889509983
+    },
+    {
+      "job": "release/seed42/A01",
+      "committed_epochs": 34,
+      "recorded_epoch_seconds": 81.84266631899936
+    },
+    {
+      "job": "release/seed42/A02",
+      "committed_epochs": 17,
+      "recorded_epoch_seconds": 40.074792462000005
+    },
+    {
+      "job": "release/seed42/A03",
+      "committed_epochs": 31,
+      "recorded_epoch_seconds": 75.39158688899897
+    },
+    {
+      "job": "release/seed42/A04",
+      "committed_epochs": 16,
+      "recorded_epoch_seconds": 40.74240241500138
+    },
+    {
+      "job": "release/seed42/A05",
+      "committed_epochs": 26,
+      "recorded_epoch_seconds": 61.167770919000304
+    },
+    {
+      "job": "release/seed42/A06",
+      "committed_epochs": 24,
+      "recorded_epoch_seconds": 59.00513230699971
+    },
+    {
+      "job": "release/seed42/A07",
+      "committed_epochs": 30,
+      "recorded_epoch_seconds": 76.16105638399995
+    },
+    {
+      "job": "release/seed42/A08",
+      "committed_epochs": 27,
+      "recorded_epoch_seconds": 77.44065018199899
+    },
+    {
+      "job": "release/seed42/A09",
+      "committed_epochs": 32,
+      "recorded_epoch_seconds": 90.23286507600051
+    },
+    {
+      "job": "release/seed42/shared",
+      "committed_epochs": 97,
+      "recorded_epoch_seconds": 1446.631339825998
+    }
+  ]
+}

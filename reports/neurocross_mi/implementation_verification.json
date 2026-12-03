@@ -1,0 +1,22 @@
+{
+  "updated_utc": "2026-10-13T16:50:10.701389+00:00",
+  "full_suite_tests_passed": 55,
+  "added_orchestration_tests_passed": 2,
+  "added_release_reporting_tests_passed": 2,
+  "current_neurocross_suite_passed": 13,
+  "gpu_verification": "passed",
+  "source_hashes_match_running_experiment": {
+    "runner": true,
+    "model": true,
+    "training": true
+  },
+  "javascript_syntax": "passed",
+  "shell_syntax": "passed",
+  "legacy_fusion_sha256": "3701157c35ff82b765bc533eb2f5c0fd3cd053dc02d359be576d14627a127ebf",
+  "scientific_status": "Completed retrospective E benchmark; mean participant BA 71.91%, all predefined seeds/trials included",
+  "final_release_verified": true,
+  "browser_verification": "passed",
+  "final_paper_visual_review": "passed",
+  "automatic_followup": "PAUSED",
+  "historical_verification_utc": "2026-10-11T20:48:34.5029235Z"
+}

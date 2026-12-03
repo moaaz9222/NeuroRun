@@ -1,0 +1,27 @@
+{
+  "state": "complete",
+  "verified_utc": "2026-10-13T16:45:21.800477+00:00",
+  "models": 27,
+  "development_fits": 222,
+  "final_fits": 30,
+  "E_trials_per_seed": 2592,
+  "E_prediction_rows": 7776,
+  "mean_participant_E_balanced_accuracy": 0.7191358024691358,
+  "deployment_seed": 42,
+  "tests_passed": 55,
+  "checks": {
+    "evaluation_audit": "passed",
+    "replay_verification_cpu": "passed",
+    "replay_verification_gpu": "passed",
+    "web_verification": "passed"
+  },
+  "pdf_pages": 23,
+  "scientific_figures": 40,
+  "references": 39,
+  "evaluation_sha256": "8b6dace1db1644170b8c47810144b76cc59b9c8c2602f34e46f0b943d2f37c00",
+  "paper_sha256": "b0749a33aad473168a3f0f8b640e86572511e6ae21350879976b737d7bb47c07",
+  "previous_models_and_paper_preserved": true,
+  "automation_disable_requested_by_completion_instruction": true,
+  "automation_status": "PAUSED",
+  "automatic_followup_disabled_after_completion": true
+}

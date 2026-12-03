@@ -1,0 +1,15 @@
+{
+  "restarted_utc": "2026-10-12T19:05:45.2632188Z",
+  "reason": "Unexpected laptop shutdown reported by user",
+  "checkpoint_job": "jobs/temporal/pooled/seed2026/run4/shared",
+  "restored_epoch": 116,
+  "restored_optimizer_iterations": 7888,
+  "checkpoint_verified": true,
+  "completed_development_jobs": 108,
+  "launcher_pid": 22160,
+  "awake_guard_pid": 18448,
+  "resume_confirmed": true,
+  "confirmed_epoch": 121,
+  "confirmed_optimizer_iterations": 8228,
+  "worker_pid": 409
+}

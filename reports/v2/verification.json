@@ -1,0 +1,702 @@
+{
+  "passed": true,
+  "python": "E:\\projects\\BCI\\.verify-env\\Scripts\\python.exe",
+  "models_checked": 115,
+  "scientific_frozen_sources_or_identical_ast_verified": true,
+  "all_bnci_training_sources_are_T_only": true,
+  "headline_metrics_include_uncertain_trials": true,
+  "controller_received_class_labels": false,
+  "feature_inference_command_p95_ms": 3.7300249991858436,
+  "replay_offline_parity": [
+    {
+      "bundle": "bnci_personal_001",
+      "decisions": 24,
+      "maximum_probability_difference": 7.558764764103998e-08,
+      "fixed_step_tick_p95_ms": 0.7073650000165798
+    },
+    {
+      "bundle": "bnci_personal_002",
+      "decisions": 24,
+      "maximum_probability_difference": 2.3473985200084257e-08,
+      "fixed_step_tick_p95_ms": 0.7857049997255668
+    },
+    {
+      "bundle": "bnci_personal_003",
+      "decisions": 24,
+      "maximum_probability_difference": 2.847801072736189e-08,
+      "fixed_step_tick_p95_ms": 0.7464850003998433
+    },
+    {
+      "bundle": "bnci_personal_004",
+      "decisions": 24,
+      "maximum_probability_difference": 2.3385613667770144e-08,
+      "fixed_step_tick_p95_ms": 0.8696750008311936
+    },
+    {
+      "bundle": "bnci_personal_005",
+      "decisions": 24,
+      "maximum_probability_difference": 1.5276223991333993e-07,
+      "fixed_step_tick_p95_ms": 1.4324549997581926
+    },
+    {
+      "bundle": "bnci_personal_006",
+      "decisions": 24,
+      "maximum_probability_difference": 7.0548513142476565e-09,
+      "fixed_step_tick_p95_ms": 1.2105699995117898
+    },
+    {
+      "bundle": "bnci_personal_007",
+      "decisions": 24,
+      "maximum_probability_difference": 6.601599866762342e-08,
+      "fixed_step_tick_p95_ms": 1.0333149996768038
+    },
+    {
+      "bundle": "bnci_personal_008",
+      "decisions": 24,
+      "maximum_probability_difference": 5.9745463021343426e-09,
+      "fixed_step_tick_p95_ms": 0.897974999861617
+    },
+    {
+      "bundle": "bnci_personal_009",
+      "decisions": 24,
+      "maximum_probability_difference": 2.8262115536747956e-08,
+      "fixed_step_tick_p95_ms": 0.8252650001850269
+    },
+    {
+      "bundle": "physionet_personal_001",
+      "decisions": 15,
+      "maximum_probability_difference": 6.964766574579784e-08,
+      "fixed_step_tick_p95_ms": 0.8662999998705345
+    },
+    {
+      "bundle": "physionet_personal_002",
+      "decisions": 15,
+      "maximum_probability_difference": 2.436546964190711e-08,
+      "fixed_step_tick_p95_ms": 0.9340500000689644
+    },
+    {
+      "bundle": "physionet_personal_003",
+      "decisions": 15,
+      "maximum_probability_difference": 1.953646200369974e-08,
+      "fixed_step_tick_p95_ms": 0.9381500003655674
+    },
+    {
+      "bundle": "physionet_personal_004",
+      "decisions": 15,
+      "maximum_probability_difference": 4.205464865236763e-09,
+      "fixed_step_tick_p95_ms": 0.8096500005194684
+    },
+    {
+      "bundle": "physionet_personal_005",
+      "decisions": 15,
+      "maximum_probability_difference": 1.7833687582236024e-08,
+      "fixed_step_tick_p95_ms": 1.2783000011040713
+    },
+    {
+      "bundle": "physionet_personal_006",
+      "decisions": 15,
+      "maximum_probability_difference": 6.0648126520845835e-09,
+      "fixed_step_tick_p95_ms": 1.65370000013354
+    },
+    {
+      "bundle": "physionet_personal_007",
+      "decisions": 15,
+      "maximum_probability_difference": 1.0862458377225437e-08,
+      "fixed_step_tick_p95_ms": 1.684949999798846
+    },
+    {
+      "bundle": "physionet_personal_008",
+      "decisions": 15,
+      "maximum_probability_difference": 4.772262141017336e-08,
+      "fixed_step_tick_p95_ms": 2.3110999991331482
+    },
+    {
+      "bundle": "physionet_personal_009",
+      "decisions": 15,
+      "maximum_probability_difference": 4.6820850863049657e-07,
+      "fixed_step_tick_p95_ms": 1.4033999996172497
+    },
+    {
+      "bundle": "physionet_personal_010",
+      "decisions": 15,
+      "maximum_probability_difference": 6.636272864568582e-09,
+      "fixed_step_tick_p95_ms": 0.9779000001799432
+    },
+    {
+      "bundle": "physionet_personal_011",
+      "decisions": 15,
+      "maximum_probability_difference": 2.9673056012313737e-08,
+      "fixed_step_tick_p95_ms": 1.3168499999665073
+    },
+    {
+      "bundle": "physionet_personal_012",
+      "decisions": 15,
+      "maximum_probability_difference": 5.467645802781362e-07,
+      "fixed_step_tick_p95_ms": 1.679649999459798
+    },
+    {
+      "bundle": "physionet_personal_013",
+      "decisions": 15,
+      "maximum_probability_difference": 1.1871541694130627e-08,
+      "fixed_step_tick_p95_ms": 1.0849999998754356
+    },
+    {
+      "bundle": "physionet_personal_014",
+      "decisions": 15,
+      "maximum_probability_difference": 3.8524332446332465e-08,
+      "fixed_step_tick_p95_ms": 1.1281000006420072
+    },
+    {
+      "bundle": "physionet_personal_015",
+      "decisions": 15,
+      "maximum_probability_difference": 2.2861725057499171e-07,
+      "fixed_step_tick_p95_ms": 0.992700000097102
+    },
+    {
+      "bundle": "physionet_personal_016",
+      "decisions": 15,
+      "maximum_probability_difference": 1.7106505767472413e-08,
+      "fixed_step_tick_p95_ms": 0.9665999987191753
+    },
+    {
+      "bundle": "physionet_personal_017",
+      "decisions": 15,
+      "maximum_probability_difference": 5.7895806149232953e-08,
+      "fixed_step_tick_p95_ms": 0.9108000003834604
+    },
+    {
+      "bundle": "physionet_personal_018",
+      "decisions": 15,
+      "maximum_probability_difference": 1.3456272762724097e-08,
+      "fixed_step_tick_p95_ms": 0.8983999996416969
+    },
+    {
+      "bundle": "physionet_personal_019",
+      "decisions": 15,
+      "maximum_probability_difference": 6.656128559434649e-08,
+      "fixed_step_tick_p95_ms": 0.9221000000252388
+    },
+    {
+      "bundle": "physionet_personal_020",
+      "decisions": 15,
+      "maximum_probability_difference": 3.116302771388746e-09,
+      "fixed_step_tick_p95_ms": 0.8410999998886837
+    },
+    {
+      "bundle": "physionet_personal_021",
+      "decisions": 15,
+      "maximum_probability_difference": 2.9266597334487443e-07,
+      "fixed_step_tick_p95_ms": 0.8082500007731142
+    },
+    {
+      "bundle": "physionet_personal_022",
+      "decisions": 15,
+      "maximum_probability_difference": 8.64397287081431e-09,
+      "fixed_step_tick_p95_ms": 0.8916500000850647
+    },
+    {
+      "bundle": "physionet_personal_023",
+      "decisions": 15,
+      "maximum_probability_difference": 4.898158795230145e-08,
+      "fixed_step_tick_p95_ms": 0.9693000001789187
+    },
+    {
+      "bundle": "physionet_personal_024",
+      "decisions": 15,
+      "maximum_probability_difference": 2.695304868183257e-09,
+      "fixed_step_tick_p95_ms": 0.9078499997485778
+    },
+    {
+      "bundle": "physionet_personal_025",
+      "decisions": 15,
+      "maximum_probability_difference": 1.094226831366285e-08,
+      "fixed_step_tick_p95_ms": 0.9358999996038619
+    },
+    {
+      "bundle": "physionet_personal_026",
+      "decisions": 15,
+      "maximum_probability_difference": 2.1144803075134888e-08,
+      "fixed_step_tick_p95_ms": 0.8218499997383333
+    },
+    {
+      "bundle": "physionet_personal_027",
+      "decisions": 15,
+      "maximum_probability_difference": 3.137404869235638e-08,
+      "fixed_step_tick_p95_ms": 0.7673500003875233
+    },
+    {
+      "bundle": "physionet_personal_028",
+      "decisions": 15,
+      "maximum_probability_difference": 1.7052085743429757e-08,
+      "fixed_step_tick_p95_ms": 0.7732499998382991
+    },
+    {
+      "bundle": "physionet_personal_029",
+      "decisions": 15,
+      "maximum_probability_difference": 2.77258549452597e-10,
+      "fixed_step_tick_p95_ms": 0.7872999995015562
+    },
+    {
+      "bundle": "physionet_personal_030",
+      "decisions": 15,
+      "maximum_probability_difference": 3.178443492846128e-07,
+      "fixed_step_tick_p95_ms": 0.7546999986516312
+    },
+    {
+      "bundle": "physionet_personal_031",
+      "decisions": 15,
+      "maximum_probability_difference": 1.1548610512335244e-08,
+      "fixed_step_tick_p95_ms": 0.855549999869254
+    },
+    {
+      "bundle": "physionet_personal_032",
+      "decisions": 15,
+      "maximum_probability_difference": 1.4445081797376247e-08,
+      "fixed_step_tick_p95_ms": 0.7426499996654456
+    },
+    {
+      "bundle": "physionet_personal_033",
+      "decisions": 15,
+      "maximum_probability_difference": 1.7288757647726527e-08,
+      "fixed_step_tick_p95_ms": 0.8705000000190921
+    },
+    {
+      "bundle": "physionet_personal_034",
+      "decisions": 15,
+      "maximum_probability_difference": 1.0822718499170492e-08,
+      "fixed_step_tick_p95_ms": 0.8456499999738298
+    },
+    {
+      "bundle": "physionet_personal_035",
+      "decisions": 15,
+      "maximum_probability_difference": 2.6335239999841775e-07,
+      "fixed_step_tick_p95_ms": 0.951349999922968
+    },
+    {
+      "bundle": "physionet_personal_036",
+      "decisions": 15,
+      "maximum_probability_difference": 3.245935747964168e-08,
+      "fixed_step_tick_p95_ms": 0.8060500003921334
+    },
+    {
+      "bundle": "physionet_personal_037",
+      "decisions": 15,
+      "maximum_probability_difference": 1.6581824247019483e-08,
+      "fixed_step_tick_p95_ms": 0.9161500001937384
+    },
+    {
+      "bundle": "physionet_personal_038",
+      "decisions": 15,
+      "maximum_probability_difference": 2.9281205460307547e-08,
+      "fixed_step_tick_p95_ms": 0.9196000000883942
+    },
+    {
+      "bundle": "physionet_personal_039",
+      "decisions": 15,
+      "maximum_probability_difference": 3.273111688906205e-07,
+      "fixed_step_tick_p95_ms": 0.9696500001155073
+    },
+    {
+      "bundle": "physionet_personal_040",
+      "decisions": 15,
+      "maximum_probability_difference": 5.4504626034734827e-08,
+      "fixed_step_tick_p95_ms": 1.1041999996450613
+    },
+    {
+      "bundle": "physionet_personal_041",
+      "decisions": 15,
+      "maximum_probability_difference": 2.5705143091858673e-07,
+      "fixed_step_tick_p95_ms": 1.4235999988159165
+    },
+    {
+      "bundle": "physionet_personal_042",
+      "decisions": 15,
+      "maximum_probability_difference": 1.517895431568661e-08,
+      "fixed_step_tick_p95_ms": 1.2272499998289277
+    },
+    {
+      "bundle": "physionet_personal_043",
+      "decisions": 15,
+      "maximum_probability_difference": 7.132387143116148e-07,
+      "fixed_step_tick_p95_ms": 0.8808000002318295
+    },
+    {
+      "bundle": "physionet_personal_044",
+      "decisions": 15,
+      "maximum_probability_difference": 1.4383105872983748e-08,
+      "fixed_step_tick_p95_ms": 1.900000000205182
+    },
+    {
+      "bundle": "physionet_personal_045",
+      "decisions": 15,
+      "maximum_probability_difference": 1.1273497935171406e-07,
+      "fixed_step_tick_p95_ms": 1.8463000005795038
+    },
+    {
+      "bundle": "physionet_personal_046",
+      "decisions": 15,
+      "maximum_probability_difference": 3.20657336572161e-07,
+      "fixed_step_tick_p95_ms": 1.2811500000680098
+    },
+    {
+      "bundle": "physionet_personal_047",
+      "decisions": 15,
+      "maximum_probability_difference": 4.759981409030445e-09,
+      "fixed_step_tick_p95_ms": 1.4351499994518235
+    },
+    {
+      "bundle": "physionet_personal_048",
+      "decisions": 15,
+      "maximum_probability_difference": 7.400970947202268e-10,
+      "fixed_step_tick_p95_ms": 1.1592499995458638
+    },
+    {
+      "bundle": "physionet_personal_049",
+      "decisions": 15,
+      "maximum_probability_difference": 4.379997919912171e-08,
+      "fixed_step_tick_p95_ms": 1.0744499995780643
+    },
+    {
+      "bundle": "physionet_personal_050",
+      "decisions": 15,
+      "maximum_probability_difference": 7.348059150036335e-08,
+      "fixed_step_tick_p95_ms": 1.1403000007703668
+    },
+    {
+      "bundle": "physionet_personal_051",
+      "decisions": 15,
+      "maximum_probability_difference": 5.7929568919590224e-09,
+      "fixed_step_tick_p95_ms": 1.5702999990026
+    },
+    {
+      "bundle": "physionet_personal_052",
+      "decisions": 15,
+      "maximum_probability_difference": 1.0955053275640836e-07,
+      "fixed_step_tick_p95_ms": 1.7446499996367493
+    },
+    {
+      "bundle": "physionet_personal_053",
+      "decisions": 15,
+      "maximum_probability_difference": 2.7963529825036915e-08,
+      "fixed_step_tick_p95_ms": 2.011250000578002
+    },
+    {
+      "bundle": "physionet_personal_054",
+      "decisions": 15,
+      "maximum_probability_difference": 5.61429880363562e-09,
+      "fixed_step_tick_p95_ms": 1.626550000764837
+    },
+    {
+      "bundle": "physionet_personal_055",
+      "decisions": 15,
+      "maximum_probability_difference": 1.0432531649673393e-07,
+      "fixed_step_tick_p95_ms": 0.7579000002806424
+    },
+    {
+      "bundle": "physionet_personal_056",
+      "decisions": 15,
+      "maximum_probability_difference": 1.9329746692164917e-08,
+      "fixed_step_tick_p95_ms": 0.7874499997342355
+    },
+    {
+      "bundle": "physionet_personal_057",
+      "decisions": 15,
+      "maximum_probability_difference": 2.1508986147722453e-08,
+      "fixed_step_tick_p95_ms": 0.6879500006107264
+    },
+    {
+      "bundle": "physionet_personal_058",
+      "decisions": 15,
+      "maximum_probability_difference": 3.3200039717407037e-07,
+      "fixed_step_tick_p95_ms": 0.6576499999937369
+    },
+    {
+      "bundle": "physionet_personal_059",
+      "decisions": 15,
+      "maximum_probability_difference": 1.3115147745601519e-08,
+      "fixed_step_tick_p95_ms": 0.7893500005593523
+    },
+    {
+      "bundle": "physionet_personal_060",
+      "decisions": 15,
+      "maximum_probability_difference": 3.9570829502011406e-08,
+      "fixed_step_tick_p95_ms": 0.7961500004967093
+    },
+    {
+      "bundle": "physionet_personal_061",
+      "decisions": 15,
+      "maximum_probability_difference": 3.283988125879489e-08,
+      "fixed_step_tick_p95_ms": 0.778649999119807
+    },
+    {
+      "bundle": "physionet_personal_062",
+      "decisions": 15,
+      "maximum_probability_difference": 4.852519286391299e-08,
+      "fixed_step_tick_p95_ms": 0.8464999991701916
+    },
+    {
+      "bundle": "physionet_personal_063",
+      "decisions": 15,
+      "maximum_probability_difference": 9.8748762500378e-09,
+      "fixed_step_tick_p95_ms": 1.05249999978696
+    },
+    {
+      "bundle": "physionet_personal_064",
+      "decisions": 15,
+      "maximum_probability_difference": 6.48022757676614e-09,
+      "fixed_step_tick_p95_ms": 1.4884999991409131
+    },
+    {
+      "bundle": "physionet_personal_065",
+      "decisions": 15,
+      "maximum_probability_difference": 3.186818077483e-08,
+      "fixed_step_tick_p95_ms": 0.8808499997030594
+    },
+    {
+      "bundle": "physionet_personal_066",
+      "decisions": 15,
+      "maximum_probability_difference": 3.794611580509866e-08,
+      "fixed_step_tick_p95_ms": 0.7463000010830001
+    },
+    {
+      "bundle": "physionet_personal_067",
+      "decisions": 15,
+      "maximum_probability_difference": 8.01384680837458e-09,
+      "fixed_step_tick_p95_ms": 0.8024999997360283
+    },
+    {
+      "bundle": "physionet_personal_068",
+      "decisions": 15,
+      "maximum_probability_difference": 8.465434242488357e-09,
+      "fixed_step_tick_p95_ms": 0.684249999721942
+    },
+    {
+      "bundle": "physionet_personal_069",
+      "decisions": 15,
+      "maximum_probability_difference": 4.5551761418405334e-08,
+      "fixed_step_tick_p95_ms": 0.785399999585934
+    },
+    {
+      "bundle": "physionet_personal_070",
+      "decisions": 15,
+      "maximum_probability_difference": 3.305543905263164e-08,
+      "fixed_step_tick_p95_ms": 0.7911000002422952
+    },
+    {
+      "bundle": "physionet_personal_071",
+      "decisions": 15,
+      "maximum_probability_difference": 2.4366507145323624e-08,
+      "fixed_step_tick_p95_ms": 0.7840500002203044
+    },
+    {
+      "bundle": "physionet_personal_072",
+      "decisions": 15,
+      "maximum_probability_difference": 1.0846953446552732e-08,
+      "fixed_step_tick_p95_ms": 0.7220999996206956
+    },
+    {
+      "bundle": "physionet_personal_073",
+      "decisions": 15,
+      "maximum_probability_difference": 4.4788435071829724e-08,
+      "fixed_step_tick_p95_ms": 0.6901500000822125
+    },
+    {
+      "bundle": "physionet_personal_074",
+      "decisions": 15,
+      "maximum_probability_difference": 1.149012703871577e-07,
+      "fixed_step_tick_p95_ms": 0.6873499987705145
+    },
+    {
+      "bundle": "physionet_personal_075",
+      "decisions": 15,
+      "maximum_probability_difference": 1.9315572474809528e-08,
+      "fixed_step_tick_p95_ms": 0.8282999997391016
+    },
+    {
+      "bundle": "physionet_personal_076",
+      "decisions": 15,
+      "maximum_probability_difference": 5.2004647255188274e-09,
+      "fixed_step_tick_p95_ms": 0.7602999994560378
+    },
+    {
+      "bundle": "physionet_personal_077",
+      "decisions": 15,
+      "maximum_probability_difference": 7.29007887390054e-08,
+      "fixed_step_tick_p95_ms": 0.8354999990842771
+    },
+    {
+      "bundle": "physionet_personal_078",
+      "decisions": 15,
+      "maximum_probability_difference": 4.495796901426985e-09,
+      "fixed_step_tick_p95_ms": 1.0411499997644569
+    },
+    {
+      "bundle": "physionet_personal_079",
+      "decisions": 15,
+      "maximum_probability_difference": 1.3857702985120568e-07,
+      "fixed_step_tick_p95_ms": 0.7174000002123648
+    },
+    {
+      "bundle": "physionet_personal_080",
+      "decisions": 15,
+      "maximum_probability_difference": 2.3191185416493454e-08,
+      "fixed_step_tick_p95_ms": 0.8593999991717283
+    },
+    {
+      "bundle": "physionet_personal_081",
+      "decisions": 15,
+      "maximum_probability_difference": 2.639640694912515e-08,
+      "fixed_step_tick_p95_ms": 0.7462000003215508
+    },
+    {
+      "bundle": "physionet_personal_082",
+      "decisions": 15,
+      "maximum_probability_difference": 8.122123806852954e-09,
+      "fixed_step_tick_p95_ms": 0.7775499998388113
+    },
+    {
+      "bundle": "physionet_personal_083",
+      "decisions": 15,
+      "maximum_probability_difference": 3.389006986154186e-08,
+      "fixed_step_tick_p95_ms": 1.250399999662477
+    },
+    {
+      "bundle": "physionet_personal_084",
+      "decisions": 15,
+      "maximum_probability_difference": 8.938944895398038e-08,
+      "fixed_step_tick_p95_ms": 0.7985000002008746
+    },
+    {
+      "bundle": "physionet_personal_085",
+      "decisions": 15,
+      "maximum_probability_difference": 3.851397523124689e-08,
+      "fixed_step_tick_p95_ms": 1.5862500004004687
+    },
+    {
+      "bundle": "physionet_personal_086",
+      "decisions": 15,
+      "maximum_probability_difference": 4.3766343438278454e-08,
+      "fixed_step_tick_p95_ms": 0.8975999999165651
+    },
+    {
+      "bundle": "physionet_personal_087",
+      "decisions": 15,
+      "maximum_probability_difference": 2.33074299860192e-08,
+      "fixed_step_tick_p95_ms": 1.2879500000053667
+    },
+    {
+      "bundle": "physionet_personal_089",
+      "decisions": 15,
+      "maximum_probability_difference": 2.0296412328590918e-08,
+      "fixed_step_tick_p95_ms": 1.713450000352168
+    },
+    {
+      "bundle": "physionet_personal_090",
+      "decisions": 15,
+      "maximum_probability_difference": 6.047772060924217e-09,
+      "fixed_step_tick_p95_ms": 1.0333500013075536
+    },
+    {
+      "bundle": "physionet_personal_091",
+      "decisions": 15,
+      "maximum_probability_difference": 3.112645441394335e-08,
+      "fixed_step_tick_p95_ms": 1.5232499999910942
+    },
+    {
+      "bundle": "physionet_personal_093",
+      "decisions": 15,
+      "maximum_probability_difference": 2.8561046638841958e-08,
+      "fixed_step_tick_p95_ms": 1.2367000008453033
+    },
+    {
+      "bundle": "physionet_personal_094",
+      "decisions": 15,
+      "maximum_probability_difference": 6.080356140802934e-08,
+      "fixed_step_tick_p95_ms": 1.4044499994270154
+    },
+    {
+      "bundle": "physionet_personal_095",
+      "decisions": 15,
+      "maximum_probability_difference": 3.6724200125348716e-08,
+      "fixed_step_tick_p95_ms": 1.385900000059337
+    },
+    {
+      "bundle": "physionet_personal_096",
+      "decisions": 15,
+      "maximum_probability_difference": 7.449528571790154e-08,
+      "fixed_step_tick_p95_ms": 0.7238500002131332
+    },
+    {
+      "bundle": "physionet_personal_097",
+      "decisions": 15,
+      "maximum_probability_difference": 4.499018657622145e-08,
+      "fixed_step_tick_p95_ms": 0.7520499993916019
+    },
+    {
+      "bundle": "physionet_personal_098",
+      "decisions": 15,
+      "maximum_probability_difference": 1.9596414491118708e-09,
+      "fixed_step_tick_p95_ms": 0.7691499995416962
+    },
+    {
+      "bundle": "physionet_personal_099",
+      "decisions": 15,
+      "maximum_probability_difference": 1.9554286967427004e-08,
+      "fixed_step_tick_p95_ms": 0.7366499994532205
+    },
+    {
+      "bundle": "physionet_personal_101",
+      "decisions": 15,
+      "maximum_probability_difference": 2.299961443519294e-08,
+      "fixed_step_tick_p95_ms": 0.931999999920663
+    },
+    {
+      "bundle": "physionet_personal_102",
+      "decisions": 15,
+      "maximum_probability_difference": 6.17471779262857e-08,
+      "fixed_step_tick_p95_ms": 0.751749999835738
+    },
+    {
+      "bundle": "physionet_personal_103",
+      "decisions": 15,
+      "maximum_probability_difference": 6.382806572169386e-08,
+      "fixed_step_tick_p95_ms": 0.772349999351718
+    },
+    {
+      "bundle": "physionet_personal_104",
+      "decisions": 15,
+      "maximum_probability_difference": 1.7523001716313047e-08,
+      "fixed_step_tick_p95_ms": 0.7209000004877453
+    },
+    {
+      "bundle": "physionet_personal_105",
+      "decisions": 15,
+      "maximum_probability_difference": 6.404525665359984e-08,
+      "fixed_step_tick_p95_ms": 0.6438000000343891
+    },
+    {
+      "bundle": "physionet_personal_106",
+      "decisions": 15,
+      "maximum_probability_difference": 6.331665670655795e-07,
+      "fixed_step_tick_p95_ms": 0.6328500003291992
+    },
+    {
+      "bundle": "physionet_personal_107",
+      "decisions": 15,
+      "maximum_probability_difference": 7.676282398616507e-08,
+      "fixed_step_tick_p95_ms": 0.7025999993857113
+    },
+    {
+      "bundle": "physionet_personal_108",
+      "decisions": 15,
+      "maximum_probability_difference": 1.770110702459249e-08,
+      "fixed_step_tick_p95_ms": 0.9762999998201849
+    },
+    {
+      "bundle": "physionet_personal_109",
+      "decisions": 15,
+      "maximum_probability_difference": 2.7795519941253843e-08,
+      "fixed_step_tick_p95_ms": 0.9131500000876258
+    }
+  ]
+}

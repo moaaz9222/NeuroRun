@@ -1,0 +1,454 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-10-13T14:34:34.381938+00:00",
+  "E_read": false,
+  "source_T_trials": 2592,
+  "unique_completed_jobs_audited": 222,
+  "unique_job_prediction_records": 14112,
+  "checks": [
+    "Source and protocol hashes",
+    "Complete predefined round coverage without missing or duplicate jobs",
+    "Original T labels and original-trial splits",
+    "Finite normalized four-class probabilities",
+    "Independent accuracy, balanced accuracy, and macro F1",
+    "Checkpoint and normalization hashes",
+    "Shared-source fold exclusion for every participant",
+    "Adaptation checkpoint origin and fixed shared normalization",
+    "Equal-participant round rankings"
+  ],
+  "rounds": {
+    "adaptation_summary": {
+      "records": 81,
+      "ranking": [
+        {
+          "candidate": "temporal",
+          "recipe": "pooled",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 27,
+          "mean_participant_ba": 0.7854938271604939,
+          "mean_participant_f1": 0.7839848346433475,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.8333333333333334,
+            "2": 0.6041666666666666,
+            "3": 0.8819444444444443,
+            "4": 0.6597222222222222,
+            "5": 0.7847222222222222,
+            "6": 0.7222222222222223,
+            "7": 0.8472222222222222,
+            "8": 0.8611111111111112,
+            "9": 0.875
+          }
+        },
+        {
+          "candidate": "temporal",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 27,
+          "mean_participant_ba": 0.7561728395061729,
+          "mean_participant_f1": 0.7551502554396936,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.7708333333333334,
+            "2": 0.5694444444444444,
+            "3": 0.8333333333333334,
+            "4": 0.625,
+            "5": 0.7152777777777777,
+            "6": 0.6805555555555555,
+            "7": 0.8541666666666666,
+            "8": 0.875,
+            "9": 0.8819444444444443
+          }
+        },
+        {
+          "candidate": "cross",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 27,
+          "mean_participant_ba": 0.73070987654321,
+          "mean_participant_f1": 0.7267858941765696,
+          "parameters": 70484,
+          "per_participant_ba": {
+            "1": 0.7638888888888888,
+            "2": 0.6041666666666666,
+            "3": 0.7569444444444443,
+            "4": 0.5,
+            "5": 0.7152777777777778,
+            "6": 0.7291666666666666,
+            "7": 0.8194444444444443,
+            "8": 0.8055555555555557,
+            "9": 0.8819444444444443
+          }
+        }
+      ]
+    },
+    "confirmation_summary": {
+      "records": 162,
+      "ranking": [
+        {
+          "candidate": "temporal",
+          "recipe": "pooled",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 81,
+          "mean_participant_ba": 0.7942386831275718,
+          "mean_participant_f1": 0.7921019975554728,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.8310185185185186,
+            "2": 0.6250000000000001,
+            "3": 0.8842592592592592,
+            "4": 0.6574074074074074,
+            "5": 0.7777777777777777,
+            "6": 0.7569444444444443,
+            "7": 0.8680555555555555,
+            "8": 0.8564814814814815,
+            "9": 0.8912037037037036
+          }
+        },
+        {
+          "candidate": "temporal",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 81,
+          "mean_participant_ba": 0.7595164609053497,
+          "mean_participant_f1": 0.7582099948755313,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.7800925925925926,
+            "2": 0.574074074074074,
+            "3": 0.8402777777777779,
+            "4": 0.6157407407407408,
+            "5": 0.7314814814814814,
+            "6": 0.6921296296296297,
+            "7": 0.8819444444444443,
+            "8": 0.8425925925925926,
+            "9": 0.8773148148148148
+          }
+        }
+      ]
+    },
+    "pilot_summary": {
+      "records": 18,
+      "ranking": [
+        {
+          "candidate": "temporal",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.7083333333333334,
+          "mean_participant_f1": 0.7100398457134564,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.7291666666666666,
+            "2": 0.5833333333333333,
+            "3": 0.8125
+          }
+        },
+        {
+          "candidate": "cross",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6944444444444443,
+          "mean_participant_f1": 0.6906943552252477,
+          "parameters": 70484,
+          "per_participant_ba": {
+            "1": 0.7916666666666666,
+            "2": 0.47916666666666663,
+            "3": 0.8125
+          }
+        },
+        {
+          "candidate": "cnn",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6875,
+          "mean_participant_f1": 0.6830063414846025,
+          "parameters": 50376,
+          "per_participant_ba": {
+            "1": 0.7083333333333333,
+            "2": 0.5,
+            "3": 0.8541666666666666
+          }
+        },
+        {
+          "candidate": "gated",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6875,
+          "mean_participant_f1": 0.6617897461525647,
+          "parameters": 75140,
+          "per_participant_ba": {
+            "1": 0.7708333333333334,
+            "2": 0.47916666666666663,
+            "3": 0.8125
+          }
+        },
+        {
+          "candidate": "concat",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.625,
+          "mean_participant_f1": 0.6009126091582232,
+          "parameters": 65540,
+          "per_participant_ba": {
+            "1": 0.6458333333333334,
+            "2": 0.41666666666666663,
+            "3": 0.8125
+          }
+        },
+        {
+          "candidate": "spectral",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.5416666666666666,
+          "mean_participant_f1": 0.5333060541981661,
+          "parameters": 3296,
+          "per_participant_ba": {
+            "1": 0.6458333333333333,
+            "2": 0.3125,
+            "3": 0.6666666666666667
+          }
+        }
+      ]
+    },
+    "recipe_pilot_summary": {
+      "records": 15,
+      "ranking": [
+        {
+          "candidate": "temporal",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.7083333333333334,
+          "mean_participant_f1": 0.7100398457134564,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.7291666666666666,
+            "2": 0.5833333333333333,
+            "3": 0.8125
+          }
+        },
+        {
+          "candidate": "temporal",
+          "recipe": "contrastive",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6944444444444445,
+          "mean_participant_f1": 0.6965928873651985,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.75,
+            "2": 0.5416666666666667,
+            "3": 0.7916666666666666
+          }
+        },
+        {
+          "candidate": "temporal",
+          "recipe": "consistent",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6944444444444443,
+          "mean_participant_f1": 0.691934228211402,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.7291666666666666,
+            "2": 0.5625,
+            "3": 0.7916666666666666
+          }
+        },
+        {
+          "candidate": "temporal",
+          "recipe": "crops",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6944444444444443,
+          "mean_participant_f1": 0.6752373448856709,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.8541666666666666,
+            "2": 0.5416666666666666,
+            "3": 0.6875
+          }
+        },
+        {
+          "candidate": "temporal",
+          "recipe": "augmented",
+          "participants": [
+            1,
+            2,
+            3
+          ],
+          "jobs": 3,
+          "mean_participant_ba": 0.6527777777777778,
+          "mean_participant_f1": 0.6540035447644142,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.6875,
+            "2": 0.41666666666666663,
+            "3": 0.8541666666666667
+          }
+        }
+      ]
+    },
+    "screen_summary": {
+      "records": 54,
+      "ranking": [
+        {
+          "candidate": "temporal",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 27,
+          "mean_participant_ba": 0.7561728395061729,
+          "mean_participant_f1": 0.7551502554396936,
+          "parameters": 59880,
+          "per_participant_ba": {
+            "1": 0.7708333333333334,
+            "2": 0.5694444444444444,
+            "3": 0.8333333333333334,
+            "4": 0.625,
+            "5": 0.7152777777777777,
+            "6": 0.6805555555555555,
+            "7": 0.8541666666666666,
+            "8": 0.875,
+            "9": 0.8819444444444443
+          }
+        },
+        {
+          "candidate": "cross",
+          "recipe": "personal",
+          "participants": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "jobs": 27,
+          "mean_participant_ba": 0.73070987654321,
+          "mean_participant_f1": 0.7267858941765696,
+          "parameters": 70484,
+          "per_participant_ba": {
+            "1": 0.7638888888888888,
+            "2": 0.6041666666666666,
+            "3": 0.7569444444444443,
+            "4": 0.5,
+            "5": 0.7152777777777778,
+            "6": 0.7291666666666666,
+            "7": 0.8194444444444443,
+            "8": 0.8055555555555557,
+            "9": 0.8819444444444443
+          }
+        }
+      ]
+    }
+  }
+}

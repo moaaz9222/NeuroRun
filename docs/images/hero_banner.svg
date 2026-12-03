@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="250" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="1200" height="250" rx="16" fill="url(#glow)"/>
+  <circle cx="1080" cy="70" r="90" fill="none" stroke="#8B5CF6" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="1080" cy="70" r="145" fill="none" stroke="#8B5CF6" stroke-opacity="0.08" stroke-width="1"/>
+  <rect x="48" y="42" width="52" height="4" rx="2" fill="#8B5CF6"/>
+  <text x="48" y="96" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">NeuroRun — EEG Motor Imagery BCI</text>
+  <text x="48" y="138" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="500">Wavelet Filter-Bank CSP, NeuroWaveFusion & 4-Action ATCNet with Live 2D Playground</text>
+  <rect x="48" y="176" width="178" height="30" rx="15" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/><text x="137.0" y="195" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">115 Personal Models</text><rect x="238" y="176" width="194" height="30" rx="15" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/><text x="335.0" y="195" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">81.10% 4-Class ATCNet</text><rect x="444" y="176" width="170" height="30" rx="15" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/><text x="529.0" y="195" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">80.86% Binary BNCI</text><rect x="626" y="176" width="154" height="30" rx="15" fill="#111827" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/><text x="703.0" y="195" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">FastAPI + Canvas</text>
+</svg>

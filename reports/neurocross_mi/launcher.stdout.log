@@ -1,0 +1,1013 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791902713.670849     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.230830     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.230938     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.231744     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.231864     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.231915     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.858255     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.858411     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902714.858479     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791902730.434173     407 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+W0000 00:00:1791902781.645128     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.736403     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.753923     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.774510     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.888483     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.908722     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.931998     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.951727     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902781.977381     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.022117     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.028768     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.036364     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.043156     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.110800     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.116926     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.134458     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.150318     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.165777     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.175096     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.197428     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.203035     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.208406     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.215140     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.221239     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.228276     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.234442     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.239898     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.247426     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.257770     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.265094     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.275489     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902782.283580     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.729014     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.735943     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.742815     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.749624     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.756827     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.763918     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.770713     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.777723     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.837208     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.844145     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.850957     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.857942     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.865008     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.871995     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.878692     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.897060     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.904096     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.911014     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.917934     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.924400     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.928877     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.932891     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.936972     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.941313     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.945467     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.949569     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.953727     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.957607     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.961721     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.965598     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.975018     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.979436     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.983310     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.987295     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.991005     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.994938     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902784.998950     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.002969     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.007193     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.011246     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.015258     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.019148     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.023132     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.027222     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.031065     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.287584     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.292704     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.297158     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.301216     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.305612     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.337591     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.342259     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.346894     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.351353     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.355639     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.383316     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.387412     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.416578     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.421059     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.425324     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.472971     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.476952     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.481135     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.485172     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.608539     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.613056     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.617263     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.621603     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.625922     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.630322     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.634907     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.639219     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.643509     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.647985     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.652473     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.656957     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.664037     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.668335     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.672547     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.676832     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.681209     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.685424     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.689718     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.697633     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.701614     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.705552     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.709650     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.713622     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.717806     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.722213     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.726677     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.730927     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.735228     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.739701     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.743917     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.750110     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.754324     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.758448     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.762324     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.766475     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.770636     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.774802     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.820650     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.889371     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.895241     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.903654     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.912026     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.920398     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.926563     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.937315     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.947563     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.955363     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.965321     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.983488     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902785.993801     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.000362     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.005937     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.013732     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.021994     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.030389     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.038708     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.048646     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.059309     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.069910     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.076073     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.083894     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.104179     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.113431     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.123543     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.131275     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.137025     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.142714     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.151023     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.159332     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.167931     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.174324     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.184809     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791902786.195480     446 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+A09 epoch=3 loss=0.3193 train=87.5% refit seconds=12.12
+A09 epoch=4 loss=0.3104 train=88.5% refit seconds=2.27
+A09 epoch=5 loss=0.2813 train=89.2% refit seconds=2.12
+A09 epoch=6 loss=0.2834 train=91.3% refit seconds=2.26
+A09 epoch=7 loss=0.2346 train=92.7% refit seconds=2.31
+A09 epoch=8 loss=0.2948 train=88.9% refit seconds=2.35
+A09 epoch=9 loss=0.2663 train=89.9% refit seconds=2.31
+A09 epoch=10 loss=0.2264 train=92.7% refit seconds=2.57
+A09 epoch=11 loss=0.2242 train=92.7% refit seconds=2.25
+A09 epoch=12 loss=0.2199 train=90.3% refit seconds=2.29
+A09 epoch=13 loss=0.2377 train=91.3% refit seconds=2.36
+A09 epoch=14 loss=0.2333 train=91.0% refit seconds=2.14
+A09 epoch=15 loss=0.1764 train=93.4% refit seconds=2.14
+A09 epoch=16 loss=0.2075 train=94.1% refit seconds=2.13
+A09 epoch=17 loss=0.2429 train=91.7% refit seconds=2.38
+A09 epoch=18 loss=0.1909 train=92.0% refit seconds=2.24
+A09 epoch=19 loss=0.1744 train=94.8% refit seconds=2.27
+A09 epoch=20 loss=0.2031 train=92.4% refit seconds=2.27
+A09 epoch=21 loss=0.1837 train=94.1% refit seconds=2.26
+A09 epoch=22 loss=0.1734 train=95.1% refit seconds=2.31
+A09 epoch=23 loss=0.1495 train=95.8% refit seconds=2.61
+A09 epoch=24 loss=0.1745 train=94.8% refit seconds=2.64
+A09 epoch=25 loss=0.2110 train=93.4% refit seconds=2.52
+A09 epoch=26 loss=0.1590 train=95.1% refit seconds=2.67
+A09 epoch=27 loss=0.1672 train=94.8% refit seconds=2.63
+A09 epoch=28 loss=0.1594 train=94.4% refit seconds=2.40
+A09 epoch=29 loss=0.1473 train=95.1% refit seconds=2.54
+A09 epoch=30 loss=0.2182 train=89.6% refit seconds=2.67
+A09 epoch=31 loss=0.1608 train=94.8% refit seconds=2.47
+A09 epoch=32 loss=0.2000 train=92.0% refit seconds=2.26
+shared epoch=1 loss=1.9576 train=26.9% refit seconds=19.34
+shared epoch=2 loss=1.6401 train=26.6% refit seconds=15.33
+shared epoch=3 loss=1.4839 train=30.1% refit seconds=15.68
+shared epoch=4 loss=1.3543 train=35.7% refit seconds=15.10
+shared epoch=5 loss=1.2500 train=42.6% refit seconds=15.60
+shared epoch=6 loss=1.1821 train=49.5% refit seconds=14.59
+shared epoch=7 loss=1.1015 train=53.4% refit seconds=13.71
+shared epoch=8 loss=1.0440 train=55.7% refit seconds=14.08
+shared epoch=9 loss=1.0130 train=58.8% refit seconds=13.84
+shared epoch=10 loss=0.9955 train=58.7% refit seconds=14.49
+shared epoch=11 loss=0.9618 train=60.5% refit seconds=14.32
+shared epoch=12 loss=0.9721 train=60.0% refit seconds=14.71
+shared epoch=13 loss=0.9134 train=62.9% refit seconds=15.94
+shared epoch=14 loss=0.9112 train=63.3% refit seconds=15.29
+shared epoch=15 loss=0.9080 train=62.8% refit seconds=15.13
+shared epoch=16 loss=0.8815 train=65.1% refit seconds=15.33
+shared epoch=17 loss=0.8518 train=65.8% refit seconds=15.13
+shared epoch=18 loss=0.8348 train=65.3% refit seconds=14.83
+shared epoch=19 loss=0.8267 train=67.6% refit seconds=15.50
+shared epoch=20 loss=0.8008 train=68.0% refit seconds=15.39
+shared epoch=21 loss=0.8070 train=68.4% refit seconds=15.03
+shared epoch=22 loss=0.7897 train=69.0% refit seconds=14.50
+shared epoch=23 loss=0.7781 train=69.3% refit seconds=15.22
+shared epoch=24 loss=0.7575 train=70.5% refit seconds=14.67
+shared epoch=25 loss=0.7544 train=69.7% refit seconds=14.55
+shared epoch=26 loss=0.7749 train=70.3% refit seconds=15.11
+shared epoch=27 loss=0.7239 train=71.5% refit seconds=18.15
+shared epoch=28 loss=0.7192 train=72.0% refit seconds=15.60
+shared epoch=29 loss=0.7232 train=71.5% refit seconds=14.28
+shared epoch=30 loss=0.7072 train=72.9% refit seconds=14.41
+shared epoch=31 loss=0.6864 train=73.0% refit seconds=13.95
+shared epoch=32 loss=0.7094 train=73.4% refit seconds=14.59
+shared epoch=33 loss=0.6973 train=72.8% refit seconds=14.59
+shared epoch=34 loss=0.6928 train=72.8% refit seconds=17.00
+shared epoch=35 loss=0.6672 train=73.3% refit seconds=15.87
+shared epoch=36 loss=0.6976 train=72.7% refit seconds=15.18
+shared epoch=37 loss=0.6560 train=75.2% refit seconds=13.91
+shared epoch=38 loss=0.6522 train=75.1% refit seconds=14.34
+shared epoch=39 loss=0.6558 train=74.0% refit seconds=15.45
+shared epoch=40 loss=0.6634 train=75.3% refit seconds=14.24
+shared epoch=41 loss=0.6295 train=75.0% refit seconds=15.04
+shared epoch=42 loss=0.6353 train=75.9% refit seconds=14.35
+shared epoch=43 loss=0.6170 train=76.4% refit seconds=14.09
+shared epoch=44 loss=0.6008 train=77.0% refit seconds=13.93
+shared epoch=45 loss=0.6323 train=75.6% refit seconds=14.21
+shared epoch=46 loss=0.6268 train=75.7% refit seconds=13.68
+shared epoch=47 loss=0.6164 train=75.3% refit seconds=14.13
+shared epoch=48 loss=0.5974 train=77.4% refit seconds=13.92
+shared epoch=49 loss=0.6000 train=77.2% refit seconds=14.55
+shared epoch=50 loss=0.5868 train=78.2% refit seconds=14.35
+shared epoch=51 loss=0.5871 train=77.7% refit seconds=14.05
+shared epoch=52 loss=0.5821 train=77.2% refit seconds=13.89
+shared epoch=53 loss=0.6115 train=76.7% refit seconds=14.21
+shared epoch=54 loss=0.5694 train=78.5% refit seconds=14.18
+shared epoch=55 loss=0.5665 train=78.5% refit seconds=13.87
+shared epoch=56 loss=0.5738 train=79.5% refit seconds=14.90
+shared epoch=57 loss=0.5669 train=77.5% refit seconds=14.70
+shared epoch=58 loss=0.5461 train=79.2% refit seconds=14.61
+shared epoch=59 loss=0.5396 train=78.8% refit seconds=15.15
+shared epoch=60 loss=0.5384 train=79.5% refit seconds=15.35
+shared epoch=61 loss=0.5383 train=79.2% refit seconds=14.84
+shared epoch=62 loss=0.5306 train=79.4% refit seconds=13.89
+shared epoch=63 loss=0.5261 train=80.4% refit seconds=14.40
+shared epoch=64 loss=0.5348 train=80.5% refit seconds=14.15
+shared epoch=65 loss=0.5436 train=79.0% refit seconds=14.17
+shared epoch=66 loss=0.5353 train=79.9% refit seconds=14.83
+shared epoch=67 loss=0.5009 train=81.4% refit seconds=14.40
+shared epoch=68 loss=0.5024 train=81.3% refit seconds=13.86
+shared epoch=69 loss=0.5259 train=79.7% refit seconds=13.39
+shared epoch=70 loss=0.5284 train=80.7% refit seconds=13.34
+shared epoch=71 loss=0.5110 train=81.0% refit seconds=13.65
+shared epoch=72 loss=0.4977 train=81.7% refit seconds=14.81
+shared epoch=73 loss=0.5033 train=81.0% refit seconds=14.13
+shared epoch=74 loss=0.5073 train=80.7% refit seconds=13.97
+shared epoch=75 loss=0.5121 train=80.0% refit seconds=13.72
+shared epoch=76 loss=0.5024 train=81.4% refit seconds=14.59
+shared epoch=77 loss=0.4913 train=81.2% refit seconds=14.50
+shared epoch=78 loss=0.5099 train=81.1% refit seconds=13.83
+shared epoch=79 loss=0.5132 train=81.2% refit seconds=14.42
+shared epoch=80 loss=0.4861 train=80.9% refit seconds=14.62
+shared epoch=81 loss=0.4794 train=81.9% refit seconds=14.78
+shared epoch=82 loss=0.5037 train=81.4% refit seconds=13.96
+shared epoch=83 loss=0.4829 train=81.7% refit seconds=14.57
+shared epoch=84 loss=0.4893 train=81.4% refit seconds=14.08
+shared epoch=85 loss=0.4746 train=82.4% refit seconds=14.14
+shared epoch=86 loss=0.5030 train=80.9% refit seconds=14.35
+shared epoch=87 loss=0.4632 train=82.5% refit seconds=14.80
+shared epoch=88 loss=0.4824 train=81.9% refit seconds=15.14
+shared epoch=89 loss=0.4611 train=82.0% refit seconds=14.07
+shared epoch=90 loss=0.4804 train=81.7% refit seconds=13.81
+shared epoch=91 loss=0.4819 train=81.4% refit seconds=13.79
+shared epoch=92 loss=0.4665 train=81.7% refit seconds=14.12
+shared epoch=93 loss=0.4787 train=82.4% refit seconds=13.62
+shared epoch=94 loss=0.4692 train=82.0% refit seconds=14.12
+shared epoch=95 loss=0.4818 train=81.9% refit seconds=15.03
+shared epoch=96 loss=0.4591 train=82.6% refit seconds=14.49
+shared epoch=97 loss=0.4925 train=81.4% refit seconds=15.02
+A01 epoch=1 loss=0.4387 train=84.4% refit seconds=5.57
+A01 epoch=2 loss=0.4507 train=82.6% refit seconds=2.23
+A01 epoch=3 loss=0.3904 train=86.1% refit seconds=2.22
+A01 epoch=4 loss=0.4440 train=83.3% refit seconds=2.19
+A01 epoch=5 loss=0.3698 train=84.7% refit seconds=2.22
+A01 epoch=6 loss=0.3765 train=85.8% refit seconds=2.16
+A01 epoch=7 loss=0.3386 train=88.2% refit seconds=2.22
+A01 epoch=8 loss=0.3561 train=85.8% refit seconds=2.21
+A01 epoch=9 loss=0.3144 train=88.9% refit seconds=2.22
+A01 epoch=10 loss=0.2811 train=89.9% refit seconds=2.24
+A01 epoch=11 loss=0.3226 train=87.8% refit seconds=2.18
+A01 epoch=12 loss=0.3038 train=88.2% refit seconds=2.20
+A01 epoch=13 loss=0.3061 train=90.6% refit seconds=2.17
+A01 epoch=14 loss=0.2799 train=91.0% refit seconds=2.16
+A01 epoch=15 loss=0.2766 train=89.6% refit seconds=2.42
+A01 epoch=16 loss=0.2628 train=91.0% refit seconds=2.21
+A01 epoch=17 loss=0.2873 train=88.2% refit seconds=2.20
+A01 epoch=18 loss=0.2648 train=90.6% refit seconds=2.20
+A01 epoch=19 loss=0.2858 train=89.2% refit seconds=2.16
+A01 epoch=20 loss=0.2190 train=92.4% refit seconds=2.24
+A01 epoch=21 loss=0.2222 train=92.7% refit seconds=2.12
+A01 epoch=22 loss=0.2825 train=90.3% refit seconds=2.17
+A01 epoch=23 loss=0.2840 train=90.6% refit seconds=2.17
+A01 epoch=24 loss=0.2388 train=91.0% refit seconds=2.15
+A01 epoch=25 loss=0.1943 train=93.4% refit seconds=2.13
+A01 epoch=26 loss=0.2592 train=90.3% refit seconds=2.18
+A01 epoch=27 loss=0.2489 train=90.3% refit seconds=2.14
+A01 epoch=28 loss=0.2416 train=91.3% refit seconds=2.20
+A01 epoch=29 loss=0.3031 train=90.3% refit seconds=2.30
+A01 epoch=30 loss=0.2325 train=92.0% refit seconds=2.29
+A01 epoch=31 loss=0.2179 train=93.1% refit seconds=2.29
+A01 epoch=32 loss=0.2126 train=91.7% refit seconds=2.28
+A01 epoch=33 loss=0.2583 train=89.9% refit seconds=2.34
+A01 epoch=34 loss=0.2565 train=90.6% refit seconds=2.24
+A02 epoch=1 loss=0.9378 train=66.7% refit seconds=5.60
+A02 epoch=2 loss=0.8572 train=66.0% refit seconds=2.23
+A02 epoch=3 loss=0.7789 train=71.5% refit seconds=2.34
+A02 epoch=4 loss=0.7527 train=69.8% refit seconds=2.34
+A02 epoch=5 loss=0.7507 train=71.2% refit seconds=2.36
+A02 epoch=6 loss=0.7140 train=71.9% refit seconds=2.33
+A02 epoch=7 loss=0.7353 train=73.6% refit seconds=2.17
+A02 epoch=8 loss=0.6848 train=74.0% refit seconds=2.21
+A02 epoch=9 loss=0.6999 train=70.8% refit seconds=2.17
+A02 epoch=10 loss=0.7619 train=72.9% refit seconds=2.31
+A02 epoch=11 loss=0.7000 train=71.5% refit seconds=2.16
+A02 epoch=12 loss=0.6604 train=73.6% refit seconds=2.15
+A02 epoch=13 loss=0.6769 train=78.5% refit seconds=2.19
+A02 epoch=14 loss=0.6597 train=76.4% refit seconds=2.14
+A02 epoch=15 loss=0.6759 train=72.2% refit seconds=2.21
+A02 epoch=16 loss=0.6412 train=75.3% refit seconds=2.25
+A02 epoch=17 loss=0.6568 train=76.0% refit seconds=2.17
+A03 epoch=1 loss=0.2733 train=89.2% refit seconds=4.98
+A03 epoch=2 loss=0.3348 train=88.5% refit seconds=2.17
+A03 epoch=3 loss=0.2431 train=92.7% refit seconds=2.14
+A03 epoch=4 loss=0.2862 train=89.9% refit seconds=2.37
+A03 epoch=5 loss=0.2238 train=92.0% refit seconds=2.36
+A03 epoch=6 loss=0.2284 train=91.7% refit seconds=2.34
+A03 epoch=7 loss=0.2199 train=93.1% refit seconds=2.34
+A03 epoch=8 loss=0.2184 train=93.4% refit seconds=2.16
+A03 epoch=9 loss=0.2236 train=92.0% refit seconds=2.19
+A03 epoch=10 loss=0.1804 train=94.4% refit seconds=2.16
+A03 epoch=11 loss=0.1826 train=93.8% refit seconds=2.19
+A03 epoch=12 loss=0.1828 train=93.4% refit seconds=2.17
+A03 epoch=13 loss=0.1458 train=95.1% refit seconds=2.19
+A03 epoch=14 loss=0.1899 train=94.1% refit seconds=2.20
+A03 epoch=15 loss=0.2190 train=92.0% refit seconds=2.25
+A03 epoch=16 loss=0.1966 train=93.1% refit seconds=2.18
+A03 epoch=17 loss=0.1905 train=94.1% refit seconds=2.20
+A03 epoch=18 loss=0.1488 train=95.8% refit seconds=2.33
+A03 epoch=19 loss=0.1493 train=94.4% refit seconds=2.14
+A03 epoch=20 loss=0.1949 train=93.1% refit seconds=2.22
+A03 epoch=21 loss=0.1498 train=95.8% refit seconds=2.41
+A03 epoch=22 loss=0.1744 train=92.7% refit seconds=2.39
+A03 epoch=23 loss=0.1385 train=97.2% refit seconds=2.37
+A03 epoch=24 loss=0.1686 train=94.4% refit seconds=2.33
+A03 epoch=25 loss=0.1178 train=96.2% refit seconds=3.48
+A03 epoch=26 loss=0.1668 train=93.8% refit seconds=2.32
+A03 epoch=27 loss=0.1541 train=95.8% refit seconds=2.50
+A03 epoch=28 loss=0.1573 train=96.5% refit seconds=2.34
+A03 epoch=29 loss=0.1780 train=94.1% refit seconds=2.25
+A03 epoch=30 loss=0.2132 train=92.7% refit seconds=2.33
+A03 epoch=31 loss=0.1585 train=94.1% refit seconds=2.36
+A04 epoch=1 loss=0.7641 train=71.9% refit seconds=5.77
+A04 epoch=2 loss=0.7548 train=70.8% refit seconds=2.26
+A04 epoch=3 loss=0.6921 train=71.9% refit seconds=2.19
+A04 epoch=4 loss=0.6669 train=75.0% refit seconds=2.15
+A04 epoch=5 loss=0.6379 train=77.1% refit seconds=2.19
+A04 epoch=6 loss=0.6274 train=74.7% refit seconds=2.18
+A04 epoch=7 loss=0.7007 train=73.6% refit seconds=2.32
+A04 epoch=8 loss=0.5896 train=78.8% refit seconds=2.27
+A04 epoch=9 loss=0.6666 train=75.7% refit seconds=2.35
+A04 epoch=10 loss=0.5563 train=78.5% refit seconds=2.48
+A04 epoch=11 loss=0.5699 train=75.7% refit seconds=2.14
+A04 epoch=12 loss=0.6567 train=76.0% refit seconds=2.16
+A04 epoch=13 loss=0.5916 train=79.9% refit seconds=2.16
+A04 epoch=14 loss=0.5925 train=77.1% refit seconds=2.25
+A04 epoch=15 loss=0.5712 train=78.8% refit seconds=2.22
+A04 epoch=16 loss=0.5746 train=78.1% refit seconds=2.23
+A05 epoch=1 loss=0.7501 train=75.0% refit seconds=5.44
+A05 epoch=2 loss=0.6983 train=75.7% refit seconds=2.19
+A05 epoch=3 loss=0.6738 train=76.7% refit seconds=2.19
+A05 epoch=4 loss=0.5905 train=78.5% refit seconds=2.26
+A05 epoch=5 loss=0.5470 train=80.2% refit seconds=2.25
+A05 epoch=6 loss=0.5054 train=80.9% refit seconds=2.30
+A05 epoch=7 loss=0.5112 train=81.6% refit seconds=2.22
+A05 epoch=8 loss=0.4729 train=84.4% refit seconds=2.18
+A05 epoch=9 loss=0.4693 train=81.9% refit seconds=2.16
+A05 epoch=10 loss=0.4429 train=83.7% refit seconds=2.26
+A05 epoch=11 loss=0.4707 train=83.3% refit seconds=2.19
+A05 epoch=12 loss=0.4522 train=84.4% refit seconds=2.20
+A05 epoch=13 loss=0.4347 train=84.4% refit seconds=2.30
+A05 epoch=14 loss=0.4193 train=86.5% refit seconds=2.28
+A05 epoch=15 loss=0.4445 train=85.4% refit seconds=2.37
+A05 epoch=16 loss=0.4512 train=81.9% refit seconds=2.80
+A05 epoch=17 loss=0.3831 train=88.2% refit seconds=2.93
+A05 epoch=18 loss=0.4045 train=85.4% refit seconds=3.01
+A05 epoch=19 loss=0.4188 train=86.1% refit seconds=2.65
+A05 epoch=20 loss=0.3722 train=87.8% refit seconds=2.50
+A05 epoch=21 loss=0.4038 train=86.5% refit seconds=2.34
+A05 epoch=22 loss=0.4027 train=84.7% refit seconds=2.35
+A05 epoch=23 loss=0.4017 train=86.8% refit seconds=2.33
+A05 epoch=24 loss=0.3920 train=86.5% refit seconds=2.78
+A05 epoch=25 loss=0.3676 train=85.8% refit seconds=2.43
+A05 epoch=26 loss=0.4012 train=87.8% refit seconds=2.32
+A06 epoch=1 loss=0.6573 train=76.4% refit seconds=6.14
+A06 epoch=2 loss=0.6237 train=77.8% refit seconds=2.37
+A06 epoch=3 loss=0.5982 train=78.5% refit seconds=2.39
+A06 epoch=4 loss=0.5343 train=79.5% refit seconds=2.42
+A06 epoch=5 loss=0.5239 train=79.5% refit seconds=2.41
+A06 epoch=6 loss=0.5358 train=80.6% refit seconds=2.78
+A06 epoch=7 loss=0.5264 train=80.9% refit seconds=2.67
+A06 epoch=8 loss=0.4541 train=81.6% refit seconds=2.84
+A06 epoch=9 loss=0.3886 train=85.1% refit seconds=2.44
+A06 epoch=10 loss=0.4365 train=84.4% refit seconds=2.41
+A06 epoch=11 loss=0.4396 train=84.0% refit seconds=2.31
+A06 epoch=12 loss=0.4417 train=82.3% refit seconds=2.26
+A06 epoch=13 loss=0.4171 train=84.0% refit seconds=2.14
+A06 epoch=14 loss=0.4092 train=85.1% refit seconds=2.20
+A06 epoch=15 loss=0.4652 train=82.6% refit seconds=2.37
+A06 epoch=16 loss=0.4503 train=81.9% refit seconds=2.67
+A06 epoch=17 loss=0.3972 train=85.4% refit seconds=2.18
+A06 epoch=18 loss=0.4071 train=83.3% refit seconds=2.21
+A06 epoch=19 loss=0.4004 train=85.1% refit seconds=2.19
+A06 epoch=20 loss=0.3935 train=81.9% refit seconds=2.18
+A06 epoch=21 loss=0.4241 train=84.0% refit seconds=2.19
+A06 epoch=22 loss=0.4707 train=80.6% refit seconds=2.23
+A06 epoch=23 loss=0.3940 train=84.0% refit seconds=2.31
+A06 epoch=24 loss=0.4102 train=85.8% refit seconds=2.21
+A07 epoch=1 loss=0.4773 train=83.3% refit seconds=5.04
+A07 epoch=2 loss=0.4031 train=84.7% refit seconds=2.18
+A07 epoch=3 loss=0.3773 train=87.2% refit seconds=2.32
+A07 epoch=4 loss=0.3537 train=86.8% refit seconds=2.27
+A07 epoch=5 loss=0.3341 train=87.8% refit seconds=2.12
+A07 epoch=6 loss=0.3480 train=87.5% refit seconds=2.34
+A07 epoch=7 loss=0.3202 train=87.8% refit seconds=2.31
+A07 epoch=8 loss=0.2620 train=89.6% refit seconds=2.45
+A07 epoch=9 loss=0.3068 train=88.5% refit seconds=2.29
+A07 epoch=10 loss=0.2836 train=89.9% refit seconds=2.34
+A07 epoch=11 loss=0.3343 train=88.2% refit seconds=2.31
+A07 epoch=12 loss=0.3121 train=88.9% refit seconds=2.39
+A07 epoch=13 loss=0.2756 train=89.9% refit seconds=2.33
+A07 epoch=14 loss=0.2285 train=91.3% refit seconds=2.48
+A07 epoch=15 loss=0.3032 train=90.3% refit seconds=2.47
+A07 epoch=16 loss=0.2667 train=88.9% refit seconds=2.37
+A07 epoch=17 loss=0.2270 train=92.7% refit seconds=2.55
+A07 epoch=18 loss=0.2353 train=89.9% refit seconds=2.41
+A07 epoch=19 loss=0.2331 train=91.3% refit seconds=2.54
+A07 epoch=20 loss=0.2461 train=91.3% refit seconds=2.28
+A07 epoch=21 loss=0.2375 train=91.0% refit seconds=2.23
+A07 epoch=22 loss=0.2207 train=92.4% refit seconds=2.15
+A07 epoch=23 loss=0.2169 train=92.7% refit seconds=2.36
+A07 epoch=24 loss=0.2408 train=91.7% refit seconds=2.33
+A07 epoch=25 loss=0.2088 train=92.7% refit seconds=2.37
+A07 epoch=26 loss=0.2381 train=93.4% refit seconds=2.48
+A07 epoch=27 loss=0.2171 train=94.1% refit seconds=2.16
+A07 epoch=28 loss=0.2276 train=90.3% refit seconds=2.39
+A07 epoch=29 loss=0.2375 train=91.7% refit seconds=2.37
+A07 epoch=30 loss=0.2028 train=92.7% refit seconds=2.24
+A08 epoch=1 loss=0.3446 train=88.2% refit seconds=5.14
+A08 epoch=2 loss=0.3451 train=89.6% refit seconds=2.27
+A08 epoch=3 loss=0.2780 train=88.5% refit seconds=2.19
+A08 epoch=4 loss=0.2352 train=91.0% refit seconds=2.24
+A08 epoch=5 loss=0.2757 train=90.6% refit seconds=2.31
+A08 epoch=6 loss=0.2251 train=92.7% refit seconds=2.28
+A08 epoch=7 loss=0.2425 train=88.9% refit seconds=2.13
+A08 epoch=8 loss=0.2256 train=89.9% refit seconds=2.11
+A08 epoch=9 loss=0.2091 train=92.7% refit seconds=2.25
+A08 epoch=10 loss=0.2037 train=94.8% refit seconds=2.48
+A08 epoch=11 loss=0.1948 train=94.1% refit seconds=2.40
+A08 epoch=12 loss=0.1751 train=93.4% refit seconds=2.11
+A08 epoch=13 loss=0.1994 train=93.4% refit seconds=2.12
+A08 epoch=14 loss=0.1636 train=96.2% refit seconds=2.28
+A08 epoch=15 loss=0.2131 train=93.4% refit seconds=2.28
+A08 epoch=16 loss=0.1562 train=96.5% refit seconds=2.29
+A08 epoch=17 loss=0.1863 train=94.1% refit seconds=2.36
+A08 epoch=18 loss=0.1926 train=92.4% refit seconds=2.15
+A08 epoch=19 loss=0.1721 train=93.8% refit seconds=2.17
+A08 epoch=20 loss=0.1704 train=94.8% refit seconds=2.30
+A08 epoch=21 loss=0.1533 train=96.9% refit seconds=2.30
+A08 epoch=22 loss=0.1892 train=94.1% refit seconds=2.29
+A08 epoch=23 loss=0.1923 train=92.7% refit seconds=2.30
+A08 epoch=24 loss=0.1932 train=93.1% refit seconds=2.31
+A08 epoch=25 loss=0.1759 train=92.7% refit seconds=2.25
+A08 epoch=26 loss=0.1563 train=94.8% refit seconds=2.27
+A08 epoch=27 loss=0.1865 train=93.1% refit seconds=2.25
+A09 epoch=1 loss=0.4781 train=82.3% refit seconds=5.51
+A09 epoch=2 loss=0.4189 train=85.8% refit seconds=2.22
+A09 epoch=3 loss=0.4002 train=84.0% refit seconds=2.27
+A09 epoch=4 loss=0.3117 train=88.5% refit seconds=2.26
+A09 epoch=5 loss=0.3766 train=84.0% refit seconds=2.28
+A09 epoch=6 loss=0.2864 train=89.2% refit seconds=2.17
+A09 epoch=7 loss=0.2874 train=87.2% refit seconds=2.17
+A09 epoch=8 loss=0.2544 train=92.0% refit seconds=2.14
+A09 epoch=9 loss=0.2545 train=93.1% refit seconds=2.15
+A09 epoch=10 loss=0.2010 train=93.1% refit seconds=2.16
+A09 epoch=11 loss=0.1875 train=94.1% refit seconds=2.11
+A09 epoch=12 loss=0.2842 train=90.3% refit seconds=2.27
+A09 epoch=13 loss=0.2387 train=91.7% refit seconds=2.10
+A09 epoch=14 loss=0.2253 train=89.9% refit seconds=2.17
+A09 epoch=15 loss=0.1974 train=93.1% refit seconds=2.20
+A09 epoch=16 loss=0.1555 train=95.1% refit seconds=2.14
+A09 epoch=17 loss=0.2197 train=92.0% refit seconds=2.16
+A09 epoch=18 loss=0.1535 train=95.1% refit seconds=2.21
+A09 epoch=19 loss=0.1986 train=93.8% refit seconds=2.16
+A09 epoch=20 loss=0.1965 train=94.8% refit seconds=2.11
+A09 epoch=21 loss=0.2068 train=93.4% refit seconds=2.20
+A09 epoch=22 loss=0.1676 train=94.4% refit seconds=2.17
+A09 epoch=23 loss=0.1600 train=94.4% refit seconds=2.17
+A09 epoch=24 loss=0.2159 train=93.4% refit seconds=2.48
+A09 epoch=25 loss=0.1841 train=94.1% refit seconds=2.40
+A09 epoch=26 loss=0.1835 train=92.4% refit seconds=2.46
+A09 epoch=27 loss=0.1666 train=94.4% refit seconds=2.37
+A09 epoch=28 loss=0.1740 train=93.4% refit seconds=2.38
+A09 epoch=29 loss=0.1799 train=94.1% refit seconds=2.35
+A09 epoch=30 loss=0.1684 train=92.7% refit seconds=2.23
+A09 epoch=31 loss=0.1886 train=92.7% refit seconds=2.20
+A09 epoch=32 loss=0.1697 train=94.8% refit seconds=2.15
+shared epoch=1 loss=2.0969 train=25.2% refit seconds=20.19
+shared epoch=2 loss=1.7079 train=26.0% refit seconds=14.40
+shared epoch=3 loss=1.4833 train=30.2% refit seconds=13.83
+shared epoch=4 loss=1.3574 train=34.8% refit seconds=14.06
+shared epoch=5 loss=1.2747 train=40.3% refit seconds=14.53
+shared epoch=6 loss=1.1791 train=47.6% refit seconds=13.52
+shared epoch=7 loss=1.1244 train=49.9% refit seconds=14.42
+shared epoch=8 loss=1.0987 train=53.5% refit seconds=15.05
+shared epoch=9 loss=1.0302 train=58.0% refit seconds=14.46
+shared epoch=10 loss=0.9961 train=57.9% refit seconds=13.76
+shared epoch=11 loss=0.9570 train=62.3% refit seconds=13.67
+shared epoch=12 loss=0.9298 train=63.2% refit seconds=13.85
+shared epoch=13 loss=0.9098 train=63.0% refit seconds=14.20
+shared epoch=14 loss=0.8931 train=63.8% refit seconds=14.95
+shared epoch=15 loss=0.8617 train=65.5% refit seconds=14.64
+shared epoch=16 loss=0.8590 train=65.9% refit seconds=14.41
+shared epoch=17 loss=0.8237 train=67.1% refit seconds=13.85
+shared epoch=18 loss=0.8059 train=68.6% refit seconds=15.11
+shared epoch=19 loss=0.8160 train=68.3% refit seconds=13.90
+shared epoch=20 loss=0.7921 train=68.4% refit seconds=13.92
+shared epoch=21 loss=0.7822 train=69.8% refit seconds=13.81
+shared epoch=22 loss=0.7693 train=69.6% refit seconds=14.36
+shared epoch=23 loss=0.7702 train=70.7% refit seconds=14.86
+shared epoch=24 loss=0.7536 train=70.5% refit seconds=14.43
+shared epoch=25 loss=0.7372 train=71.1% refit seconds=14.31
+shared epoch=26 loss=0.7333 train=71.8% refit seconds=14.08
+shared epoch=27 loss=0.7241 train=71.5% refit seconds=14.64
+shared epoch=28 loss=0.6999 train=72.3% refit seconds=14.61
+shared epoch=29 loss=0.6836 train=73.2% refit seconds=14.16
+shared epoch=30 loss=0.7018 train=72.3% refit seconds=14.92
+shared epoch=31 loss=0.6952 train=73.2% refit seconds=14.98
+shared epoch=32 loss=0.6856 train=74.0% refit seconds=14.65
+shared epoch=33 loss=0.6669 train=73.9% refit seconds=13.69
+shared epoch=34 loss=0.6713 train=74.1% refit seconds=13.78
+shared epoch=35 loss=0.6575 train=74.9% refit seconds=13.97
+shared epoch=36 loss=0.6617 train=75.1% refit seconds=14.34
+shared epoch=37 loss=0.6582 train=74.1% refit seconds=14.24
+shared epoch=38 loss=0.6491 train=74.6% refit seconds=16.66
+shared epoch=39 loss=0.6503 train=73.3% refit seconds=15.14
+shared epoch=40 loss=0.6246 train=75.7% refit seconds=14.50
+shared epoch=41 loss=0.6351 train=76.2% refit seconds=14.54
+shared epoch=42 loss=0.6187 train=75.9% refit seconds=14.66
+shared epoch=43 loss=0.5933 train=77.2% refit seconds=14.64
+shared epoch=44 loss=0.6070 train=76.9% refit seconds=14.34
+shared epoch=45 loss=0.6083 train=76.9% refit seconds=15.73
+shared epoch=46 loss=0.5927 train=77.5% refit seconds=15.52
+shared epoch=47 loss=0.5956 train=78.0% refit seconds=14.85
+shared epoch=48 loss=0.5915 train=76.6% refit seconds=15.28
+shared epoch=49 loss=0.5755 train=78.2% refit seconds=14.59
+shared epoch=50 loss=0.5736 train=77.9% refit seconds=14.09
+shared epoch=51 loss=0.5598 train=78.9% refit seconds=14.36
+shared epoch=52 loss=0.5735 train=77.7% refit seconds=14.11
+shared epoch=53 loss=0.5709 train=78.5% refit seconds=15.50
+shared epoch=54 loss=0.5694 train=77.7% refit seconds=14.53
+shared epoch=55 loss=0.5740 train=78.0% refit seconds=15.27
+shared epoch=56 loss=0.5582 train=78.4% refit seconds=14.94
+shared epoch=57 loss=0.5512 train=79.2% refit seconds=14.17
+shared epoch=58 loss=0.5528 train=79.2% refit seconds=14.26
+shared epoch=59 loss=0.5406 train=80.3% refit seconds=15.13
+shared epoch=60 loss=0.5290 train=79.4% refit seconds=15.56
+shared epoch=61 loss=0.5389 train=79.8% refit seconds=15.27
+shared epoch=62 loss=0.5339 train=80.2% refit seconds=15.08
+shared epoch=63 loss=0.5192 train=79.4% refit seconds=14.16
+shared epoch=64 loss=0.5114 train=80.6% refit seconds=14.25
+shared epoch=65 loss=0.5346 train=80.9% refit seconds=13.59
+shared epoch=66 loss=0.5274 train=79.3% refit seconds=14.08
+shared epoch=67 loss=0.5078 train=81.1% refit seconds=13.98
+shared epoch=68 loss=0.5267 train=80.2% refit seconds=14.96
+shared epoch=69 loss=0.4932 train=81.2% refit seconds=15.92
+shared epoch=70 loss=0.4965 train=81.5% refit seconds=13.80
+shared epoch=71 loss=0.5054 train=81.3% refit seconds=14.22
+shared epoch=72 loss=0.4819 train=82.0% refit seconds=14.28
+shared epoch=73 loss=0.5030 train=80.6% refit seconds=14.27
+shared epoch=74 loss=0.4991 train=80.2% refit seconds=13.65
+shared epoch=75 loss=0.4918 train=82.3% refit seconds=14.79
+shared epoch=76 loss=0.4838 train=82.2% refit seconds=15.16
+shared epoch=77 loss=0.4714 train=82.0% refit seconds=14.77
+shared epoch=78 loss=0.4925 train=81.2% refit seconds=13.91
+shared epoch=79 loss=0.4896 train=81.8% refit seconds=14.58
+shared epoch=80 loss=0.4790 train=81.9% refit seconds=14.40
+shared epoch=81 loss=0.5021 train=80.4% refit seconds=14.03
+shared epoch=82 loss=0.4959 train=80.9% refit seconds=13.95
+shared epoch=83 loss=0.4762 train=82.5% refit seconds=14.75
+shared epoch=84 loss=0.4641 train=82.7% refit seconds=15.18
+shared epoch=85 loss=0.4811 train=81.4% refit seconds=14.08
+shared epoch=86 loss=0.4695 train=82.1% refit seconds=13.99
+shared epoch=87 loss=0.4830 train=82.3% refit seconds=14.20
+shared epoch=88 loss=0.4849 train=81.8% refit seconds=14.48
+shared epoch=89 loss=0.4802 train=82.4% refit seconds=15.57
+shared epoch=90 loss=0.4831 train=82.4% refit seconds=15.46
+shared epoch=91 loss=0.4688 train=82.7% refit seconds=15.52
+shared epoch=92 loss=0.4695 train=83.3% refit seconds=14.21
+shared epoch=93 loss=0.4791 train=81.8% refit seconds=14.17
+shared epoch=94 loss=0.4629 train=83.2% refit seconds=14.54
+shared epoch=95 loss=0.4782 train=81.6% refit seconds=14.18
+shared epoch=96 loss=0.4876 train=81.8% refit seconds=14.88
+shared epoch=97 loss=0.4642 train=82.6% refit seconds=14.11
+A01 epoch=1 loss=0.5006 train=81.9% refit seconds=6.72
+A01 epoch=2 loss=0.4134 train=80.9% refit seconds=2.25
+A01 epoch=3 loss=0.4057 train=85.8% refit seconds=2.26
+A01 epoch=4 loss=0.3668 train=87.8% refit seconds=2.35
+A01 epoch=5 loss=0.3639 train=87.5% refit seconds=2.38
+A01 epoch=6 loss=0.3422 train=86.1% refit seconds=2.30
+A01 epoch=7 loss=0.2850 train=88.5% refit seconds=2.24
+A01 epoch=8 loss=0.2763 train=92.4% refit seconds=2.38
+A01 epoch=9 loss=0.3173 train=88.9% refit seconds=2.72
+A01 epoch=10 loss=0.3125 train=89.6% refit seconds=2.67
+A01 epoch=11 loss=0.2687 train=89.9% refit seconds=2.61
+A01 epoch=12 loss=0.2736 train=86.8% refit seconds=2.58
+A01 epoch=13 loss=0.2887 train=88.5% refit seconds=2.37
+A01 epoch=14 loss=0.2766 train=91.0% refit seconds=2.32
+A01 epoch=15 loss=0.2568 train=90.6% refit seconds=2.39
+A01 epoch=16 loss=0.2349 train=90.6% refit seconds=2.14
+A01 epoch=17 loss=0.3051 train=88.5% refit seconds=2.29
+A01 epoch=18 loss=0.2617 train=91.0% refit seconds=2.33
+A01 epoch=19 loss=0.2372 train=90.6% refit seconds=2.24
+A01 epoch=20 loss=0.2734 train=89.2% refit seconds=2.23
+A01 epoch=21 loss=0.2323 train=91.7% refit seconds=2.17
+A01 epoch=22 loss=0.2095 train=93.4% refit seconds=2.22
+A01 epoch=23 loss=0.2588 train=91.0% refit seconds=2.21
+A01 epoch=24 loss=0.2297 train=92.7% refit seconds=2.31
+A01 epoch=25 loss=0.2089 train=92.0% refit seconds=2.33
+A01 epoch=26 loss=0.2440 train=90.3% refit seconds=2.28
+A01 epoch=27 loss=0.1973 train=93.8% refit seconds=2.21
+A01 epoch=28 loss=0.2135 train=91.7% refit seconds=2.24
+A01 epoch=29 loss=0.2261 train=91.3% refit seconds=2.70
+A01 epoch=30 loss=0.2445 train=91.0% refit seconds=2.42
+A01 epoch=31 loss=0.2249 train=92.0% refit seconds=2.19
+A01 epoch=32 loss=0.2004 train=93.1% refit seconds=2.30
+A01 epoch=33 loss=0.2449 train=91.7% refit seconds=2.12
+A01 epoch=34 loss=0.2129 train=92.7% refit seconds=2.13
+A02 epoch=1 loss=0.8732 train=68.4% refit seconds=4.99
+A02 epoch=2 loss=0.8611 train=68.8% refit seconds=2.21
+A02 epoch=3 loss=0.7596 train=72.9% refit seconds=2.31
+A02 epoch=4 loss=0.8207 train=71.2% refit seconds=2.58
+A02 epoch=5 loss=0.7311 train=71.2% refit seconds=2.40
+A02 epoch=6 loss=0.7908 train=68.1% refit seconds=2.29
+A02 epoch=7 loss=0.7696 train=71.5% refit seconds=2.21
+A02 epoch=8 loss=0.7185 train=75.3% refit seconds=2.36
+A02 epoch=9 loss=0.6500 train=77.1% refit seconds=2.31
+A02 epoch=10 loss=0.7614 train=72.2% refit seconds=2.49
+A02 epoch=11 loss=0.6858 train=73.6% refit seconds=2.27
+A02 epoch=12 loss=0.7379 train=74.7% refit seconds=2.56
+A02 epoch=13 loss=0.6320 train=75.0% refit seconds=2.35
+A02 epoch=14 loss=0.6447 train=74.7% refit seconds=2.29
+A02 epoch=15 loss=0.6789 train=73.3% refit seconds=2.50
+A02 epoch=16 loss=0.7601 train=70.8% refit seconds=2.39
+A02 epoch=17 loss=0.6820 train=74.0% refit seconds=2.62
+A03 epoch=1 loss=0.3177 train=87.5% refit seconds=5.41
+A03 epoch=2 loss=0.2605 train=90.6% refit seconds=2.24
+A03 epoch=3 loss=0.2692 train=91.3% refit seconds=2.23
+A03 epoch=4 loss=0.2553 train=91.7% refit seconds=2.10
+A03 epoch=5 loss=0.2006 train=91.7% refit seconds=2.09
+A03 epoch=6 loss=0.2075 train=92.7% refit seconds=2.13
+A03 epoch=7 loss=0.2021 train=93.1% refit seconds=2.11
+A03 epoch=8 loss=0.2016 train=93.4% refit seconds=2.30
+A03 epoch=9 loss=0.1990 train=93.4% refit seconds=2.31
+A03 epoch=10 loss=0.1889 train=93.8% refit seconds=2.28
+A03 epoch=11 loss=0.2150 train=92.0% refit seconds=2.41
+A03 epoch=12 loss=0.1609 train=94.8% refit seconds=2.18
+A03 epoch=13 loss=0.1430 train=95.1% refit seconds=2.15
+A03 epoch=14 loss=0.1556 train=94.8% refit seconds=2.16
+A03 epoch=15 loss=0.1749 train=94.1% refit seconds=2.16
+A03 epoch=16 loss=0.1402 train=95.5% refit seconds=2.32
+A03 epoch=17 loss=0.1593 train=94.8% refit seconds=2.28
+A03 epoch=18 loss=0.1235 train=96.9% refit seconds=2.36
+A03 epoch=19 loss=0.1611 train=95.1% refit seconds=2.28
+A03 epoch=20 loss=0.1524 train=94.8% refit seconds=2.12
+A03 epoch=21 loss=0.1440 train=94.8% refit seconds=2.10
+A03 epoch=22 loss=0.1616 train=94.4% refit seconds=2.09
+A03 epoch=23 loss=0.1366 train=95.8% refit seconds=2.26
+A03 epoch=24 loss=0.1435 train=94.4% refit seconds=2.29
+A03 epoch=25 loss=0.1395 train=96.2% refit seconds=2.29
+A03 epoch=26 loss=0.1206 train=95.8% refit seconds=2.27
+A03 epoch=27 loss=0.1066 train=97.9% refit seconds=2.10
+A03 epoch=28 loss=0.1492 train=94.4% refit seconds=2.14
+A03 epoch=29 loss=0.1698 train=94.4% refit seconds=2.10
+A03 epoch=30 loss=0.1350 train=96.2% refit seconds=2.26
+A03 epoch=31 loss=0.1534 train=95.1% refit seconds=2.30
+A04 epoch=1 loss=0.6500 train=77.1% refit seconds=4.94
+A04 epoch=2 loss=0.6049 train=77.1% refit seconds=2.15
+A04 epoch=3 loss=0.6085 train=78.1% refit seconds=2.28
+A04 epoch=4 loss=0.5995 train=77.1% refit seconds=2.40
+A04 epoch=5 loss=0.5766 train=76.7% refit seconds=2.53
+A04 epoch=6 loss=0.5762 train=77.1% refit seconds=2.41
+A04 epoch=7 loss=0.5668 train=78.1% refit seconds=2.24
+A04 epoch=8 loss=0.5859 train=78.8% refit seconds=2.23
+A04 epoch=9 loss=0.5489 train=79.5% refit seconds=2.36
+A04 epoch=10 loss=0.5279 train=80.6% refit seconds=2.40
+A04 epoch=11 loss=0.5311 train=78.5% refit seconds=2.22
+A04 epoch=12 loss=0.5234 train=82.3% refit seconds=2.26
+A04 epoch=13 loss=0.6253 train=76.7% refit seconds=2.30
+A04 epoch=14 loss=0.5373 train=77.4% refit seconds=2.32
+A04 epoch=15 loss=0.5727 train=77.4% refit seconds=2.26
+A04 epoch=16 loss=0.6373 train=75.7% refit seconds=2.24
+A05 epoch=1 loss=0.7603 train=70.8% refit seconds=5.38
+A05 epoch=2 loss=0.8653 train=72.6% refit seconds=2.15
+A05 epoch=3 loss=0.7667 train=75.3% refit seconds=2.15
+A05 epoch=4 loss=0.6828 train=76.7% refit seconds=2.19
+A05 epoch=5 loss=0.6464 train=77.4% refit seconds=2.22
+A05 epoch=6 loss=0.5678 train=76.7% refit seconds=2.16
+A05 epoch=7 loss=0.5660 train=81.6% refit seconds=2.18
+A05 epoch=8 loss=0.5316 train=79.5% refit seconds=2.23
+A05 epoch=9 loss=0.5121 train=80.2% refit seconds=2.20
+A05 epoch=10 loss=0.5366 train=80.6% refit seconds=2.18
+A05 epoch=11 loss=0.4639 train=81.9% refit seconds=2.21
+A05 epoch=12 loss=0.4556 train=83.0% refit seconds=2.20
+A05 epoch=13 loss=0.5024 train=81.2% refit seconds=2.52
+A05 epoch=14 loss=0.5029 train=81.9% refit seconds=2.64
+A05 epoch=15 loss=0.5113 train=79.9% refit seconds=2.71
+A05 epoch=16 loss=0.4822 train=84.7% refit seconds=2.16
+A05 epoch=17 loss=0.4843 train=84.4% refit seconds=2.30
+A05 epoch=18 loss=0.4157 train=85.1% refit seconds=2.15
+A05 epoch=19 loss=0.4789 train=84.7% refit seconds=2.17
+A05 epoch=20 loss=0.4752 train=82.6% refit seconds=2.13
+A05 epoch=21 loss=0.4638 train=81.6% refit seconds=2.17
+A05 epoch=22 loss=0.4693 train=80.6% refit seconds=2.25
+A05 epoch=23 loss=0.4469 train=83.7% refit seconds=2.35
+A05 epoch=24 loss=0.4157 train=84.0% refit seconds=2.14
+A05 epoch=25 loss=0.4749 train=81.6% refit seconds=2.16
+A05 epoch=26 loss=0.4600 train=84.4% refit seconds=2.23
+A06 epoch=1 loss=0.6280 train=75.7% refit seconds=7.21
+A06 epoch=2 loss=0.5965 train=77.4% refit seconds=2.62
+A06 epoch=3 loss=0.6052 train=77.4% refit seconds=2.50
+A06 epoch=4 loss=0.5082 train=80.9% refit seconds=2.76
+A06 epoch=5 loss=0.4506 train=83.0% refit seconds=2.81
+A06 epoch=6 loss=0.4189 train=84.4% refit seconds=2.76
+A06 epoch=7 loss=0.4698 train=84.4% refit seconds=2.60
+A06 epoch=8 loss=0.4801 train=79.5% refit seconds=3.04
+A06 epoch=9 loss=0.4145 train=85.4% refit seconds=3.33
+A06 epoch=10 loss=0.4852 train=82.6% refit seconds=2.95
+A06 epoch=11 loss=0.3850 train=85.1% refit seconds=2.78
+A06 epoch=12 loss=0.4640 train=81.9% refit seconds=2.85
+A06 epoch=13 loss=0.4166 train=84.0% refit seconds=2.81
+A06 epoch=14 loss=0.3829 train=85.8% refit seconds=2.37
+A06 epoch=15 loss=0.4084 train=84.4% refit seconds=2.31
+A06 epoch=16 loss=0.4382 train=83.3% refit seconds=2.31
+A06 epoch=17 loss=0.4177 train=84.4% refit seconds=2.51
+A06 epoch=18 loss=0.4045 train=86.5% refit seconds=2.38
+A06 epoch=19 loss=0.4367 train=84.7% refit seconds=2.51
+A06 epoch=20 loss=0.3907 train=85.1% refit seconds=2.22
+A06 epoch=21 loss=0.4446 train=81.9% refit seconds=2.58
+A06 epoch=22 loss=0.4590 train=82.3% refit seconds=2.70
+A06 epoch=23 loss=0.4005 train=83.3% refit seconds=2.40
+A06 epoch=24 loss=0.3895 train=84.0% refit seconds=2.56
+A07 epoch=1 loss=0.4007 train=84.0% refit seconds=5.92
+A07 epoch=2 loss=0.4359 train=85.1% refit seconds=2.29
+A07 epoch=3 loss=0.3976 train=86.1% refit seconds=2.23
+A07 epoch=4 loss=0.3824 train=86.1% refit seconds=2.19
+A07 epoch=5 loss=0.3703 train=87.2% refit seconds=2.36
+A07 epoch=6 loss=0.3555 train=88.9% refit seconds=2.21
+A07 epoch=7 loss=0.3426 train=90.3% refit seconds=2.21
+A07 epoch=8 loss=0.3397 train=87.8% refit seconds=2.20
+A07 epoch=9 loss=0.2732 train=89.9% refit seconds=2.29
+A07 epoch=10 loss=0.3259 train=88.9% refit seconds=2.33
+A07 epoch=11 loss=0.3294 train=87.2% refit seconds=2.41
+A07 epoch=12 loss=0.2962 train=88.5% refit seconds=2.22
+A07 epoch=13 loss=0.2788 train=90.3% refit seconds=2.26
+A07 epoch=14 loss=0.3062 train=89.2% refit seconds=2.28
+A07 epoch=15 loss=0.2509 train=90.6% refit seconds=2.25
+A07 epoch=16 loss=0.2772 train=91.7% refit seconds=2.21
+A07 epoch=17 loss=0.2659 train=91.7% refit seconds=2.50
+A07 epoch=18 loss=0.2758 train=91.0% refit seconds=2.45
+A07 epoch=19 loss=0.2658 train=92.0% refit seconds=2.23
+A07 epoch=20 loss=0.2682 train=91.7% refit seconds=2.20
+A07 epoch=21 loss=0.2768 train=89.6% refit seconds=2.37
+A07 epoch=22 loss=0.2474 train=90.6% refit seconds=2.62
+A07 epoch=23 loss=0.2759 train=90.3% refit seconds=2.53
+A07 epoch=24 loss=0.2239 train=90.6% refit seconds=2.49
+A07 epoch=25 loss=0.2356 train=92.0% refit seconds=2.43
+A07 epoch=26 loss=0.2726 train=90.3% refit seconds=2.42
+A07 epoch=27 loss=0.2524 train=91.7% refit seconds=2.39
+A07 epoch=28 loss=0.2518 train=92.4% refit seconds=2.47
+A07 epoch=29 loss=0.2551 train=90.3% refit seconds=2.38
+A07 epoch=30 loss=0.2894 train=90.6% refit seconds=2.39
+A08 epoch=1 loss=0.3577 train=85.1% refit seconds=6.02
+A08 epoch=2 loss=0.3107 train=89.6% refit seconds=2.63
+A08 epoch=3 loss=0.3520 train=86.8% refit seconds=2.67
+A08 epoch=4 loss=0.2753 train=91.0% refit seconds=2.59
+A08 epoch=5 loss=0.2863 train=91.7% refit seconds=2.38
+A08 epoch=6 loss=0.2668 train=91.0% refit seconds=2.53
+A08 epoch=7 loss=0.1877 train=93.8% refit seconds=2.34
+A08 epoch=8 loss=0.2266 train=91.3% refit seconds=2.31
+A08 epoch=9 loss=0.2154 train=92.0% refit seconds=2.32
+A08 epoch=10 loss=0.2200 train=91.3% refit seconds=2.12
+A08 epoch=11 loss=0.1977 train=93.4% refit seconds=2.11
+A08 epoch=12 loss=0.1993 train=91.0% refit seconds=2.19
+A08 epoch=13 loss=0.1900 train=93.4% refit seconds=2.16
+A08 epoch=14 loss=0.1823 train=94.1% refit seconds=2.14
+A08 epoch=15 loss=0.1734 train=94.1% refit seconds=2.23
+A08 epoch=16 loss=0.2069 train=92.7% refit seconds=2.26
+A08 epoch=17 loss=0.1643 train=95.8% refit seconds=2.34
+A08 epoch=18 loss=0.1812 train=91.7% refit seconds=2.24
+A08 epoch=19 loss=0.1803 train=94.1% refit seconds=2.59
+A08 epoch=20 loss=0.1768 train=94.4% refit seconds=2.50
+A08 epoch=21 loss=0.1742 train=93.8% refit seconds=2.47
+A08 epoch=22 loss=0.1636 train=94.1% refit seconds=2.38
+A08 epoch=23 loss=0.1550 train=94.8% refit seconds=2.17
+A08 epoch=24 loss=0.1626 train=95.5% refit seconds=2.17
+A08 epoch=25 loss=0.1777 train=94.8% refit seconds=2.20
+A08 epoch=26 loss=0.1884 train=94.8% refit seconds=2.14
+A08 epoch=27 loss=0.1503 train=95.5% refit seconds=2.15
+A09 epoch=1 loss=0.4554 train=82.6% refit seconds=5.71
+A09 epoch=2 loss=0.4157 train=82.3% refit seconds=2.30
+A09 epoch=3 loss=0.3877 train=85.4% refit seconds=2.23
+A09 epoch=4 loss=0.3695 train=85.4% refit seconds=2.37
+A09 epoch=5 loss=0.3156 train=87.8% refit seconds=2.45
+A09 epoch=6 loss=0.2987 train=89.6% refit seconds=2.86
+A09 epoch=7 loss=0.2790 train=91.0% refit seconds=2.32
+A09 epoch=8 loss=0.2458 train=91.0% refit seconds=2.31
+A09 epoch=9 loss=0.2439 train=91.3% refit seconds=2.51
+A09 epoch=10 loss=0.2036 train=92.7% refit seconds=2.42
+A09 epoch=11 loss=0.2628 train=91.3% refit seconds=2.32
+A09 epoch=12 loss=0.2072 train=93.8% refit seconds=2.34
+A09 epoch=13 loss=0.2157 train=91.3% refit seconds=2.48
+A09 epoch=14 loss=0.1920 train=93.1% refit seconds=2.40
+A09 epoch=15 loss=0.2055 train=93.8% refit seconds=2.37
+A09 epoch=16 loss=0.2272 train=91.7% refit seconds=2.40
+A09 epoch=17 loss=0.2164 train=92.4% refit seconds=2.35
+A09 epoch=18 loss=0.1866 train=94.4% refit seconds=2.38
+A09 epoch=19 loss=0.2272 train=91.3% refit seconds=2.35
+A09 epoch=20 loss=0.2094 train=93.4% refit seconds=2.31
+A09 epoch=21 loss=0.2022 train=92.4% refit seconds=2.45
+A09 epoch=22 loss=0.1670 train=95.1% refit seconds=2.12
+A09 epoch=23 loss=0.1661 train=94.8% refit seconds=2.23
+A09 epoch=24 loss=0.1857 train=94.1% refit seconds=2.26
+A09 epoch=25 loss=0.1402 train=96.2% refit seconds=2.19
+A09 epoch=26 loss=0.1794 train=92.0% refit seconds=2.43
+A09 epoch=27 loss=0.1740 train=94.8% refit seconds=2.34
+A09 epoch=28 loss=0.1901 train=93.4% refit seconds=2.23
+A09 epoch=29 loss=0.1957 train=92.7% refit seconds=2.35
+A09 epoch=30 loss=0.1593 train=94.8% refit seconds=2.19
+A09 epoch=31 loss=0.1622 train=94.8% refit seconds=2.26
+A09 epoch=32 loss=0.1280 train=95.5% refit seconds=2.14
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791907343.308641    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907343.706505    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907343.706637    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907345.524999    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907345.525125    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907345.525176    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907346.081668    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907346.081793    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+I0000 00:00:1791907346.081905    5428 cuda_executor.cc:1001] could not open file to read NUMA node: /sys/bus/pci/devices/0000:01:00.0/numa_node
+Your kernel may have been built without NUMA support.
+W0000 00:00:1791907348.754490    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.791535    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.796732    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.803437    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.816742    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.823176    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.828518    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.833405    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.840147    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.848270    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.854852    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.862611    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.869486    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.905884    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.911105    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.916336    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.923037    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.928655    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.935110    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.940863    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.946368    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.953595    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.963897    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.971002    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.981244    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907348.989191    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.003999    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.010184    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.024435    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.043061    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.058523    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.067908    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.670300    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.675019    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.679346    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.683607    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.687850    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.691924    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.696096    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.700005    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.723416    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.727419    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.731659    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.735818    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.740172    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.744566    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.748811    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.778378    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.782751    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.786732    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.790950    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.795096    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.799172    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.803186    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.807100    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.811185    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.815139    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.819301    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.823521    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.827743    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.831908    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.836120    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.859922    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.864234    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.868227    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.872352    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.876488    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.880402    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.884330    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.888390    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.892684    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.896733    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.900821    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.904993    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.909087    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.913190    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+W0000 00:00:1791907349.917289    5428 gpu_timer.cc:114] Skipping the delay kernel, measurement accuracy will be reduced
+E seed=42 A01: BA=82.29%
+E seed=42 A02: BA=55.90%
+E seed=42 A03: BA=90.28%
+E seed=42 A04: BA=73.96%
+E seed=42 A05: BA=29.51%
+E seed=42 A06: BA=62.15%
+E seed=42 A07: BA=81.60%
+E seed=42 A08: BA=81.94%
+E seed=42 A09: BA=79.86%
+E seed=2026 A01: BA=81.25%
+E seed=2026 A02: BA=50.35%
+E seed=2026 A03: BA=87.50%
+E seed=2026 A04: BA=67.71%
+E seed=2026 A05: BA=54.86%
+E seed=2026 A06: BA=60.07%
+E seed=2026 A07: BA=83.68%
+E seed=2026 A08: BA=82.99%
+E seed=2026 A09: BA=77.08%
+E seed=2027 A01: BA=81.60%
+E seed=2027 A02: BA=50.69%
+E seed=2027 A03: BA=88.89%
+E seed=2027 A04: BA=67.71%
+E seed=2027 A05: BA=60.07%
+E seed=2027 A06: BA=66.67%
+E seed=2027 A07: BA=82.29%
+E seed=2027 A08: BA=82.99%
+E seed=2027 A09: BA=77.78%
+/mnt/e/projects/BCI/reports/neurocross_mi/run_v1

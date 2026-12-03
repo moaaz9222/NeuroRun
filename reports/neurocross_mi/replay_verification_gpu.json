@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "device": "GPU",
+  "tensorflow": "2.17.1",
+  "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "visible_gpus": [
+    {
+      "compute_capability": [
+        6,
+        1
+      ],
+      "device_name": "Quadro P3200"
+    }
+  ],
+  "subjects": [
+    {
+      "subject": 1,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 2.682209014892578e-07,
+      "batch_288_seconds": 3.440542659000016,
+      "weights_sha256": "b5cc1b2b5aea43ce1b93c2f20339c376692d93da5b1efcee0e0973d0b38858a5"
+    },
+    {
+      "subject": 2,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 2.384185791015625e-07,
+      "batch_288_seconds": 1.7857100049999985,
+      "weights_sha256": "a2a48d83f4855c0552af9e932d0d6f0105477dcbd63712a38dac560495523756"
+    },
+    {
+      "subject": 3,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 3.8743019104003906e-07,
+      "batch_288_seconds": 1.64598598500001,
+      "weights_sha256": "e3fbee0b578e5072d47a20d33e42ab4bd2031bd7dd0d68d1da527fbfdfcf4656"
+    },
+    {
+      "subject": 4,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 4.172325134277344e-07,
+      "batch_288_seconds": 1.632319099,
+      "weights_sha256": "57f16dcfc65a0ff470806a3308079f435ec9569a74a1eee2d5f40e315fef912c"
+    },
+    {
+      "subject": 5,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 1.9371509552001953e-07,
+      "batch_288_seconds": 2.0370114790000002,
+      "weights_sha256": "064ecd5c4f550edda60848a7813a670b62eadc8595631ecde22929c859131e3b"
+    },
+    {
+      "subject": 6,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 4.76837158203125e-07,
+      "batch_288_seconds": 1.9285777830000086,
+      "weights_sha256": "3d69eff5b96ff445916f934f8abcb3ba1796d8575e12d90c2695b1cbb6fbe962"
+    },
+    {
+      "subject": 7,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 2.086162567138672e-07,
+      "batch_288_seconds": 1.8540014980000024,
+      "weights_sha256": "8600b60d0992603cc6777b73100378738fc909d89e0554d14e45d0ffa80b2bda"
+    },
+    {
+      "subject": 8,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 3.8743019104003906e-07,
+      "batch_288_seconds": 2.299873006000041,
+      "weights_sha256": "1f9f4a5cb094e62c66c26495e4d7caeaafabf77edf67f518f7545d681ebc5a48"
+    },
+    {
+      "subject": 9,
+      "E_trials": 288,
+      "replay_windows": 48,
+      "published_evaluation_max_probability_error": 0.0,
+      "offline_replay_max_probability_error": 3.5762786865234375e-07,
+      "batch_288_seconds": 1.6091704379999783,
+      "weights_sha256": "3e0d70c69368741afe029134693eb4ccd150c36fbac3e696011faacf09bbd1c6"
+    }
+  ],
+  "E_trials_verified": 2592,
+  "replay_windows_verified": 432,
+  "annotation_label_independence": true,
+  "four_action_mapping": true,
+  "invalid_raw_input_rejection": true,
+  "participant_model_recording_binding": true,
+  "feature_inference_command_ms_p50": 73.00108599999078,
+  "feature_inference_command_ms_p95": 104.45859160001304,
+  "decision_tick_ms_p50": 73.97962699999994,
+  "decision_tick_ms_p95": 105.6961617000212,
+  "signal_acquisition_seconds": 4.0,
+  "latency_includes": "Full decision tick includes consumed-sample filtering, buffers, quality checks, adapter normalization/filter bank, inference, policy and game step.",
+  "latency_excludes": "Signal acquisition, loading, UI rendering and network transit.",
+  "benchmark_condition": "Sequential replay; game time held fixed to retain every trial.",
+  "evaluation_sha256": "8b6dace1db1644170b8c47810144b76cc59b9c8c2602f34e46f0b943d2f37c00",
+  "verification_code_sha256": "d64aa7e10c166d626fd7882df9b6cdb990cbec9bb86f857b178eb786f86b0797"
+}

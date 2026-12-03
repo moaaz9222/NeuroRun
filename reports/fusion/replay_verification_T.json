@@ -1,0 +1,29 @@
+{
+  "session": "T",
+  "subjects": [
+    {
+      "subject": 1,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "386e3c96011b94bb0f6a1649d5920764f2b71fbda5d461e286363430b13887ba"
+    },
+    {
+      "subject": 2,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "c4578adbcbb601929727c1e3da0c8aec6e9234c636c7f60297a524faa5b5dab5"
+    },
+    {
+      "subject": 3,
+      "trials": 48,
+      "offline_replay_parity": true,
+      "parameter_hash_changed_from_random_initialization": true,
+      "weights_sha256": "4d7772d250a25eda4a1ea68ea09ff973e2f74091f46163216199c58c2d138ce0"
+    }
+  ],
+  "changing_labels_did_not_change_commands": true,
+  "p95_feature_inference_command_ms": 63.15685999761626,
+  "signal_acquisition_seconds": 4.5
+}

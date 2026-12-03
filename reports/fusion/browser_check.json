@@ -1,0 +1,71 @@
+{
+  "errors": [],
+  "performance": {
+    "frames": 240,
+    "meanFrameMs": 18.81749999999999,
+    "p95FrameMs": 16.80000000000291,
+    "gameElapsed": 14.127083333332692,
+    "gameLane": 1,
+    "recordedSeconds": 113.016,
+    "state": "running",
+    "source": "bnci_fusion",
+    "latest": {
+      "session_id": "80360a214adc",
+      "trial_id": "S001R101T013",
+      "prediction_id": "80360a214adc:S001R101T013:prediction",
+      "command_id": "80360a214adc:S001R101T013:command",
+      "window_start_sample": 26231,
+      "window_end_sample": 27356,
+      "sample_cursor": 27356,
+      "recorded_seconds": 109.424,
+      "subject_id": 1,
+      "run_id": 101,
+      "source_sha256": "53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62",
+      "bundle": "fusion_A01_fusion",
+      "model_sha256": "386e3c96011b94bb0f6a1649d5920764f2b71fbda5d461e286363430b13887ba",
+      "threshold": 0.4,
+      "quality": "valid",
+      "probabilities": [
+        0.06725386530160904,
+        0.006303600035607815,
+        0.8145943880081177,
+        0.11184815317392349
+      ],
+      "predicted_class": 2,
+      "imagery": "Feet",
+      "action": "jump",
+      "checkpoint_origin": "Project NeuroWaveFusion; locally trained from random weights",
+      "status": "accepted",
+      "target_lane": null,
+      "command_applied": true,
+      "lane": 1,
+      "lane_before": 1,
+      "score": 0,
+      "collisions": 1,
+      "feature_inference_command_ms": 78.22419999865815,
+      "signal_window_seconds": 4.5,
+      "cue_to_decision_seconds": 4.004
+    },
+    "session": "80360a214adc",
+    "gameAction": "jump",
+    "actionCounts": {
+      "left": 4,
+      "right": 4,
+      "jump": 3,
+      "duck": 3
+    }
+  },
+  "measured_fps": 53.142022053939186,
+  "pausedClockStable": true,
+  "trainedModelFourProbabilitiesObserved": true,
+  "observedEEGActionCounts": {
+    "left": 4,
+    "right": 4,
+    "jump": 3,
+    "duck": 3
+  },
+  "manualFourActionsTested": true,
+  "allThreePriorSourcesTested": true,
+  "measuredFusionAndBranchResultsDisplayed": true,
+  "horizontalOverflow": false
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "real_wall_seconds": 600.0469999999996,
+  "speed": 1.0,
+  "development_run": "S001R08",
+  "completed_runs": 4,
+  "decisions": 72,
+  "max_queue_size": 0,
+  "duplicate_trial_commands": 0,
+  "signal_buffer_samples_limit": 480,
+  "feature_inference_command_ms_p50": 6.745900000169058,
+  "feature_inference_command_ms_p95": 10.587179999947693
+}
