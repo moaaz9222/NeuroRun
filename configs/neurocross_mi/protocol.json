@@ -1,0 +1,17 @@
+{
+  "architecture": "NeuroRun-MI-v1",
+  "date": "2026-10-11",
+  "development_session": "T",
+  "evaluation_session": "E",
+  "evaluation_status": "retrospective benchmark; historical E scores already known",
+  "epoch": {"sampling_rate": 250, "channels": 22, "samples": 1000, "cue_offset_samples_from_matlab_trial": 499},
+  "pilot": {"subjects": [1, 2, 3], "validation_runs": [6], "seeds": [42], "candidates": ["cnn", "temporal", "spectral", "concat", "cross", "gated"]},
+  "screening": {"subjects": [1, 2, 3, 4, 5, 6, 7, 8, 9], "validation_runs": [4, 5, 6], "seeds": [42], "shortlist_size": 2},
+  "confirmation_seeds": [42, 2026, 2027],
+  "training": {"epochs": 200, "patience": 30, "batch_size": 32, "learning_rate": 0.001, "augmentation": false, "aux": 0.0, "contrast": 0.0, "consistency": 0.0},
+  "adaptation": {"epochs": 100, "patience": 20, "learning_rate": 0.0001},
+  "selection": "mean of participant means of T-validation balanced accuracy; macro F1 then fewer parameters break ties",
+  "pretrained_weights": false,
+  "threshold": "All-trial argmax metrics; no confidence filtering",
+  "target": "70 percent mean participant E balanced accuracy; 80 percent stretch; neither guaranteed"
+}

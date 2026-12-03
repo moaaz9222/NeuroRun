@@ -1,0 +1,163 @@
+{
+  "prepared_at_utc": "2026-10-10T15:09:06.790745+00:00",
+  "purpose": "Reviewed reference snapshots; no upstream code executed",
+  "sources": [
+    {
+      "repository": "SethR0ice/eeg-bci-toolkit",
+      "url": "https://github.com/SethR0ice/eeg-bci-toolkit",
+      "commit": "b2f7c9ad69068c88b5dde9e81280c82398c7a47b",
+      "branch_at_fetch": "main",
+      "license": "MIT",
+      "local_directory": "references/upstream/SethR0ice__eeg-bci-toolkit/b2f7c9ad69068c88b5dde9e81280c82398c7a47b",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "219c94e5cb3bbddcde61672bbd2cf3308937c24040a2c4c6f49f4ce1e37732ff",
+          "bytes": 560
+        },
+        {
+          "path": "examples/quickstart.ipynb",
+          "sha256": "ad9aafdd7431586c4b9e881ca19d0ab636fc4542d714d21a415a58663f401594",
+          "bytes": 10526
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "f3467bb35ef365cbc606d8d8c09586a40f02daefe08271a0a9e9d37553cebb4b",
+          "bytes": 1062
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "db3fb9321a0933841877a53f34b1e652e83782dda150b60470ba1dea76967951",
+          "bytes": 1828
+        },
+        {
+          "path": "README.md",
+          "sha256": "8c049a8f502975a7a297b2c93768dddf6aa1c88bea7330f5445114e9497cfedb",
+          "bytes": 7705
+        },
+        {
+          "path": "src/eegbci_toolkit/__init__.py",
+          "sha256": "db59539febf1d33f77287afac6d954e781d28628588d1a93d96be043f4c8284d",
+          "bytes": 1080
+        },
+        {
+          "path": "src/eegbci_toolkit/classify.py",
+          "sha256": "b64f8a6efbd67d6ff5991288c612de43e269668d8d09f7bb8a91a11d7e6d2f2a",
+          "bytes": 2599
+        },
+        {
+          "path": "src/eegbci_toolkit/data.py",
+          "sha256": "3adce66a76b86692f5db8c91ea53c16b0512a874745a83066f6f82acc79436eb",
+          "bytes": 3721
+        },
+        {
+          "path": "src/eegbci_toolkit/epoching.py",
+          "sha256": "e38ccbc209084d37f230ff4fee6be82f874e7e857d0632bfc52466bad5c35462",
+          "bytes": 1676
+        },
+        {
+          "path": "src/eegbci_toolkit/features.py",
+          "sha256": "ea5fda502a12a6d4de511e6b592972f24c0f6b5bebdc134f0c1faeb6c6c9a7e1",
+          "bytes": 2649
+        },
+        {
+          "path": "src/eegbci_toolkit/pipeline.py",
+          "sha256": "591d1f673d3a91b80bff16342c6a073469ad9f128e231114c8997737a0d1443c",
+          "bytes": 2408
+        },
+        {
+          "path": "src/eegbci_toolkit/preprocessing.py",
+          "sha256": "b07aa26e2209ab396d7894ad02382f11dca6f3e956e6414b809a83bf30d324fb",
+          "bytes": 3846
+        },
+        {
+          "path": "tests/conftest.py",
+          "sha256": "46fc36fb55374ff403214b692b20b81942fd429007e83137a789a83cb3bfc406",
+          "bytes": 2179
+        },
+        {
+          "path": "tests/test_classify.py",
+          "sha256": "8a1ee50da48278b4a5d278270a9cc7dddca79b9b751f002b6e6a5a4b88ff4c6f",
+          "bytes": 1358
+        },
+        {
+          "path": "tests/test_data.py",
+          "sha256": "6798545f101891f6134435e9e610e4e46b28de32500b3955e5a755b4f9b8bc8c",
+          "bytes": 775
+        },
+        {
+          "path": "tests/test_epoching.py",
+          "sha256": "9fc99a229ac4f300b9c5ec134595e3e598f345cf22f4bf97dba13b69eb807b74",
+          "bytes": 790
+        },
+        {
+          "path": "tests/test_features.py",
+          "sha256": "8db8524eea8adef0f9a0a740dd0f70f61a6f4fb53d6a2c16c4aa9d5dadd3bc0b",
+          "bytes": 1687
+        },
+        {
+          "path": "tests/test_pipeline.py",
+          "sha256": "c057f532b490110cce297bac5c1e3ddc47d2d0421d1884a476758f76077ff7cd",
+          "bytes": 799
+        },
+        {
+          "path": "tests/test_preprocessing.py",
+          "sha256": "4f43374b48d87bb03175692d22c20044ac8d9bb4607118098984ba8fbdcea48f",
+          "bytes": 1849
+        }
+      ],
+      "upstream_executed": false
+    },
+    {
+      "repository": "goyalyatin/Car-Racing-Pygame",
+      "url": "https://github.com/GoyalYatin/Car-Racing-Pygame",
+      "commit": "650880ced0311f3d8eea8fdfd1f942906493fc9b",
+      "branch_at_fetch": "master",
+      "license": "MIT",
+      "local_directory": "references/upstream/goyalyatin__Car-Racing-Pygame/650880ced0311f3d8eea8fdfd1f942906493fc9b",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "a719ece9df383f75dbeeebd5bf4b119d9c9caaed9ffba3b368a0be2142b33c94",
+          "bytes": 1217
+        },
+        {
+          "path": "_config.yml",
+          "sha256": "91330137f6537697be5cf6f4f05651b945d920325cbea69601d95e3d06a68019",
+          "bytes": 26
+        },
+        {
+          "path": "doc/screenshots.png",
+          "sha256": "d51530d8dfec412e0d4d432d2c5541548b5f171bb0fd34d834ac189006c85d7c",
+          "bytes": 98792
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "cca1029442c69cdea74cb58a75096b1552d59538439006d79ffabd62df7745d6",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "sha256": "c10956a001f9975f766809f2d05397d7b373312408d131d60235850decff2feb",
+          "bytes": 1012
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "1556c2184ae38d314f50a5ab752986a4896469df908822ff066079599ca02b87",
+          "bytes": 6
+        },
+        {
+          "path": "src/python/car_racing_simple.py",
+          "sha256": "eb46f865628a6108a53c31ac60827975686f0b963eba17ca1b72c81a8bbe6096",
+          "bytes": 5751
+        },
+        {
+          "path": "src/resources/car.png",
+          "sha256": "13fc879a14d717670926720c4c71f64934a65b1f97fe77b1598a5b87169c9611",
+          "bytes": 3060
+        }
+      ],
+      "upstream_executed": false
+    }
+  ]
+}

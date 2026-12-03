@@ -1,0 +1,73 @@
+.venv/
+.gpu-venv/
+.verify-env/
+tmp/
+*.mp4
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+data/raw/
+data/cache/
+artifacts/models/*
+!artifacts/models/fusion_v2/
+artifacts/models/fusion_v2/*
+!artifacts/models/fusion_v2/bnci_fusion_evaluation.json
+!artifacts/models/fusion_v2/job_status.json
+references/upstream/
+*.edf
+*.gdf
+*.fif
+*.pt
+*.pkl
+*.joblib
+.env
+
+# Portfolio Standard Ignores
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Databases & Local Artifacts
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+uploads/
+tmp/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+npm-debug.log*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.mat
+*.npz
+*.mp4
+*.webm
+reports/sessions/

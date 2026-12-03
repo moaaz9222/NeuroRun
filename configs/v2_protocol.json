@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "seed": 20261010,
+  "primary_metric": "mean participant balanced accuracy, all eligible trials, without confidence selection",
+  "physionet": {
+    "subjects": "all available subjects with native 160 Hz, excluding 88/92/100",
+    "channels": ["FC5","FC3","FC1","FCz","FC2","FC4","FC6","C5","C3","C1","Cz","C2","C4","C6","CP5","CP3","CP1","CPz","CP2","CP4","CP6"],
+    "development_runs": [4,8], "evaluation_runs": [12],
+    "evaluation_status": "retrospective follow-up; v1 test scores already observed",
+    "epoch_relative_to_cue": [0.5,3.5]
+  },
+  "bnci": {
+    "dataset": "BNCI2014-001 / BCI Competition IV 2a",
+    "subjects": [1,2,3,4,5,6,7,8,9],
+    "training_session": "T", "test_session": "E",
+    "training_validation": "leave one of six recording runs out",
+    "test_evaluation": "all nine E sessions, opened only after ALL nine models and thresholds saved",
+    "native_fs": 250, "eeg_channels": 22, "eog_used_for_classification": false,
+    "source_class_map": {"1":0,"2":1},
+    "trial_start_to_cue_seconds": 2.0,
+    "epoch_relative_to_cue": [0.5,3.5],
+    "expert_artifact_flag": "reported; not used to exclude test trials or as classifier input"
+  },
+  "preprocessing": {
+    "main_band_hz": [4,40],
+    "bank_hz": [[4,8],[8,12],[12,16],[16,20],[20,24],[24,28],[28,32],[32,36],[36,40]],
+    "filter": "causal Butterworth SOS order parameter 4, reset each recording run",
+    "reference": "preserve source", "wavelet": "db4 level 4 on complete past epoch"
+  },
+  "model_candidates": [
+    {"kind":"csp", "components":4,"shrinkage":0.01,"classifier":"lda"},
+    {"kind":"csp", "components":6,"shrinkage":0.1,"classifier":"lda"},
+    {"kind":"fbcsp", "components":4,"shrinkage":0.01,"classifier":"lda"},
+    {"kind":"fbcsp", "components":4,"shrinkage":0.1,"classifier":"lda"},
+    {"kind":"fbcsp", "components":4,"shrinkage":0.1,"classifier":"lr","C":0.1},
+    {"kind":"fbcsp", "components":4,"shrinkage":0.1,"classifier":"lr","C":1.0},
+    {"kind":"wavelet_csp", "components":4,"shrinkage":0.1,"classifier":"lda"},
+    {"kind":"tangent", "components":0,"shrinkage":0.1,"classifier":"lr","C":0.1},
+    {"kind":"tangent", "components":0,"shrinkage":0.1,"classifier":"lr","C":1.0}
+  ],
+  "selection": "highest pooled out-of-run balanced accuracy, then macro F1, then candidate order",
+  "threshold": "out-of-run predictions only, minimum 50% coverage; threshold grid 0.50 to 0.90",
+  "quality": "nonfinite or flat rejected; peak-to-peak limit 1.5 times train 99.5th percentile",
+  "scope": "personal models; population v1 remains available as a separately labeled baseline",
+  "test_feedback_retuning": false
+}

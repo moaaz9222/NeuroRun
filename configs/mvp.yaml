@@ -1,0 +1,95 @@
+project:
+  name: NeuroRun
+  stage: preparation
+  seed: 20261010
+  mode: cue_gated_recorded_replay
+
+data:
+  source: physionet_eegmmidb
+  version: 1.0.0
+  pilot_subjects: [1, 2, 3]
+  personal_subjects: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  runs: [4, 8, 12]
+  expected_fs_hz: 160
+  channels: [C3, Cz, C4]
+  label_map:
+    T1: 0
+    T2: 1
+  class_names: [left, right]
+  excluded_annotations: [T0]
+  raw_dir: data/raw
+  cache_dir: data/cache
+  download_during_preparation: false
+
+split:
+  personal:
+    development_runs: [4, 8]
+    test_runs: [12]
+    validation: leave_one_development_run_out
+  cross_subject_extension:
+    enabled: false
+    train_subjects: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    validation_subjects: [19, 20, 21, 22, 23, 24]
+    test_subjects: [25, 26, 27, 28, 29, 30]
+
+signal:
+  units_internal: volt
+  units_display: microvolt
+  reference: preserve_source
+  filter:
+    design: butterworth_sos
+    order_parameter: 4
+    passband_hz: [8, 30]
+    causal: true
+    state_scope: run
+    warmup_seconds: 2.0
+  epoch:
+    start_seconds: 0.5
+    end_seconds_exclusive: 3.5
+    expected_samples: 480
+  wavelet:
+    family: db4
+    level: 4
+    boundary_mode: symmetric
+    coefficient_order: [A4, D4, D3, D2, D1]
+    features: [log_energy, relative_energy, standard_deviation, energy_entropy]
+    energy_epsilon: 1.0e-20
+  filter_bank_hz: [[8, 12], [12, 16], [16, 20], [20, 24], [24, 30]]
+  quality:
+    reject_nonfinite: true
+    reject_missing_channels: true
+    reject_incomplete_epochs: true
+    amplitude_threshold_source: development_only
+    amplitude_thresholds_frozen: false
+
+experiments:
+  required_mvp: [E0_dummy, E1_bandpower_logreg, E2_dwt_logreg, E3_filterbank_logreg]
+  deferred: [E4_svm, E5_csp_lda, E6_cnn]
+  selection_metric: balanced_accuracy
+  secondary_metric: macro_f1
+  accuracy_target_is_guarantee: false
+
+controller:
+  probability_threshold_initial: 0.70
+  threshold_source: validation_only
+  threshold_frozen: false
+  maximum_commands_per_trial: 1
+  class_to_target_lane: {0: 0, 1: 1}
+  abstention_behavior: keep_current_lane
+  ground_truth_allowed: false
+
+game:
+  lanes: 2
+  starting_lane: 0
+  tick_hz: 60
+  obstacle_seed: 20261010
+  obstacle_spawn_seconds_initial: 12.0
+  obstacle_travel_seconds_initial: 8.0
+  obstacle_schedule_depends_on_labels_or_predictions: false
+  score: obstacles_avoided
+  collision_mode_initial: continue_and_count_collisions
+  manual_mode_separate: true
+
+release:
+  test_evaluation_unlocked: false
+  model_bundle_available: false

@@ -1,0 +1,114 @@
+{
+  "repo": "Altaheri/EEG-ATCNet",
+  "commit": "65162fb359ea46a2f62c885a9987247ab491ee7a",
+  "files": [
+    {
+      "path": "models.py",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/models.py",
+      "sha256": "d64ba0cadbad664f69342ef4b946465af472f6bcce2c231a59b5f4adcdf17b2c",
+      "bytes": 29599
+    },
+    {
+      "path": "attention_models.py",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/attention_models.py",
+      "sha256": "c118372098138f6503266ed9973b33b57fed90dcaa5c6730ce854201348452c7",
+      "bytes": 10237
+    },
+    {
+      "path": "preprocess.py",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/preprocess.py",
+      "sha256": "44361ca8a5697abb695ee139af2bd0b9e303f7cd2ef699032fcf9f949d690e5e",
+      "bytes": 14965
+    },
+    {
+      "path": "main_TrainTest.py",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/main_TrainTest.py",
+      "sha256": "f5dff689a81086b8f80fe4b2df15a7fdf12aae878380049461646e6d10223d0c",
+      "bytes": 18640
+    },
+    {
+      "path": "main_TrainValTest.py",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/main_TrainValTest.py",
+      "sha256": "9d99abb3a3c88a1cf2df2462ecdae572c7a13a06dbda1550d5555e48bcbb5cfa",
+      "bytes": 19306
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/README.md",
+      "sha256": "9737ce0f25e46646cf25ddf831178a0a96577be3f152f5ce276013ea959f46ec",
+      "bytes": 12988
+    },
+    {
+      "path": "results/best models.txt",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/best%20models.txt",
+      "sha256": "2b252623d732b1c57f0074a18a52f08af3fb1ff956eb88c7b1fc1cad52a6542f",
+      "bytes": 297
+    },
+    {
+      "path": "results/log.txt",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/log.txt",
+      "sha256": "2bb7d682d7492e8adedb683708befea52569b112a22b28815d41c92e3fb33990",
+      "bytes": 2066
+    },
+    {
+      "path": "results/saved models/run-1/subject-1.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-1.h5",
+      "sha256": "15a6a6cd7454d4d5b1b59adfe1d9636140fb0bd5a5e0f42adafadb4a36e9b1fd",
+      "bytes": 775936
+    },
+    {
+      "path": "results/saved models/run-1/subject-2.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-2.h5",
+      "sha256": "e9a26fca0e07a82b1374ffbdeedf3bf8d16ba67a39603d39160613a54590171d",
+      "bytes": 776008
+    },
+    {
+      "path": "results/saved models/run-1/subject-3.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-3.h5",
+      "sha256": "acec4e58ac81d0df72c89e1910aca444cda11a8c76465780b709c318925c2e9b",
+      "bytes": 776240
+    },
+    {
+      "path": "results/saved models/run-1/subject-4.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-4.h5",
+      "sha256": "87a3e5973b35d6e81500f6d134669a6dda16eeca41e24a90da7cbc757f457b92",
+      "bytes": 776240
+    },
+    {
+      "path": "results/saved models/run-1/subject-5.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-5.h5",
+      "sha256": "685da44928c8c0d57dcd9247016b0a48f09af02e041a923596ff5c5077c1aeee",
+      "bytes": 776392
+    },
+    {
+      "path": "results/saved models/run-1/subject-6.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-6.h5",
+      "sha256": "ddfffffa081e197b4e5117c24a186a056a74a358cc4f81f436864ae34b16be3d",
+      "bytes": 776456
+    },
+    {
+      "path": "results/saved models/run-1/subject-7.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-7.h5",
+      "sha256": "a9cb9da09f0b52f331fdcdd47899a7eec3affa4d4a3cfd674e2e8c4ac85f0866",
+      "bytes": 776456
+    },
+    {
+      "path": "results/saved models/run-1/subject-8.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-8.h5",
+      "sha256": "86ba692320a1d057b116b9a88f9b1de966ae7f93487bfc05d097fd87e18363c7",
+      "bytes": 776456
+    },
+    {
+      "path": "results/saved models/run-1/subject-9.h5",
+      "url": "https://raw.githubusercontent.com/Altaheri/EEG-ATCNet/65162fb359ea46a2f62c885a9987247ab491ee7a/results/saved%20models/run-1/subject-9.h5",
+      "sha256": "46bc137b2b6e34e6ecdc092099918b2c2fd322830786bdbfc93d6f0ea7c97ba8",
+      "bytes": 776456
+    }
+  ]
+}

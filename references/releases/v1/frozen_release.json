@@ -1,0 +1,123 @@
+{
+  "frozen_utc": "2026-10-10T15:38:56.086289+00:00",
+  "config_hash": "4187b8381a4f19b829fe90c09118ad081a56f6e766125c3c744a53aab38f84ac",
+  "manifest_hash": "a3f57cc0af73c5c63e4e510009fdea56b9cb04759049f56904ebbe215f11d41e",
+  "registry_hash": "ca2c817678cd62f199544024cbc835fb7b2d1fc0538115d0d2e6d6a0e1659e29",
+  "selected_bundles": [
+    {
+      "name": "personal_001",
+      "model_sha256": "1656bc663cecbff63255d1bb7aa9e883fd14b5a3246d530bcfc164ce67483ac8",
+      "metadata_hash": "e6fd07d104a472447ed5048d233cc03522ebc21dd696678273eef5178391c47f",
+      "experiment": "E4",
+      "threshold": 0.5,
+      "validation_balanced_accuracy": 0.6116071428571428
+    },
+    {
+      "name": "personal_002",
+      "model_sha256": "e96f4856bb1d653ca64b65bc4d64f0bd5add047567943d353620e543cfdefbab",
+      "metadata_hash": "3acc3b00b345721b0aefcbed806f15db007f45f23182dbc9ec9885ed1037e3aa",
+      "experiment": "E2",
+      "threshold": 0.85,
+      "validation_balanced_accuracy": 0.8
+    },
+    {
+      "name": "personal_003",
+      "model_sha256": "c0492eebcb7d461d4936e3dfa6b6d989de1b935c0ff6bfbe1ce3bb986d5c0e55",
+      "metadata_hash": "376dc380c4792bba8aaaaf166f27e1aa6039dcb4384d31dd17233c2db4e2f6ea",
+      "experiment": "E2",
+      "threshold": 0.85,
+      "validation_balanced_accuracy": 0.6
+    },
+    {
+      "name": "personal_004",
+      "model_sha256": "5a64c4183861d34e30f70f428037d0f35933023cd791924d5e7c03c1d6decccc",
+      "metadata_hash": "6aa68920f21864944516bebf010f090a0a7629c385a92d7cf2a424dbb87fcd58",
+      "experiment": "E2",
+      "threshold": 0.5,
+      "validation_balanced_accuracy": 0.65
+    },
+    {
+      "name": "personal_005",
+      "model_sha256": "18f60d753aeb59111a50ab82d32334978f30c072b2766046deece7c51006f182",
+      "metadata_hash": "63f11de2112bac1886070425c12fa0a9fd9a46fab2230a19a94b6745cdf938b4",
+      "experiment": "E3",
+      "threshold": 0.75,
+      "validation_balanced_accuracy": 0.75
+    },
+    {
+      "name": "personal_006",
+      "model_sha256": "49e7c7625b90005e18a09688b87e9d182035c511f309f1f8d3c90e0db7b2db1b",
+      "metadata_hash": "5de7396fcdf936e07062ddbac9a123510437fbfea9d37a9b291b5243f1f41701",
+      "experiment": "E4",
+      "threshold": 0.5,
+      "validation_balanced_accuracy": 0.5625
+    },
+    {
+      "name": "personal_007",
+      "model_sha256": "5ca3b42a18da520177e522ffa8e44769c8d40e978c95052ed2e392919b983a8d",
+      "metadata_hash": "a5960e439a147e43c17a6b1b9abe5c2be344e3bc12642f6c863bd2e482c7c0e5",
+      "experiment": "E3",
+      "threshold": 0.85,
+      "validation_balanced_accuracy": 0.7991071428571428
+    },
+    {
+      "name": "personal_008",
+      "model_sha256": "8f21e1d4fb776766db7e1335e457922d247b140b7c379eb81efda3feaf76d399",
+      "metadata_hash": "bf8717340837ff862182471e64dbe0d7542563773035ae82548ac4196bdc558e",
+      "experiment": "E4",
+      "threshold": 0.55,
+      "validation_balanced_accuracy": 0.7321428571428572
+    },
+    {
+      "name": "personal_009",
+      "model_sha256": "9850d58a647f50f3d7187d45b5676b6f170dc0204deb19b39b5796b947705a4d",
+      "metadata_hash": "07cbb424e75428477aa03fa7c697025d52903d9779f7213c03546933c3a57218",
+      "experiment": "E3",
+      "threshold": 0.85,
+      "validation_balanced_accuracy": 0.5491071428571428
+    },
+    {
+      "name": "personal_010",
+      "model_sha256": "e662384f354396d161a5716d8a94ec8b848eddf8ccd7be3642cab5236ba8a413",
+      "metadata_hash": "b79fd2bcc5ee59ab56c8c235310b97b6f14f0c45d831895ffa35d6e13e061795",
+      "experiment": "E3",
+      "threshold": 0.55,
+      "validation_balanced_accuracy": 0.7053571428571428
+    },
+    {
+      "name": "population",
+      "model_sha256": "9444f40357c3f5f64c7dd7ed988d7ddffcb829df74d890f0477c98dcfbd1e6a9",
+      "metadata_hash": "ed07f45387f92fb18eaed1ca8a45eec03fbe9d3e8263a63996e62bb7c5417f69",
+      "experiment": "E2",
+      "threshold": 0.55,
+      "validation_balanced_accuracy": 0.553072625698324
+    }
+  ],
+  "code_files": {
+    "src\\neurorun\\cli.py": "9d9bc4b61d90100ad4ca54779fb7b0d8ab99cd0aa9cab066bb7573a0ac0fa8da",
+    "src\\neurorun\\common.py": "6ac29d73e4b38deb0c857bbdc92ac7caf508aee5ab90cee70fea0d2e16e98751",
+    "src\\neurorun\\__init__.py": "926c39e23327f161cda8afe190d3e0806703dc8ba0b3a3f3e7cb29bf3335dd2a",
+    "src\\neurorun\\__main__.py": "2763e10dfcf2169bd6ae0f90f4f86e7d389cdfdb693010f5b8ecd3aaebc9e2ba",
+    "src\\neurorun\\control\\policy.py": "2e5f2ecddf396b0eb1bf7e54d72ec2467ea53dd84ee65b008c6163af1139e469",
+    "src\\neurorun\\control\\replay.py": "ddff6f487104796f0a6ba824656d0cd0ad0bdc60d50604e5100227492224c5cc",
+    "src\\neurorun\\control\\worker.py": "659b0c162e2f6283f7dae0d1430d2efad002bc599792359dfab16dcc5a3be4ec",
+    "src\\neurorun\\control\\__init__.py": "d4eea131533fc4558bc2100b52a25760a770227f13a24c760e996d8bbcdb4859",
+    "src\\neurorun\\data\\dataset.py": "5a75159511ba5c73c60f0ab258e99556288790ce074370d01cef18890200e730",
+    "src\\neurorun\\data\\download.py": "77645c0546398dbe4ce9487d909c7fd4e86a48b6392e2e657f12b1374d691e55",
+    "src\\neurorun\\data\\__init__.py": "dde4689735ca29b91df64a74ecce6e1bf0b299674e430d2b9f23faacb682ac06",
+    "src\\neurorun\\features\\extract.py": "209355a9a3daa3d4ac897d21f5cfff396a9abf2ef7b4590b708787ead8dcd04c",
+    "src\\neurorun\\features\\__init__.py": "386185920a0afa0293993211ebe0e8e92e3c0dfeacf1504256a9c2849450f377",
+    "src\\neurorun\\game\\engine.py": "039b5bfcff31bb3cd8d42bef53c4c9ccac71f44cb86da1a4a904f64f70b05f5d",
+    "src\\neurorun\\game\\render.py": "c25568c5d9fb0a6f1a1e1744ed24c8b5f29d3dc7e8ed09f8e008ef1172862e80",
+    "src\\neurorun\\game\\runner.py": "9d7d2255e22feddd42cfbd9927b5572344496940dbc20ae2024682cb53e6bcf9",
+    "src\\neurorun\\game\\__init__.py": "659c367e1505691228b397e0c93c2a0831a533c7ca4b18fe933e1a2a33e9edba",
+    "src\\neurorun\\models\\bundle.py": "633d464ec66ca86dd9d7613f28c19ebc1ec0e1a073b248733dcda39dbd6b9afc",
+    "src\\neurorun\\models\\training.py": "635bce9726e5191b9ec4204e888a09a479676a4c100cb37787ecf816583f6a1c",
+    "src\\neurorun\\models\\__init__.py": "ed6efdfd5de01145a11aabdbb68393fd74b206fb133696f37478225334119785",
+    "src\\neurorun\\signal\\processing.py": "72c4366672efc3f4e16dea4eb02eac5311f7e9b58d7c64aacc6f9e0764cccedf",
+    "src\\neurorun\\signal\\__init__.py": "07957a14a6183748e29ce584e7c6ce684d32dfd76b5d2ac0d664039f01d24934"
+  },
+  "decisions_sha256": "3c511d94e05f46575660d80adfb0c5f7f7f69668dc7a64f0d1e0b7c6830cbff7",
+  "pretest_checks": "reports/tests.xml; 13 passed before final test",
+  "test_scores_seen": false
+}
